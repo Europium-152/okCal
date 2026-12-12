@@ -8,7 +8,6 @@
 import { UserProfile, WeightEntry, FoodEntry, FastingDay } from '@/types';
 import { TDEECalculator } from './TDEECalculator';
 import { formatDate, addDays, parseDate } from '@/utils/dateHelpers';
-import { InteractionManager } from 'react-native';
 
 export interface DailyTDEEEntry {
   date: string;  // ISO format

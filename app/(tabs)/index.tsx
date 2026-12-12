@@ -10,7 +10,6 @@ import {
   Dimensions,
   RefreshControl,
   ActivityIndicator,
-  InteractionManager,
 } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import Svg, { Circle } from 'react-native-svg';
@@ -211,11 +210,11 @@ export default function Dashboard() {
         const foodSnapshot = food.map(f => ({ ...f }));
         const fastingSnapshot = fasting.map(f => ({ ...f }));
 
-        // Use InteractionManager to defer TDEE calculation until after the UI has rendered
-        // This ensures the screen loads quickly and remains responsive
-        InteractionManager.runAfterInteractions(() => {
+        // Defer TDEE calculation until the JS thread is idle so the screen renders first.
+        // The timeout guarantees it still runs if the thread never goes idle.
+        requestIdleCallback(() => {
           calculateTDEEAsync(profileSnapshot, weightSnapshot, foodSnapshot, fastingSnapshot, thisCalculationId);
-        });
+        }, { timeout: 500 });
       } else {
         console.log(`[DASHBOARD] loadData data unchanged AND nutritionTarget exists, using existing calculation (hash: ${currentHash.substring(0, 12)}...)`);
       }
