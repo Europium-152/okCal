@@ -12,6 +12,7 @@ import {
   ActivityIndicator,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
+import { StatusBar } from 'expo-status-bar';
 import { RootStackScreenProps } from '@/navigation/types';
 import { Ionicons } from '@expo/vector-icons';
 import { getFoodEntries, getRecipes, getAppSettings } from '@/utils/storage';
@@ -22,7 +23,9 @@ import { DEFAULT_OFF_REGION } from '@/utils/offRegion';
 import { lookupProductByBarcode, searchOFFFoods } from '@/services/foodLookup';
 import { OfflineFoodItem } from '@/services/offlineFoodSearch';
 import OfflineFoodSearch from '@/components/add-food/OfflineFoodSearch';
-import * as ImagePicker from 'expo-image-picker';
+import { pickFromLibrary, requestCameraAccess, PhotoSource } from '@/utils/pickPhoto';
+import FoodCamera from '@/components/add-food/FoodCamera';
+import PhotoReview from '@/components/add-food/PhotoReview';
 import { processFoodImage, processFoodDescription, EstimatedFood } from '@/services/aiService';
 import BarcodeScanner from '@/components/BarcodeScanner';
 import { parseDecimal } from '@/utils/parseDecimal';
@@ -65,7 +68,9 @@ export default function AddIngredient({ navigation, route }: RootStackScreenProp
   const [searchQuery, setSearchQuery] = useState('');
   const [searchResults, setSearchResults] = useState<UnifiedFoodItem[]>([]);
   const [searching, setSearching] = useState(false);
+  const [photo, setPhoto] = useState<{ uri: string; source: PhotoSource } | null>(null);
   const [photoContext, setPhotoContext] = useState('');
+  const [cameraOpen, setCameraOpen] = useState(false);
   const [textDescription, setTextDescription] = useState('');
   const [historySearchQuery, setHistorySearchQuery] = useState('');
   const [historyEntries, setHistoryEntries] = useState<FoodEntry[]>([]);
@@ -217,13 +222,19 @@ export default function AddIngredient({ navigation, route }: RootStackScreenProp
         'Error',
         `${error?.message || 'Failed to process the image.'} You can also enter it manually.`,
         [
-          { text: 'Try Again', onPress: () => setInputMethod('photo') },
-          { text: 'Cancel', onPress: () => setInputMethod('select') },
+          // The review screen is still showing, with the photo and hint intact
+          { text: 'Try Again' },
+          {
+            text: 'Cancel',
+            onPress: () => {
+              discardPhoto();
+              setInputMethod('select');
+            },
+          },
         ]
       );
     } finally {
       setLoading(false);
-      setPhotoContext('');
     }
   };
 
@@ -282,39 +293,24 @@ export default function AddIngredient({ navigation, route }: RootStackScreenProp
     }
   };
 
-  const handleTakePhoto = async () => {
-    const permissionResult = await ImagePicker.requestCameraPermissionsAsync();
-    if (!permissionResult.granted) {
-      Alert.alert('Permission Required', 'Camera permission is required');
+  // Also used to retake / choose another: cancelling keeps any current photo
+  const handlePickPhoto = async (source: PhotoSource) => {
+    if (source === 'camera') {
+      if (await requestCameraAccess()) setCameraOpen(true);
       return;
     }
-
-    const result = await ImagePicker.launchCameraAsync({
-      mediaTypes: ImagePicker.MediaTypeOptions.Images,
-      quality: 0.8,
-    });
-
-    if (!result.canceled) {
-      await processPhoto(result.assets[0].uri);
-    }
+    const uri = await pickFromLibrary();
+    if (uri) setPhoto({ uri, source });
   };
 
-  const handlePickPhoto = async () => {
-    const { status } = await ImagePicker.requestMediaLibraryPermissionsAsync();
-    if (status !== 'granted') {
-      Alert.alert('Permission Required', 'Photo library access is needed to select photos.');
-      return;
-    }
+  const handleCapture = (uri: string) => {
+    setPhoto({ uri, source: 'camera' });
+    setCameraOpen(false);
+  };
 
-    const result = await ImagePicker.launchImageLibraryAsync({
-      mediaTypes: ['images'],
-      allowsEditing: false,
-      quality: 0.8,
-    });
-
-    if (!result.canceled && result.assets[0]) {
-      await processPhoto(result.assets[0].uri);
-    }
+  const discardPhoto = () => {
+    setPhoto(null);
+    setPhotoContext('');
   };
 
   const loadHistoryEntries = async () => {
@@ -681,6 +677,31 @@ export default function AddIngredient({ navigation, route }: RootStackScreenProp
       );
     }
 
+    if (cameraOpen) {
+      return (
+        <SafeAreaView style={styles.cameraScreen} edges={['top']}>
+          <StatusBar style="light" />
+          <FoodCamera onCapture={handleCapture} onClose={() => setCameraOpen(false)} />
+        </SafeAreaView>
+      );
+    }
+
+    if (photo) {
+      return (
+        <SafeAreaView style={styles.container} edges={['top']}>
+          <PhotoReview
+            photoUri={photo.uri}
+            source={photo.source}
+            hint={photoContext}
+            onHintChange={setPhotoContext}
+            onAnalyze={() => processPhoto(photo.uri)}
+            onReplacePhoto={() => handlePickPhoto(photo.source)}
+            onBack={discardPhoto}
+          />
+        </SafeAreaView>
+      );
+    }
+
     return (
       <SafeAreaView style={styles.container} edges={['top', 'bottom']}>
         <View style={styles.header}>
@@ -692,21 +713,7 @@ export default function AddIngredient({ navigation, route }: RootStackScreenProp
         </View>
 
         <KeyboardAwareScrollView style={styles.photoContainer}>
-          <View style={styles.photoContextSection}>
-            <Text style={styles.photoLabel}>Hint (Optional)</Text>
-            <TextInput
-              style={styles.photoInput}
-              placeholder="e.g., homemade lasagna"
-              value={photoContext}
-              onChangeText={setPhotoContext}
-              multiline
-            />
-            <Text style={styles.contextHint}>
-              Provide hints about what's in the photo to help the AI estimate calories more accurately
-            </Text>
-          </View>
-
-          <TouchableOpacity style={styles.photoMethodCard} onPress={handleTakePhoto}>
+          <TouchableOpacity style={styles.photoMethodCard} onPress={() => handlePickPhoto('camera')}>
             <View style={styles.photoMethodIcon}>
               <Ionicons name="camera-outline" size={40} color={Colors.primary} />
             </View>
@@ -716,7 +723,7 @@ export default function AddIngredient({ navigation, route }: RootStackScreenProp
             </Text>
           </TouchableOpacity>
 
-          <TouchableOpacity style={styles.photoMethodCard} onPress={handlePickPhoto}>
+          <TouchableOpacity style={styles.photoMethodCard} onPress={() => handlePickPhoto('library')}>
             <View style={styles.photoMethodIcon}>
               <Ionicons name="images-outline" size={40} color={Colors.primary} />
             </View>
@@ -1074,6 +1081,10 @@ const styles = StyleSheet.create({
   resultMacros: {
     fontSize: 13,
     color: '#666',
+  },
+  cameraScreen: {
+    flex: 1,
+    backgroundColor: '#000',
   },
   photoContainer: {
     padding: 16,

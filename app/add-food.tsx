@@ -16,13 +16,15 @@ import { OfflineFoodItem } from '@/services/offlineFoodSearch';
 import { formatCalories, formatMacro } from '@/utils/nutritionCalculator';
 import { parseDate } from '@/utils/dateHelpers';
 import { getHistoryItems } from '@/utils/historyItems';
-import * as ImagePicker from 'expo-image-picker';
+import { pickFromLibrary, requestCameraAccess, PhotoSource } from '@/utils/pickPhoto';
+import FoodCamera from '@/components/add-food/FoodCamera';
 import { processFoodImage, processFoodDescription, EstimatedFood } from '@/services/aiService';
 import { useNutritionForm } from '@/hooks/useNutritionForm';
 import { useDateTimeEntry } from '@/hooks/useDateTimeEntry';
 import LoadingView from '@/components/add-food/LoadingView';
 import InputMethodSelector from '@/components/add-food/InputMethodSelector';
 import PhotoFoodInput from '@/components/add-food/PhotoFoodInput';
+import PhotoReview from '@/components/add-food/PhotoReview';
 import TextFoodInput from '@/components/add-food/TextFoodInput';
 import SearchFoodInput from '@/components/add-food/SearchFoodInput';
 import OfflineFoodSearch from '@/components/add-food/OfflineFoodSearch';
@@ -59,9 +61,6 @@ function AddFoodContent({
 
   const [inputMethod, setInputMethod] = useState<InputMethod>('select');
 
-  useEffect(() => {
-    onFullBleedChange(inputMethod === 'barcode');
-  }, [inputMethod, onFullBleedChange]);
   const [foodDatabase, setFoodDatabase] = useState<FoodDatabase>('US');
   const [offSearchRegion, setOffSearchRegion] = useState<OFFSearchRegion>(DEFAULT_OFF_REGION);
 
@@ -76,8 +75,14 @@ function AddFoodContent({
   const [searchResults, setSearchResults] = useState<UnifiedFoodItem[]>([]);
   const [searching, setSearching] = useState(false);
 
-  // Photo context state
+  // Photo awaiting analysis, and the optional hint for it
+  const [photo, setPhoto] = useState<{ uri: string; source: PhotoSource } | null>(null);
   const [photoContext, setPhotoContext] = useState('');
+  const [cameraOpen, setCameraOpen] = useState(false);
+
+  useEffect(() => {
+    onFullBleedChange(inputMethod === 'barcode' || cameraOpen);
+  }, [inputMethod, cameraOpen, onFullBleedChange]);
 
   // Text description state
   const [textDescription, setTextDescription] = useState('');
@@ -194,50 +199,47 @@ function AddFoodContent({
     }
   };
 
-  const handlePhotoCapture = async () => {
-    // Request camera permissions
-    const { status } = await ImagePicker.requestCameraPermissionsAsync();
-    if (status !== 'granted') {
-      Alert.alert('Permission Required', 'Camera access is needed to take photos of your food.');
-      setInputMethod('select');
-      return;
-    }
-
-    // Launch camera
-    const result = await ImagePicker.launchCameraAsync({
-      mediaTypes: ['images'],
-      allowsEditing: false,
-      quality: 0.8,
-    });
-
-    if (!result.canceled && result.assets[0]) {
-      await processPhoto(result.assets[0].uri);
+  const handleTakePhoto = async () => {
+    if (await requestCameraAccess()) {
+      setCameraOpen(true);
     } else {
       setInputMethod('select');
     }
   };
 
-  const handlePhotoSelection = async () => {
-    // Request media library permissions
-    const { status } = await ImagePicker.requestMediaLibraryPermissionsAsync();
-    if (status !== 'granted') {
-      Alert.alert('Permission Required', 'Photo library access is needed to select photos.');
-      setInputMethod('select');
-      return;
-    }
-
-    // Launch image picker
-    const result = await ImagePicker.launchImageLibraryAsync({
-      mediaTypes: ['images'],
-      allowsEditing: false,
-      quality: 0.8,
-    });
-
-    if (!result.canceled && result.assets[0]) {
-      await processPhoto(result.assets[0].uri);
+  const handleSelectPhoto = async () => {
+    const uri = await pickFromLibrary();
+    if (uri) {
+      setPhoto({ uri, source: 'library' });
     } else {
       setInputMethod('select');
     }
+  };
+
+  const handleCapture = (uri: string) => {
+    setPhoto({ uri, source: 'camera' });
+    setCameraOpen(false);
+  };
+
+  // Closing the camera during a retake goes back to the photo already taken
+  const handleCloseCamera = () => {
+    setCameraOpen(false);
+    if (!photo) setInputMethod('select');
+  };
+
+  // Retake / choose another: cancelling keeps the current photo
+  const handleReplacePhoto = async (source: PhotoSource) => {
+    if (source === 'camera') {
+      if (await requestCameraAccess()) setCameraOpen(true);
+      return;
+    }
+    const uri = await pickFromLibrary();
+    if (uri) setPhoto({ uri, source });
+  };
+
+  const discardPhoto = () => {
+    setPhoto(null);
+    setPhotoContext('');
   };
 
   // Helper function to convert date and time strings to timestamp
@@ -268,8 +270,15 @@ function AddFoodContent({
         'Error',
         `${error?.message || 'Failed to process the image.'} You can also enter it manually.`,
         [
-          { text: 'Try Again', onPress: () => setInputMethod('photo') },
-          { text: 'Cancel', onPress: () => setInputMethod('select') },
+          // The review screen is still showing, with the photo and hint intact
+          { text: 'Try Again' },
+          {
+            text: 'Cancel',
+            onPress: () => {
+              discardPhoto();
+              setInputMethod('select');
+            },
+          },
         ]
       );
     } finally {
@@ -543,12 +552,28 @@ function AddFoodContent({
       return <LoadingView message="Analyzing your food..." submessage="This may take a few moments" />;
     }
 
+    if (cameraOpen) {
+      return <FoodCamera onCapture={handleCapture} onClose={handleCloseCamera} />;
+    }
+
+    if (photo) {
+      return (
+        <PhotoReview
+          photoUri={photo.uri}
+          source={photo.source}
+          hint={photoContext}
+          onHintChange={setPhotoContext}
+          onAnalyze={() => processPhoto(photo.uri)}
+          onReplacePhoto={() => handleReplacePhoto(photo.source)}
+          onBack={discardPhoto}
+        />
+      );
+    }
+
     return (
       <PhotoFoodInput
-        photoContext={photoContext}
-        onPhotoContextChange={setPhotoContext}
-        onTakePhoto={handlePhotoCapture}
-        onSelectPhoto={handlePhotoSelection}
+        onTakePhoto={handleTakePhoto}
+        onSelectPhoto={handleSelectPhoto}
         onCancel={() => setInputMethod('select')}
       />
     );

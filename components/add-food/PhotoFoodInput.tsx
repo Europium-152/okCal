@@ -1,20 +1,16 @@
 import React from 'react';
 import { Colors } from '@/constants/colors';
-import { View, Text, TouchableOpacity, TextInput, StyleSheet } from 'react-native';
+import { View, Text, TouchableOpacity, StyleSheet } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import KeyboardAwareScrollView from '@/components/KeyboardAwareScrollView';
 
 interface PhotoFoodInputProps {
-  photoContext: string;
-  onPhotoContextChange: (text: string) => void;
   onTakePhoto: () => void;
   onSelectPhoto: () => void;
   onCancel: () => void;
 }
 
 export default function PhotoFoodInput({
-  photoContext,
-  onPhotoContextChange,
   onTakePhoto,
   onSelectPhoto,
   onCancel,
@@ -30,26 +26,6 @@ export default function PhotoFoodInput({
         </TouchableOpacity>
 
         <Text style={styles.selectionTitle}>Take or Select Photo</Text>
-
-        {/* Optional Hint Input */}
-        <View style={styles.contextContainer}>
-          <Text style={styles.contextLabel}>
-            Hint (Optional)
-          </Text>
-          <TextInput
-            style={styles.contextInput}
-            value={photoContext}
-            onChangeText={onPhotoContextChange}
-            placeholder="e.g., homemade lasagna, grilled chicken breast"
-            placeholderTextColor="#999"
-            multiline
-            numberOfLines={3}
-            textAlignVertical="top"
-          />
-          <Text style={styles.contextHint}>
-            Provide hints about what's in the photo to help the AI estimate calories more accurately
-          </Text>
-        </View>
 
         <TouchableOpacity
           style={styles.methodCard}
@@ -105,31 +81,6 @@ const styles = StyleSheet.create({
     color: '#1a1a1a',
     marginBottom: 24,
     textAlign: 'center',
-  },
-  contextContainer: {
-    marginBottom: 24,
-  },
-  contextLabel: {
-    fontSize: 14,
-    fontWeight: '600',
-    color: '#333',
-    marginBottom: 8,
-  },
-  contextInput: {
-    backgroundColor: 'white',
-    borderWidth: 1,
-    borderColor: '#e0e0e0',
-    borderRadius: 8,
-    padding: 12,
-    fontSize: 16,
-    color: '#333',
-    minHeight: 80,
-  },
-  contextHint: {
-    fontSize: 12,
-    color: '#666',
-    marginTop: 8,
-    fontStyle: 'italic',
   },
   methodCard: {
     backgroundColor: 'white',

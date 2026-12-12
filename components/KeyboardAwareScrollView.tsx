@@ -17,6 +17,8 @@ interface KeyboardAwareScrollViewProps extends ScrollViewProps {
   footer?: React.ReactNode;
   /** Style for the outer wrapper (the ScrollView's own `style` is applied to the scroll area). */
   containerStyle?: StyleProp<ViewStyle>;
+  /** Ref to the inner ScrollView, for screens that need to scroll it themselves. */
+  scrollRef?: React.Ref<React.ComponentRef<typeof ScrollView>>;
 }
 
 /**
@@ -28,6 +30,7 @@ interface KeyboardAwareScrollViewProps extends ScrollViewProps {
 export default function KeyboardAwareScrollView({
   footer,
   containerStyle,
+  scrollRef,
   children,
   ...scrollProps
 }: KeyboardAwareScrollViewProps) {
@@ -77,6 +80,7 @@ export default function KeyboardAwareScrollView({
       style={[styles.container, containerStyle, { paddingBottom: inset }]}
     >
       <ScrollView
+        ref={scrollRef}
         {...keyboardScrollProps}
         automaticallyAdjustKeyboardInsets
         {...scrollProps}
