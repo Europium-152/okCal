@@ -1,0 +1,6304 @@
+{
+  "Foods": [
+    {
+      "description": "Farro perlato, crudo",
+      "energy": 353,
+      "fat": 2.4,
+      "carb": 69.3,
+      "protein": 14.6
+    },
+    {
+      "description": "Farro perlato, cotto, bollito",
+      "energy": 178,
+      "fat": 1.0,
+      "carb": 37.3,
+      "protein": 6.2
+    },
+    {
+      "description": "Frumento duro",
+      "energy": 332,
+      "fat": 2.9,
+      "carb": 62.5,
+      "protein": 13.0
+    },
+    {
+      "description": "Frumento tenero",
+      "energy": 336,
+      "fat": 2.6,
+      "carb": 65.2,
+      "protein": 12.3
+    },
+    {
+      "description": "Couscous, crudo",
+      "energy": 361,
+      "fat": 1.1,
+      "carb": 76.5,
+      "protein": 13.7
+    },
+    {
+      "description": "Couscous, cotto",
+      "energy": 179,
+      "fat": 1.1,
+      "carb": 39.7,
+      "protein": 3.6
+    },
+    {
+      "description": "Grano saraceno",
+      "energy": 329,
+      "fat": 3.3,
+      "carb": 61.2,
+      "protein": 12.4
+    },
+    {
+      "description": "Mais",
+      "energy": 357,
+      "fat": 3.8,
+      "carb": 75.1,
+      "protein": 9.2
+    },
+    {
+      "description": "Mais, dolce, in scatola, sgocciolato",
+      "energy": 105,
+      "fat": 1.3,
+      "carb": 20.5,
+      "protein": 3.4
+    },
+    {
+      "description": "Polenta, cruda",
+      "energy": 323,
+      "fat": 0.7,
+      "carb": 72.7,
+      "protein": 8.0
+    },
+    {
+      "description": "Polenta, cotta",
+      "energy": 73,
+      "fat": 0.04,
+      "carb": 17.8,
+      "protein": 0.9
+    },
+    {
+      "description": "Miglio",
+      "energy": 343,
+      "fat": 3.9,
+      "carb": 64.9,
+      "protein": 11.8
+    },
+    {
+      "description": "Miglio, decorticato",
+      "energy": 342,
+      "fat": 4.2,
+      "carb": 67.8,
+      "protein": 11.0
+    },
+    {
+      "description": "Orzo perlato",
+      "energy": 346,
+      "fat": 1.5,
+      "carb": 73.7,
+      "protein": 9.4
+    },
+    {
+      "description": "Orzo perlato, cotto, bollito",
+      "energy": 118,
+      "fat": 0.6,
+      "carb": 26.4,
+      "protein": 2.6
+    },
+    {
+      "description": "Quinoa, cruda",
+      "energy": 376,
+      "fat": 8.1,
+      "carb": 57.8,
+      "protein": 15.4
+    },
+    {
+      "description": "Quinoa, cotta, bollita",
+      "energy": 140,
+      "fat": 2.5,
+      "carb": 24.3,
+      "protein": 4.8
+    },
+    {
+      "description": "Riso, brillato",
+      "energy": 334,
+      "fat": 0.4,
+      "carb": 80.4,
+      "protein": 6.7
+    },
+    {
+      "description": "Riso, brillato, cotto, bollito",
+      "energy": 100,
+      "fat": 0.1,
+      "carb": 24.2,
+      "protein": 2.0
+    },
+    {
+      "description": "Riso, integrale",
+      "energy": 341,
+      "fat": 1.9,
+      "carb": 77.4,
+      "protein": 7.5
+    },
+    {
+      "description": "Riso, integrale, cotto, bollito",
+      "energy": 113,
+      "fat": 0.6,
+      "carb": 25.5,
+      "protein": 2.5
+    },
+    {
+      "description": "Riso, parboiled",
+      "energy": 338,
+      "fat": 0.3,
+      "carb": 81.3,
+      "protein": 7.4
+    },
+    {
+      "description": "Riso, parboiled, cotto, bollito",
+      "energy": 97,
+      "fat": 0.1,
+      "carb": 23.3,
+      "protein": 2.1
+    },
+    {
+      "description": "Riso Basmati, crudo",
+      "energy": 367,
+      "fat": 1.9,
+      "carb": 82.9,
+      "protein": 9.0
+    },
+    {
+      "description": "Riso Basmati, cotto, bollito",
+      "energy": 113,
+      "fat": 0.6,
+      "carb": 25.2,
+      "protein": 3.0
+    },
+    {
+      "description": "Riso Venere, crudo",
+      "energy": 355,
+      "fat": 1.3,
+      "carb": 80.4,
+      "protein": 7.8
+    },
+    {
+      "description": "Riso Venere, cotto, bollito",
+      "energy": 160,
+      "fat": 0.3,
+      "carb": 36.9,
+      "protein": 3.5
+    },
+    {
+      "description": "Crusca di frumento",
+      "energy": 290,
+      "fat": 5.5,
+      "carb": 26.6,
+      "protein": 14.1
+    },
+    {
+      "description": "Farina d'avena",
+      "energy": 378,
+      "fat": 7.1,
+      "carb": 66.3,
+      "protein": 12.6
+    },
+    {
+      "description": "Farina d'orzo",
+      "energy": 333,
+      "fat": 1.9,
+      "carb": 68.4,
+      "protein": 10.6
+    },
+    {
+      "description": "Farina di frumento, tipo 00",
+      "energy": 323,
+      "fat": 0.7,
+      "carb": 71.6,
+      "protein": 11.0
+    },
+    {
+      "description": "Farina di frumento, tipo 0",
+      "energy": 321,
+      "fat": 1.0,
+      "carb": 69.5,
+      "protein": 11.5
+    },
+    {
+      "description": "Farina di frumento, integrale",
+      "energy": 313,
+      "fat": 1.9,
+      "carb": 61.8,
+      "protein": 11.9
+    },
+    {
+      "description": "Farina di frumento, duro",
+      "energy": 330,
+      "fat": 2.8,
+      "carb": 63.2,
+      "protein": 12.9
+    },
+    {
+      "description": "Farina di mais",
+      "energy": 341,
+      "fat": 2.7,
+      "carb": 73.5,
+      "protein": 8.7
+    },
+    {
+      "description": "Farina di riso",
+      "energy": 332,
+      "fat": 0.5,
+      "carb": 79.1,
+      "protein": 7.3
+    },
+    {
+      "description": "Farina di segale",
+      "energy": 342,
+      "fat": 2.0,
+      "carb": 67.8,
+      "protein": 11.7
+    },
+    {
+      "description": "Farina di soia",
+      "energy": 469,
+      "fat": 23.5,
+      "carb": 23.4,
+      "protein": 36.8
+    },
+    {
+      "description": "Mais, amido",
+      "energy": 328,
+      "fat": 0.0,
+      "carb": 87.0,
+      "protein": 0.3
+    },
+    {
+      "description": "Semola",
+      "energy": 346,
+      "fat": 0.5,
+      "carb": 76.9,
+      "protein": 11.5
+    },
+    {
+      "description": "Farina di manioca",
+      "energy": 332,
+      "fat": 0.2,
+      "carb": 87.2,
+      "protein": 0.6
+    },
+    {
+      "description": "Germe di frumento",
+      "energy": 378,
+      "fat": 10.0,
+      "carb": 43.5,
+      "protein": 26.0
+    },
+    {
+      "description": "Pane al malto",
+      "energy": 278,
+      "fat": 2.4,
+      "carb": 56.6,
+      "protein": 8.3
+    },
+    {
+      "description": "Pane di segale",
+      "energy": 228,
+      "fat": 1.7,
+      "carb": 45.4,
+      "protein": 8.3
+    },
+    {
+      "description": "Pane bianco",
+      "energy": 268,
+      "fat": 0.5,
+      "carb": 59.5,
+      "protein": 8.1
+    },
+    {
+      "description": "Pane di tipo semintegrale",
+      "energy": 239,
+      "fat": 0.3,
+      "carb": 52.0,
+      "protein": 8.3
+    },
+    {
+      "description": "Pane di tipo integrale",
+      "energy": 224,
+      "fat": 1.3,
+      "carb": 44.1,
+      "protein": 8.5
+    },
+    {
+      "description": "Pane formato rosetta",
+      "energy": 275,
+      "fat": 1.9,
+      "carb": 57.6,
+      "protein": 9.0
+    },
+    {
+      "description": "Pangrattato",
+      "energy": 357,
+      "fat": 2.1,
+      "carb": 77.8,
+      "protein": 10.1
+    },
+    {
+      "description": "Panini al latte",
+      "energy": 298,
+      "fat": 8.7,
+      "carb": 48.1,
+      "protein": 9.0
+    },
+    {
+      "description": "Panini all'olio",
+      "energy": 288,
+      "fat": 5.8,
+      "carb": 52.6,
+      "protein": 7.7
+    },
+    {
+      "description": "Pane azzimo",
+      "energy": 365,
+      "fat": 1.0,
+      "carb": 81.7,
+      "protein": 10.7
+    },
+    {
+      "description": "Pizza bianca",
+      "energy": 306,
+      "fat": 5.9,
+      "carb": 57.9,
+      "protein": 7.9
+    },
+    {
+      "description": "Pizza con pomodoro",
+      "energy": 248,
+      "fat": 6.6,
+      "carb": 40.7,
+      "protein": 7.6
+    },
+    {
+      "description": "Pizza con pomodoro e mozzarella",
+      "energy": 255,
+      "fat": 7.6,
+      "carb": 35.5,
+      "protein": 12.1
+    },
+    {
+      "description": "Pasta di semola",
+      "energy": 341,
+      "fat": 1.2,
+      "carb": 72.7,
+      "protein": 13.5
+    },
+    {
+      "description": "Pasta di semola, cotta, bollita",
+      "energy": 175,
+      "fat": 0.6,
+      "carb": 37.3,
+      "protein": 6.9
+    },
+    {
+      "description": "Pasta di semola, integrale",
+      "energy": 330,
+      "fat": 2.2,
+      "carb": 64.8,
+      "protein": 13.3
+    },
+    {
+      "description": "Pasta di semola, integrale, cotta, bollita",
+      "energy": 182,
+      "fat": 1.2,
+      "carb": 36.0,
+      "protein": 7.4
+    },
+    {
+      "description": "Pasta all'uovo, secca",
+      "energy": 346,
+      "fat": 2.4,
+      "carb": 71.0,
+      "protein": 13.0
+    },
+    {
+      "description": "Pasta all'uovo, secca, cotta, bollita",
+      "energy": 123,
+      "fat": 0.8,
+      "carb": 25.5,
+      "protein": 4.6
+    },
+    {
+      "description": "Ravioli, crudi, freschi",
+      "energy": 265,
+      "fat": 7.3,
+      "carb": 40.7,
+      "protein": 10.6
+    },
+    {
+      "description": "Ravioli, cotti",
+      "energy": 177,
+      "fat": 4.6,
+      "carb": 27.5,
+      "protein": 7.2
+    },
+    {
+      "description": "Tortellini, freschi",
+      "energy": 302,
+      "fat": 7.1,
+      "carb": 49.9,
+      "protein": 12.2
+    },
+    {
+      "description": "Tortellini, freschi, cotti",
+      "energy": 158,
+      "fat": 3.7,
+      "carb": 26.0,
+      "protein": 6.4
+    },
+    {
+      "description": "Tortellini, secchi",
+      "energy": 379,
+      "fat": 10.8,
+      "carb": 57.6,
+      "protein": 15.7
+    },
+    {
+      "description": "Biscotti, frollini",
+      "energy": 426,
+      "fat": 13.8,
+      "carb": 71.7,
+      "protein": 7.2
+    },
+    {
+      "description": "Biscotti, integrali",
+      "energy": 419,
+      "fat": 12.3,
+      "carb": 70.8,
+      "protein": 7.8
+    },
+    {
+      "description": "Biscotti, secchi",
+      "energy": 404,
+      "fat": 7.9,
+      "carb": 80.4,
+      "protein": 6.6
+    },
+    {
+      "description": "Biscotti, alla soia",
+      "energy": 375,
+      "fat": 6.1,
+      "carb": 70.8,
+      "protein": 11.5
+    },
+    {
+      "description": "Biscotti, integrali, con soia",
+      "energy": 464,
+      "fat": 20.4,
+      "carb": 60.4,
+      "protein": 11.5
+    },
+    {
+      "description": "Biscotti, wafers",
+      "energy": 452,
+      "fat": 15.0,
+      "carb": 76.2,
+      "protein": 7.1
+    },
+    {
+      "description": "Crackers, al formaggio",
+      "energy": 498,
+      "fat": 25.5,
+      "carb": 59.2,
+      "protein": 10.1
+    },
+    {
+      "description": "Crackers, alla soia",
+      "energy": 421,
+      "fat": 11.7,
+      "carb": 67.7,
+      "protein": 13.1
+    },
+    {
+      "description": "Crackers, salati",
+      "energy": 386,
+      "fat": 10.0,
+      "carb": 67.5,
+      "protein": 9.4
+    },
+    {
+      "description": "Crackers, integrali",
+      "energy": 402,
+      "fat": 11.4,
+      "carb": 61.7,
+      "protein": 12.0
+    },
+    {
+      "description": "Fette biscottate",
+      "energy": 387,
+      "fat": 6.0,
+      "carb": 75.0,
+      "protein": 11.3
+    },
+    {
+      "description": "Fette biscottate, integrali",
+      "energy": 394,
+      "fat": 10.0,
+      "carb": 63.0,
+      "protein": 14.2
+    },
+    {
+      "description": "Grissini",
+      "energy": 421,
+      "fat": 13.9,
+      "carb": 65.1,
+      "protein": 11.3
+    },
+    {
+      "description": "Cornetti",
+      "energy": 403,
+      "fat": 18.3,
+      "carb": 54.7,
+      "protein": 7.2
+    },
+    {
+      "description": "Croissants",
+      "energy": 362,
+      "fat": 20.3,
+      "carb": 38.0,
+      "protein": 8.3
+    },
+    {
+      "description": "Bastoncini di crusca di frumento",
+      "energy": 301,
+      "fat": 3.2,
+      "carb": 38.4,
+      "protein": 14.0
+    },
+    {
+      "description": "Corn flakes",
+      "energy": 367,
+      "fat": 0.8,
+      "carb": 87.4,
+      "protein": 6.6
+    },
+    {
+      "description": "Fiocchi d'avena",
+      "energy": 367,
+      "fat": 7.5,
+      "carb": 66.8,
+      "protein": 8.0
+    },
+    {
+      "description": "Muesli",
+      "energy": 374,
+      "fat": 6.0,
+      "carb": 71.7,
+      "protein": 9.7
+    },
+    {
+      "description": "Riso, soffiato, da prima colazione",
+      "energy": 354,
+      "fat": 1.0,
+      "carb": 85.1,
+      "protein": 6.0
+    },
+    {
+      "description": "Ceci, secchi",
+      "energy": 343,
+      "fat": 6.3,
+      "carb": 46.9,
+      "protein": 20.9
+    },
+    {
+      "description": "Ceci, secchi, cotti, bolliti",
+      "energy": 132,
+      "fat": 2.4,
+      "carb": 18.9,
+      "protein": 7.0
+    },
+    {
+      "description": "Ceci, in scatola, scolati",
+      "energy": 111,
+      "fat": 2.3,
+      "carb": 13.9,
+      "protein": 6.7
+    },
+    {
+      "description": "Fagioli",
+      "energy": 326,
+      "fat": 2.0,
+      "carb": 47.5,
+      "protein": 23.6
+    },
+    {
+      "description": "Fagioli, cotti, bolliti",
+      "energy": 117,
+      "fat": 0.7,
+      "carb": 17.0,
+      "protein": 7.9
+    },
+    {
+      "description": "Fagioli, Borlotti, freschi",
+      "energy": 143,
+      "fat": 0.8,
+      "carb": 22.7,
+      "protein": 10.2
+    },
+    {
+      "description": "Fagioli, Borlotti, freschi, cotti, bolliti",
+      "energy": 78,
+      "fat": 0.5,
+      "carb": 11.2,
+      "protein": 5.7
+    },
+    {
+      "description": "Fagioli, Borlotti, secchi",
+      "energy": 312,
+      "fat": 2.0,
+      "carb": 47.7,
+      "protein": 20.2
+    },
+    {
+      "description": "Fagioli, Borlotti, secchi, cotti, bolliti",
+      "energy": 106,
+      "fat": 0.4,
+      "carb": 16.4,
+      "protein": 6.9
+    },
+    {
+      "description": "Fagioli, Borlotti, in scatola, scolati",
+      "energy": 102,
+      "fat": 0.5,
+      "carb": 15.9,
+      "protein": 6.7
+    },
+    {
+      "description": "Fagioli, Cannellini, secchi",
+      "energy": 314,
+      "fat": 1.6,
+      "carb": 45.5,
+      "protein": 23.4
+    },
+    {
+      "description": "Fagioli, Cannellini, secchi, cotti, bolliti",
+      "energy": 107,
+      "fat": 0.4,
+      "carb": 14.9,
+      "protein": 8.0
+    },
+    {
+      "description": "Fagioli, Cannellini in scatola, scolati",
+      "energy": 86,
+      "fat": 0.6,
+      "carb": 12.5,
+      "protein": 6.0
+    },
+    {
+      "description": "Fagioli dall'occhio, secchi",
+      "energy": 318,
+      "fat": 1.4,
+      "carb": 50.9,
+      "protein": 22.4
+    },
+    {
+      "description": "Fagiolini a corallo, cotti, bolliti",
+      "energy": 31,
+      "fat": 0.1,
+      "carb": 4.6,
+      "protein": 1.7
+    },
+    {
+      "description": "Fagiolini, freschi",
+      "energy": 24,
+      "fat": 0.1,
+      "carb": 2.4,
+      "protein": 2.1
+    },
+    {
+      "description": "Fagiolini, surgelati, cotti, bolliti",
+      "energy": 31,
+      "fat": 0.1,
+      "carb": 4.6,
+      "protein": 1.7
+    },
+    {
+      "description": "Fave, fresche",
+      "energy": 51,
+      "fat": 0.4,
+      "carb": 4.5,
+      "protein": 5.2
+    },
+    {
+      "description": "Fave, fresche, cotte, in padella",
+      "energy": 61,
+      "fat": 0.5,
+      "carb": 5.3,
+      "protein": 6.1
+    },
+    {
+      "description": "Fave, secche",
+      "energy": 331,
+      "fat": 2.1,
+      "carb": 52.8,
+      "protein": 21.3
+    },
+    {
+      "description": "Fave, secche, sgusciate, crude",
+      "energy": 343,
+      "fat": 3.0,
+      "carb": 53.6,
+      "protein": 25.2
+    },
+    {
+      "description": "Fave, secche, sgusciate, cotte, bollite",
+      "energy": 146,
+      "fat": 1.3,
+      "carb": 22.4,
+      "protein": 11.0
+    },
+    {
+      "description": "Lenticchie, secche",
+      "energy": 319,
+      "fat": 1.0,
+      "carb": 51.1,
+      "protein": 22.7
+    },
+    {
+      "description": "Lenticchie, secche, cotte, bollite",
+      "energy": 109,
+      "fat": 0.4,
+      "carb": 16.3,
+      "protein": 6.9
+    },
+    {
+      "description": "Lenticchie, in scatola, scolate",
+      "energy": 91,
+      "fat": 0.5,
+      "carb": 15.4,
+      "protein": 5.0
+    },
+    {
+      "description": "Lupini, ammollati",
+      "energy": 119,
+      "fat": 2.4,
+      "carb": 7.1,
+      "protein": 16.4
+    },
+    {
+      "description": "Piselli, freschi",
+      "energy": 64,
+      "fat": 0.6,
+      "carb": 6.5,
+      "protein": 5.5
+    },
+    {
+      "description": "Piselli, freschi, cotti, in padella",
+      "energy": 104,
+      "fat": 1.0,
+      "carb": 11.5,
+      "protein": 9.7
+    },
+    {
+      "description": "Piselli, secchi",
+      "energy": 317,
+      "fat": 2.0,
+      "carb": 48.2,
+      "protein": 21.7
+    },
+    {
+      "description": "Piselli, in scatola, scolati",
+      "energy": 78,
+      "fat": 0.6,
+      "carb": 11.1,
+      "protein": 5.3
+    },
+    {
+      "description": "Piselli, surgelati",
+      "energy": 61,
+      "fat": 0.3,
+      "carb": 6.5,
+      "protein": 5.4
+    },
+    {
+      "description": "Soia, secca",
+      "energy": 430,
+      "fat": 19.1,
+      "carb": 23.2,
+      "protein": 36.9
+    },
+    {
+      "description": "Soia, isolato proteico",
+      "energy": 369,
+      "fat": 0.7,
+      "carb": 4.5,
+      "protein": 86.5
+    },
+    {
+      "description": "Aglio",
+      "energy": 53,
+      "fat": 0.8,
+      "carb": 1.0,
+      "protein": 8.4
+    },
+    {
+      "description": "Aglio Rosso di Castelliri",
+      "energy": 52,
+      "fat": 0.5,
+      "carb": 1.02,
+      "protein": 8.9
+    },
+    {
+      "description": "Aglio Rosso di Procerno",
+      "energy": 57,
+      "fat": 0.9,
+      "carb": 1.0,
+      "protein": 8.9
+    },
+    {
+      "description": "Aglio Rosso di Sulmona",
+      "energy": 58,
+      "fat": 1.3,
+      "carb": 1.0,
+      "protein": 8.7
+    },
+    {
+      "description": "Aglio Bianco Piacentino",
+      "energy": 47,
+      "fat": 0.6,
+      "carb": 0.9,
+      "protein": 7.2
+    },
+    {
+      "description": "Agretti, crudi",
+      "energy": 22,
+      "fat": 0.2,
+      "carb": 2.2,
+      "protein": 1.8
+    },
+    {
+      "description": "Agretti, cotti, bolliti",
+      "energy": 25,
+      "fat": 0.2,
+      "carb": 2.6,
+      "protein": 2.1
+    },
+    {
+      "description": "Asparagi di bosco, crudi",
+      "energy": 40,
+      "fat": 0.2,
+      "carb": 4.0,
+      "protein": 4.6
+    },
+    {
+      "description": "Asparagi di campo, crudi",
+      "energy": 33,
+      "fat": 0.2,
+      "carb": 3.3,
+      "protein": 3.6
+    },
+    {
+      "description": "Asparagi di campo, cotti, bolliti",
+      "energy": 34,
+      "fat": 0.2,
+      "carb": 3.4,
+      "protein": 3.8
+    },
+    {
+      "description": "Asparagi di serra, crudi",
+      "energy": 28,
+      "fat": 0.1,
+      "carb": 3.0,
+      "protein": 3.0
+    },
+    {
+      "description": "Barbabietole rosse, crude",
+      "energy": 25,
+      "fat": 0.0,
+      "carb": 4.0,
+      "protein": 1.1
+    },
+    {
+      "description": "Barbabietole rosse, cotte, bollite",
+      "energy": 43,
+      "fat": 0.0,
+      "carb": 7.8,
+      "protein": 2.1
+    },
+    {
+      "description": "Bieta, cruda",
+      "energy": 15,
+      "fat": 0.1,
+      "carb": 1.8,
+      "protein": 1.3
+    },
+    {
+      "description": "Bieta, cotta, al microonde",
+      "energy": 15,
+      "fat": 0.1,
+      "carb": 1.8,
+      "protein": 1.3
+    },
+    {
+      "description": "Bieta, cotta, bollita",
+      "energy": 18,
+      "fat": 0.1,
+      "carb": 2.1,
+      "protein": 1.5
+    },
+    {
+      "description": "Broccoletti di rapa, crudi",
+      "energy": 28,
+      "fat": 0.3,
+      "carb": 2.0,
+      "protein": 2.9
+    },
+    {
+      "description": "Broccoletti di rapa, cotti, bolliti",
+      "energy": 29,
+      "fat": 0.3,
+      "carb": 2.1,
+      "protein": 3.1
+    },
+    {
+      "description": "Broccolo a testa, cotto, bollito",
+      "energy": 34,
+      "fat": 0.4,
+      "carb": 3.2,
+      "protein": 3.1
+    },
+    {
+      "description": "Broccolo a testa, crudo",
+      "energy": 33,
+      "fat": 0.4,
+      "carb": 3.1,
+      "protein": 3.0
+    },
+    {
+      "description": "Carciofi, crudi",
+      "energy": 33,
+      "fat": 0.2,
+      "carb": 2.5,
+      "protein": 2.7
+    },
+    {
+      "description": "Carciofi, cotti, al microonde",
+      "energy": 34,
+      "fat": 0.2,
+      "carb": 2.5,
+      "protein": 2.8
+    },
+    {
+      "description": "Carciofi, cotti, bolliti",
+      "energy": 44,
+      "fat": 0.3,
+      "carb": 3.3,
+      "protein": 3.6
+    },
+    {
+      "description": "Carciofi, surgelati",
+      "energy": 32,
+      "fat": 0.2,
+      "carb": 2.5,
+      "protein": 2.7
+    },
+    {
+      "description": "Carciofo Romanesco IGP",
+      "energy": 48,
+      "fat": 0.2,
+      "carb": 6.1,
+      "protein": 3.0
+    },
+    {
+      "description": "Carciofo, verde, precoce",
+      "energy": 45,
+      "fat": 0.2,
+      "carb": 5.4,
+      "protein": 2.9
+    },
+    {
+      "description": "Carciofo, violetto, precoce",
+      "energy": 43,
+      "fat": 0.2,
+      "carb": 5.2,
+      "protein": 2.8
+    },
+    {
+      "description": "Carciofo, Spinoso sardo",
+      "energy": 45,
+      "fat": 0.2,
+      "carb": 8.9,
+      "protein": 1.9
+    },
+    {
+      "description": "Cardi, crudi",
+      "energy": 13,
+      "fat": 0.1,
+      "carb": 1.7,
+      "protein": 0.6
+    },
+    {
+      "description": "Carote, crude",
+      "energy": 41,
+      "fat": 0.2,
+      "carb": 7.6,
+      "protein": 1.1
+    },
+    {
+      "description": "Carote, cotte, al microonde",
+      "energy": 41,
+      "fat": 0.2,
+      "carb": 7.7,
+      "protein": 1.1
+    },
+    {
+      "description": "Carote, cotte, bollite",
+      "energy": 47,
+      "fat": 0.2,
+      "carb": 8.7,
+      "protein": 1.3
+    },
+    {
+      "description": "Cavolfiore, crudo",
+      "energy": 30,
+      "fat": 0.2,
+      "carb": 2.7,
+      "protein": 3.2
+    },
+    {
+      "description": "Cavolfiore, cotto, al microonde",
+      "energy": 30,
+      "fat": 0.2,
+      "carb": 2.8,
+      "protein": 3.2
+    },
+    {
+      "description": "Cavolfiore, cotto, bollito",
+      "energy": 31,
+      "fat": 0.2,
+      "carb": 2.9,
+      "protein": 3.4
+    },
+    {
+      "description": "Cavoli di Bruxelles, crudi",
+      "energy": 47,
+      "fat": 0.5,
+      "carb": 4.2,
+      "protein": 4.2
+    },
+    {
+      "description": "Cavoli di Bruxelles, cotti, bolliti",
+      "energy": 53,
+      "fat": 0.6,
+      "carb": 4.6,
+      "protein": 4.7
+    },
+    {
+      "description": "Cavolo broccolo verde ramoso, crudo",
+      "energy": 30,
+      "fat": 0.3,
+      "carb": 2.0,
+      "protein": 3.4
+    },
+    {
+      "description": "Cavolo broccolo verde ramoso, cotto, bollito",
+      "energy": 52,
+      "fat": 0.5,
+      "carb": 3.5,
+      "protein": 6.0
+    },
+    {
+      "description": "Cavolo cappuccio, rosso, crudo",
+      "energy": 22,
+      "fat": 0.2,
+      "carb": 2.7,
+      "protein": 1.9
+    },
+    {
+      "description": "Cardi, cotti, bolliti",
+      "energy": 22,
+      "fat": 0.2,
+      "carb": 2.9,
+      "protein": 1.0
+    },
+    {
+      "description": "Cavolo cappuccio, verde, crudo",
+      "energy": 24,
+      "fat": 0.1,
+      "carb": 2.5,
+      "protein": 2.1
+    },
+    {
+      "description": "Cavolo cappuccio, verde, cotto, bollito",
+      "energy": 24,
+      "fat": 0.1,
+      "carb": 2.5,
+      "protein": 2.1
+    },
+    {
+      "description": "Cavolo verza, cruda",
+      "energy": 29,
+      "fat": 0.1,
+      "carb": 3.8,
+      "protein": 2.0
+    },
+    {
+      "description": "Cavolo verza, cotto, bollito",
+      "energy": 29,
+      "fat": 0.1,
+      "carb": 3.8,
+      "protein": 2.0
+    },
+    {
+      "description": "Cetrioli, freschi",
+      "energy": 16,
+      "fat": 0.5,
+      "carb": 1.8,
+      "protein": 0.7
+    },
+    {
+      "description": "Cicoria, da taglio, coltivata, cruda",
+      "energy": 14,
+      "fat": 0.1,
+      "carb": 1.7,
+      "protein": 1.2
+    },
+    {
+      "description": "Cicoria, di campo, cruda",
+      "energy": 17,
+      "fat": 0.2,
+      "carb": 0.7,
+      "protein": 1.4
+    },
+    {
+      "description": "Cicoria, di campo, cotta, bollita",
+      "energy": 17,
+      "fat": 0.2,
+      "carb": 0.7,
+      "protein": 1.4
+    },
+    {
+      "description": "Cicoria, witloof o indivia belga, cruda",
+      "energy": 20,
+      "fat": 0.3,
+      "carb": 3.2,
+      "protein": 0.7
+    },
+    {
+      "description": "Cipolle, crude",
+      "energy": 28,
+      "fat": 0.1,
+      "carb": 5.7,
+      "protein": 1.0
+    },
+    {
+      "description": "Cipolle, cotte, bollite",
+      "energy": 39,
+      "fat": 0.1,
+      "carb": 7.8,
+      "protein": 1.4
+    },
+    {
+      "description": "Cipolline, crude",
+      "energy": 42,
+      "fat": 0.1,
+      "carb": 8.5,
+      "protein": 1.3
+    },
+    {
+      "description": "Cipolline, cotte, bollite",
+      "energy": 53,
+      "fat": 0.1,
+      "carb": 10.9,
+      "protein": 1.7
+    },
+    {
+      "description": "Finocchi, crudi",
+      "energy": 15,
+      "fat": 0.0,
+      "carb": 1.5,
+      "protein": 1.2
+    },
+    {
+      "description": "Finocchi, cotti, al microonde",
+      "energy": 15,
+      "fat": 0.0,
+      "carb": 1.5,
+      "protein": 1.2
+    },
+    {
+      "description": "Finocchi, cotti, bolliti",
+      "energy": 17,
+      "fat": 0.0,
+      "carb": 1.7,
+      "protein": 1.4
+    },
+    {
+      "description": "Fiori di zucca, freschi",
+      "energy": 18,
+      "fat": 0.4,
+      "carb": 0.5,
+      "protein": 1.7
+    },
+    {
+      "description": "Foglie di rapa, crude",
+      "energy": 27,
+      "fat": 0.1,
+      "carb": 2.8,
+      "protein": 2.6
+    },
+    {
+      "description": "Germogli di soia",
+      "energy": 54,
+      "fat": 1.4,
+      "carb": 3.0,
+      "protein": 6.2
+    },
+    {
+      "description": "Indivia, fresca",
+      "energy": 20,
+      "fat": 0.3,
+      "carb": 2.7,
+      "protein": 0.9
+    },
+    {
+      "description": "Lattuga, fresca",
+      "energy": 22,
+      "fat": 0.4,
+      "carb": 2.2,
+      "protein": 1.8
+    },
+    {
+      "description": "Lattuga, a cappuccio, fresca",
+      "energy": 22,
+      "fat": 0.2,
+      "carb": 3.0,
+      "protein": 1.5
+    },
+    {
+      "description": "Lattuga, da taglio, fresca",
+      "energy": 17,
+      "fat": 0.1,
+      "carb": 2.2,
+      "protein": 1.1
+    },
+    {
+      "description": "Lattughino, fresco",
+      "energy": 16,
+      "fat": 0.2,
+      "carb": 1.4,
+      "protein": 1.5
+    },
+    {
+      "description": "Lattughino IV gamma, fresco",
+      "energy": 16,
+      "fat": 0.2,
+      "carb": 1.4,
+      "protein": 1.4
+    },
+    {
+      "description": "Radicchio, rosso, fresco",
+      "energy": 19,
+      "fat": 0.1,
+      "carb": 1.6,
+      "protein": 1.4
+    },
+    {
+      "description": "Radicchio rosso di Treviso IGP, precoce",
+      "energy": 16,
+      "fat": 0.1,
+      "carb": 1.0,
+      "protein": 1.6
+    },
+    {
+      "description": "Radicchio rosso di Treviso IGP, tardivo",
+      "energy": 16,
+      "fat": 0.1,
+      "carb": 1.4,
+      "protein": 1.5
+    },
+    {
+      "description": "Radicchio variegato di Castelfranco IGP",
+      "energy": 16,
+      "fat": 0.1,
+      "carb": 1.4,
+      "protein": 1.3
+    },
+    {
+      "description": "Radicchio, verde, fresco",
+      "energy": 14,
+      "fat": 0.5,
+      "carb": 0.5,
+      "protein": 1.9
+    },
+    {
+      "description": "Rughetta o rucola, fresca",
+      "energy": 30,
+      "fat": 0.3,
+      "carb": 3.9,
+      "protein": 2.6
+    },
+    {
+      "description": "Scarola",
+      "energy": 19,
+      "fat": 0.3,
+      "carb": 2.3,
+      "protein": 1.1
+    },
+    {
+      "description": "Scarola IV gamma, fresca",
+      "energy": 17,
+      "fat": 0.2,
+      "carb": 2.2,
+      "protein": 0.9
+    },
+    {
+      "description": "Tarassaco o dente di leone, fresco",
+      "energy": 37,
+      "fat": 1.1,
+      "carb": 3.7,
+      "protein": 3.1
+    },
+    {
+      "description": "Melanzane, crude",
+      "energy": 23,
+      "fat": 0.4,
+      "carb": 2.6,
+      "protein": 1.0
+    },
+    {
+      "description": "Melanzane, cotte, in padella",
+      "energy": 39,
+      "fat": 0.7,
+      "carb": 5.4,
+      "protein": 1.3
+    },
+    {
+      "description": "Melanzane, cotte, al microonde",
+      "energy": 23,
+      "fat": 0.4,
+      "carb": 3.0,
+      "protein": 0.8
+    },
+    {
+      "description": "Peperoni, crudi",
+      "energy": 26,
+      "fat": 0.3,
+      "carb": 4.2,
+      "protein": 0.9
+    },
+    {
+      "description": "Peperoni, cotti, in padella",
+      "energy": 143,
+      "fat": 1.5,
+      "carb": 24.3,
+      "protein": 5.2
+    },
+    {
+      "description": "Peperoni, rossi e gialli, crudi",
+      "energy": 35,
+      "fat": 0.3,
+      "carb": 6.7,
+      "protein": 0.9
+    },
+    {
+      "description": "Peperoni, gialli, crudi",
+      "energy": 35,
+      "fat": 0.2,
+      "carb": 6.8,
+      "protein": 0.9
+    },
+    {
+      "description": "Peperoni, gialli, cotti, al microonde",
+      "energy": 41,
+      "fat": 0.2,
+      "carb": 8.1,
+      "protein": 1.1
+    },
+    {
+      "description": "Peperoni, rossi, crudi",
+      "energy": 34,
+      "fat": 0.3,
+      "carb": 6.5,
+      "protein": 0.9
+    },
+    {
+      "description": "Peperoni, rossi, cotti, al microonde",
+      "energy": 42,
+      "fat": 0.4,
+      "carb": 7.9,
+      "protein": 1.1
+    },
+    {
+      "description": "Peperoni, verdi, crudi",
+      "energy": 31,
+      "fat": 0.2,
+      "carb": 6.0,
+      "protein": 0.7
+    },
+    {
+      "description": "Porri, crudi",
+      "energy": 35,
+      "fat": 0.1,
+      "carb": 5.2,
+      "protein": 2.1
+    },
+    {
+      "description": "Porri, cotti, bolliti",
+      "energy": 35,
+      "fat": 0.1,
+      "carb": 5.3,
+      "protein": 2.1
+    },
+    {
+      "description": "Rape, crude",
+      "energy": 24,
+      "fat": 0.0,
+      "carb": 4.0,
+      "protein": 1.0
+    },
+    {
+      "description": "Rape, cotte, bollite",
+      "energy": 26,
+      "fat": 0.0,
+      "carb": 4.3,
+      "protein": 1.1
+    },
+    {
+      "description": "Ravanelli, freschi",
+      "energy": 13,
+      "fat": 0.1,
+      "carb": 1.8,
+      "protein": 0.8
+    },
+    {
+      "description": "Sedano, crudo",
+      "energy": 23,
+      "fat": 0.2,
+      "carb": 2.4,
+      "protein": 2.3
+    },
+    {
+      "description": "Sedano, cotto, al microonde",
+      "energy": 24,
+      "fat": 0.2,
+      "carb": 2.4,
+      "protein": 2.4
+    },
+    {
+      "description": "Sedano rapa, crudo",
+      "energy": 29,
+      "fat": 0.1,
+      "carb": 3.8,
+      "protein": 1.9
+    },
+    {
+      "description": "Spinaci, crudi",
+      "energy": 35,
+      "fat": 0.7,
+      "carb": 2.9,
+      "protein": 3.4
+    },
+    {
+      "description": "Spinaci, cotti, al microonde",
+      "energy": 35,
+      "fat": 0.7,
+      "carb": 3.0,
+      "protein": 3.4
+    },
+    {
+      "description": "Spinaci, cotti, bolliti",
+      "energy": 41,
+      "fat": 0.8,
+      "carb": 3.5,
+      "protein": 4.0
+    },
+    {
+      "description": "Spinaci, surgelati",
+      "energy": 15,
+      "fat": 0.0,
+      "carb": 0.0,
+      "protein": 2.8
+    },
+    {
+      "description": "Zucca gialla, fresca",
+      "energy": 29,
+      "fat": 0.1,
+      "carb": 3.5,
+      "protein": 1.1
+    },
+    {
+      "description": "Zucchine, crude",
+      "energy": 16,
+      "fat": 0.1,
+      "carb": 1.7,
+      "protein": 1.5
+    },
+    {
+      "description": "Zucchine, cotte, bollite",
+      "energy": 30,
+      "fat": 0.2,
+      "carb": 3.4,
+      "protein": 3.2
+    },
+    {
+      "description": "Zucchine, chiare",
+      "energy": 17,
+      "fat": 0.1,
+      "carb": 1.7,
+      "protein": 1.9
+    },
+    {
+      "description": "Zucchine chiare, cotte, al vapore",
+      "energy": 20,
+      "fat": 0.0,
+      "carb": 2.5,
+      "protein": 2.0
+    },
+    {
+      "description": "Zucchine chiare, cotte, in padella grigliate",
+      "energy": 29,
+      "fat": 0.2,
+      "carb": 5.7,
+      "protein": 0.0
+    },
+    {
+      "description": "Zucchine, chiare, cotte, al microonde",
+      "energy": 23,
+      "fat": 0.1,
+      "carb": 3.0,
+      "protein": 2.0
+    },
+    {
+      "description": "Zucchine, scure, crude",
+      "energy": 17,
+      "fat": 0.1,
+      "carb": 2.1,
+      "protein": 1.4
+    },
+    {
+      "description": "Zucchine, scure, cotte, al vapore",
+      "energy": 20,
+      "fat": 0.1,
+      "carb": 2.7,
+      "protein": 1.6
+    },
+    {
+      "description": "Zucchine, scure, cotte, in padella grigliate",
+      "energy": 37,
+      "fat": 0.1,
+      "carb": 5.6,
+      "protein": 2.7
+    },
+    {
+      "description": "Zucchine, scure, cotte, al microonde",
+      "energy": 23,
+      "fat": 0.0,
+      "carb": 3.5,
+      "protein": 1.8
+    },
+    {
+      "description": "Funghi coltivati, prataioli, crudi",
+      "energy": 24,
+      "fat": 0.2,
+      "carb": 0.8,
+      "protein": 3.7
+    },
+    {
+      "description": "Funghi coltivati, prataioli, cotti, in padella",
+      "energy": 46,
+      "fat": 0.4,
+      "carb": 1.5,
+      "protein": 7.0
+    },
+    {
+      "description": "Funghi coltivati, pleurotes, crudi",
+      "energy": 37,
+      "fat": 0.3,
+      "carb": 5.6,
+      "protein": 2.2
+    },
+    {
+      "description": "Funghi coltivati, pleurotes, cotti, in padella",
+      "energy": 35,
+      "fat": 0.4,
+      "carb": 5.3,
+      "protein": 2.6
+    },
+    {
+      "description": "Funghi ovuli, crudi",
+      "energy": 23,
+      "fat": 0.3,
+      "carb": 1.6,
+      "protein": 2.0
+    },
+    {
+      "description": "Funghi porcini, crudi",
+      "energy": 31,
+      "fat": 0.7,
+      "carb": 1.0,
+      "protein": 3.9
+    },
+    {
+      "description": "Tartufo, nero",
+      "energy": 48,
+      "fat": 0.5,
+      "carb": 0.7,
+      "protein": 6.0
+    },
+    {
+      "description": "Patate, crude",
+      "energy": 72,
+      "fat": 0.1,
+      "carb": 16.0,
+      "protein": 2.0
+    },
+    {
+      "description": "Patate, con buccia, cotte, bollite",
+      "energy": 88,
+      "fat": 1.0,
+      "carb": 17.9,
+      "protein": 2.1
+    },
+    {
+      "description": "Patate, cotte, arrosto",
+      "energy": 152,
+      "fat": 4.5,
+      "carb": 25.7,
+      "protein": 2.9
+    },
+    {
+      "description": "Patate, cotte, al microonde",
+      "energy": 88,
+      "fat": 1.0,
+      "carb": 17.9,
+      "protein": 2.1
+    },
+    {
+      "description": "Patate, senza buccia, cotte, bollite",
+      "energy": 74,
+      "fat": 0.1,
+      "carb": 16.9,
+      "protein": 1.8
+    },
+    {
+      "description": "Patate, fritte",
+      "energy": 192,
+      "fat": 6.7,
+      "carb": 29.9,
+      "protein": 3.9
+    },
+    {
+      "description": "Patatine, fritte, confezionate in busta",
+      "energy": 512,
+      "fat": 29.6,
+      "carb": 58.0,
+      "protein": 5.4
+    },
+    {
+      "description": "Patate novelle, crude",
+      "energy": 72,
+      "fat": 0.3,
+      "carb": 15.7,
+      "protein": 2.0
+    },
+    {
+      "description": "Patate novelle, cotte, al microonde",
+      "energy": 72,
+      "fat": 0.3,
+      "carb": 15.7,
+      "protein": 2.0
+    },
+    {
+      "description": "Patate novelle, cotte, bollte",
+      "energy": 68,
+      "fat": 0.2,
+      "carb": 14.9,
+      "protein": 1.9
+    },
+    {
+      "description": "Gnocchi di patate, crudi",
+      "energy": 164,
+      "fat": 0.3,
+      "carb": 37.9,
+      "protein": 3.9
+    },
+    {
+      "description": "Gnocchi di patate, cotti",
+      "energy": 147,
+      "fat": 0.2,
+      "carb": 34.0,
+      "protein": 3.5
+    },
+    {
+      "description": "Topinambur, cotto, bollito",
+      "energy": 52,
+      "fat": 0.1,
+      "carb": 10.6,
+      "protein": 1.6
+    },
+    {
+      "description": "Pomodori, da insalata, freschi",
+      "energy": 19,
+      "fat": 0.2,
+      "carb": 2.8,
+      "protein": 1.2
+    },
+    {
+      "description": "Pomodori, maturi, freschi",
+      "energy": 23,
+      "fat": 0.2,
+      "carb": 3.5,
+      "protein": 1.0
+    },
+    {
+      "description": "Pomodori, San Marzano, freschi",
+      "energy": 21,
+      "fat": 0.2,
+      "carb": 3.0,
+      "protein": 1.1
+    },
+    {
+      "description": "Pomodori, Nerina, verdi, freschi",
+      "energy": 21,
+      "fat": 0.4,
+      "carb": 2.8,
+      "protein": 0.9
+    },
+    {
+      "description": "Pomodori, Nerina, rossi, freschi",
+      "energy": 21,
+      "fat": 0.4,
+      "carb": 2.8,
+      "protein": 1.1
+    },
+    {
+      "description": "Pomodorini ciliegino, freschi",
+      "energy": 37,
+      "fat": 0.4,
+      "carb": 7.2,
+      "protein": 1.1
+    },
+    {
+      "description": "Pomodori, conserva",
+      "energy": 100,
+      "fat": 0.4,
+      "carb": 20.4,
+      "protein": 3.9
+    },
+    {
+      "description": "Pomodori, passata",
+      "energy": 21,
+      "fat": 0.2,
+      "carb": 3.0,
+      "protein": 1.3
+    },
+    {
+      "description": "Pomodori, pelati in scatola",
+      "energy": 22,
+      "fat": 0.5,
+      "carb": 3.0,
+      "protein": 1.2
+    },
+    {
+      "description": "Pomodori, succo",
+      "energy": 16,
+      "fat": 0.0,
+      "carb": 3.0,
+      "protein": 0.8
+    },
+    {
+      "description": "Basilico, fresco",
+      "energy": 42,
+      "fat": 0.8,
+      "carb": 5.2,
+      "protein": 3.1
+    },
+    {
+      "description": "Menta, fresca",
+      "energy": 49,
+      "fat": 0.7,
+      "carb": 5.3,
+      "protein": 3.8
+    },
+    {
+      "description": "Pepe nero",
+      "energy": 311,
+      "fat": 3.3,
+      "carb": 49.0,
+      "protein": 11.4
+    },
+    {
+      "description": "Peperoncini piccanti, freschi",
+      "energy": 30,
+      "fat": 0.5,
+      "carb": 3.8,
+      "protein": 1.8
+    },
+    {
+      "description": "Prezzemolo, fresco",
+      "energy": 30,
+      "fat": 0.6,
+      "carb": 0.0,
+      "protein": 3.7
+    },
+    {
+      "description": "Rosmarino, fresco",
+      "energy": 110,
+      "fat": 4.4,
+      "carb": 13.5,
+      "protein": 1.4
+    },
+    {
+      "description": "Salvia, fresco",
+      "energy": 132,
+      "fat": 4.6,
+      "carb": 15.6,
+      "protein": 3.9
+    },
+    {
+      "description": "Vegetali misti, surgelati",
+      "energy": 67,
+      "fat": 0.3,
+      "carb": 13.7,
+      "protein": 3.3
+    },
+    {
+      "description": "Albicocche, fresche",
+      "energy": 42,
+      "fat": 0.1,
+      "carb": 9.8,
+      "protein": 0.4
+    },
+    {
+      "description": "Albicocche, disidratate",
+      "energy": 356,
+      "fat": 1.0,
+      "carb": 80.6,
+      "protein": 5.6
+    },
+    {
+      "description": "Albicocche, sciroppate",
+      "energy": 65,
+      "fat": 0.1,
+      "carb": 16.1,
+      "protein": 0.4
+    },
+    {
+      "description": "Albicocche, secche",
+      "energy": 286,
+      "fat": 0.5,
+      "carb": 66.5,
+      "protein": 5.0
+    },
+    {
+      "description": "Cocomero, fresco",
+      "energy": 16,
+      "fat": 0.0,
+      "carb": 3.7,
+      "protein": 0.4
+    },
+    {
+      "description": "Fichi, freschi",
+      "energy": 63,
+      "fat": 0.2,
+      "carb": 14.2,
+      "protein": 0.9
+    },
+    {
+      "description": "Fichi, seccati al forno e mandorlati",
+      "energy": 305,
+      "fat": 4.2,
+      "carb": 58.2,
+      "protein": 5.2
+    },
+    {
+      "description": "Fichi, canditi",
+      "energy": 294,
+      "fat": 0.2,
+      "carb": 73.7,
+      "protein": 3.5
+    },
+    {
+      "description": "Fichi, secchi",
+      "energy": 282,
+      "fat": 2.7,
+      "carb": 58.0,
+      "protein": 3.5
+    },
+    {
+      "description": "Fichi d'india, freschi",
+      "energy": 63,
+      "fat": 0.1,
+      "carb": 13.0,
+      "protein": 0.8
+    },
+    {
+      "description": "Loti o kaki, freschi",
+      "energy": 70,
+      "fat": 0.3,
+      "carb": 16.0,
+      "protein": 0.6
+    },
+    {
+      "description": "Melagrane, fresche",
+      "energy": 68,
+      "fat": 0.2,
+      "carb": 15.9,
+      "protein": 0.5
+    },
+    {
+      "description": "Mele, fresche, senza buccia",
+      "energy": 57,
+      "fat": 0.1,
+      "carb": 13.7,
+      "protein": 0.3
+    },
+    {
+      "description": "Mele, fresche, con buccia",
+      "energy": 44,
+      "fat": 0.0,
+      "carb": 10.0,
+      "protein": 0.2
+    },
+    {
+      "description": "Mele, fresche, annurche",
+      "energy": 45,
+      "fat": 0.1,
+      "carb": 10.2,
+      "protein": 0.3
+    },
+    {
+      "description": "Mele, fresche, deliziose",
+      "energy": 46,
+      "fat": 0.1,
+      "carb": 11.1,
+      "protein": 0.2
+    },
+    {
+      "description": "Mele, fresche, golden",
+      "energy": 46,
+      "fat": 0.1,
+      "carb": 10.7,
+      "protein": 0.4
+    },
+    {
+      "description": "Mele, fresche, granny smith",
+      "energy": 42,
+      "fat": 0.1,
+      "carb": 9.4,
+      "protein": 0.5
+    },
+    {
+      "description": "Mele, fresche, imperatore",
+      "energy": 48,
+      "fat": 0.1,
+      "carb": 11.3,
+      "protein": 0.2
+    },
+    {
+      "description": "Mele, fresche, renette",
+      "energy": 43,
+      "fat": 0.1,
+      "carb": 10.0,
+      "protein": 0.3
+    },
+    {
+      "description": "Mele, disidratate",
+      "energy": 356,
+      "fat": 2.0,
+      "carb": 82.2,
+      "protein": 1.3
+    },
+    {
+      "description": "Mele cotogne, fresche",
+      "energy": 38,
+      "fat": 0.1,
+      "carb": 6.3,
+      "protein": 0.3
+    },
+    {
+      "description": "Melone, d'estate, fresco",
+      "energy": 34,
+      "fat": 0.2,
+      "carb": 7.4,
+      "protein": 0.8
+    },
+    {
+      "description": "Melone, d'inverno, fresco",
+      "energy": 24,
+      "fat": 0.2,
+      "carb": 4.9,
+      "protein": 0.5
+    },
+    {
+      "description": "Nespole, fresche",
+      "energy": 32,
+      "fat": 0.4,
+      "carb": 6.1,
+      "protein": 0.4
+    },
+    {
+      "description": "Pere, fresche, senza buccia",
+      "energy": 43,
+      "fat": 0.1,
+      "carb": 8.8,
+      "protein": 0.3
+    },
+    {
+      "description": "Pere, fresche, Abate Fetel",
+      "energy": 59,
+      "fat": 0.3,
+      "carb": 12.7,
+      "protein": 0.2
+    },
+    {
+      "description": "Pere, fresche, Coscia",
+      "energy": 42,
+      "fat": 0.1,
+      "carb": 8.6,
+      "protein": 0.3
+    },
+    {
+      "description": "Pere, fresche, Kaiser",
+      "energy": 48,
+      "fat": 0.5,
+      "carb": 9.2,
+      "protein": 0.3
+    },
+    {
+      "description": "Pere, fresche, Max-Red Barlett",
+      "energy": 50,
+      "fat": 0.4,
+      "carb": 10.0,
+      "protein": 0.3
+    },
+    {
+      "description": "Pere, fresche, William",
+      "energy": 52,
+      "fat": 0.5,
+      "carb": 10.2,
+      "protein": 0.3
+    },
+    {
+      "description": "Pere, candite",
+      "energy": 294,
+      "fat": 0.4,
+      "carb": 73.9,
+      "protein": 1.0
+    },
+    {
+      "description": "Pesche, fresche, senza buccia",
+      "energy": 30,
+      "fat": 0.1,
+      "carb": 6.1,
+      "protein": 0.8
+    },
+    {
+      "description": "Pesche, fresche, con buccia",
+      "energy": 28,
+      "fat": 0.0,
+      "carb": 5.8,
+      "protein": 0.7
+    },
+    {
+      "description": "Pesche, disidratate",
+      "energy": 364,
+      "fat": 0.9,
+      "carb": 88.0,
+      "protein": 4.8
+    },
+    {
+      "description": "Pesche, sciroppate",
+      "energy": 56,
+      "fat": 0.0,
+      "carb": 14.0,
+      "protein": 0.5
+    },
+    {
+      "description": "Pesche, secche",
+      "energy": 280,
+      "fat": 0.7,
+      "carb": 68.3,
+      "protein": 3.1
+    },
+    {
+      "description": "Peschenoci, fresche",
+      "energy": 36,
+      "fat": 0.1,
+      "carb": 7.0,
+      "protein": 1.4
+    },
+    {
+      "description": "Prugne, fresche",
+      "energy": 45,
+      "fat": 0.1,
+      "carb": 10.5,
+      "protein": 0.5
+    },
+    {
+      "description": "Prugne, gialle",
+      "energy": 30,
+      "fat": 0.1,
+      "carb": 6.6,
+      "protein": 0.5
+    },
+    {
+      "description": "Prugne, rosse",
+      "energy": 45,
+      "fat": 0.1,
+      "carb": 10.5,
+      "protein": 0.5
+    },
+    {
+      "description": "Prugne, secche",
+      "energy": 236,
+      "fat": 0.5,
+      "carb": 55.0,
+      "protein": 2.2
+    },
+    {
+      "description": "Uva, fresca",
+      "energy": 64,
+      "fat": 0.1,
+      "carb": 15.6,
+      "protein": 0.5
+    },
+    {
+      "description": "Uva, bianca, fresca",
+      "energy": 86,
+      "fat": 0.1,
+      "carb": 21.5,
+      "protein": 0.4
+    },
+    {
+      "description": "Uva, nera, fresca",
+      "energy": 53,
+      "fat": 0.1,
+      "carb": 12.6,
+      "protein": 0.5
+    },
+    {
+      "description": "Uva, secca",
+      "energy": 293,
+      "fat": 0.6,
+      "carb": 72.0,
+      "protein": 1.9
+    },
+    {
+      "description": "Uva, succo, in cartone",
+      "energy": 66,
+      "fat": 0.0,
+      "carb": 17.3,
+      "protein": 0.3
+    },
+    {
+      "description": "Ananas, fresco",
+      "energy": 42,
+      "fat": 0.0,
+      "carb": 10.0,
+      "protein": 0.5
+    },
+    {
+      "description": "Ananas, sciroppato",
+      "energy": 66,
+      "fat": 0.0,
+      "carb": 16.6,
+      "protein": 0.5
+    },
+    {
+      "description": "Anona, fresca",
+      "energy": 73,
+      "fat": 0.2,
+      "carb": 15.8,
+      "protein": 1.8
+    },
+    {
+      "description": "Avocado, fresco",
+      "energy": 238,
+      "fat": 23.0,
+      "carb": 1.8,
+      "protein": 4.4
+    },
+    {
+      "description": "Babaco, fresco",
+      "energy": 24,
+      "fat": 0.2,
+      "carb": 4.5,
+      "protein": 0.7
+    },
+    {
+      "description": "Banane, fresche",
+      "energy": 76,
+      "fat": 0.3,
+      "carb": 17.4,
+      "protein": 1.2
+    },
+    {
+      "description": "Cocco, fresco",
+      "energy": 358,
+      "fat": 35.0,
+      "carb": 4.4,
+      "protein": 3.5
+    },
+    {
+      "description": "Cocco, essiccato",
+      "energy": 669,
+      "fat": 62.0,
+      "carb": 16.4,
+      "protein": 5.6
+    },
+    {
+      "description": "Feijoa, fresca",
+      "energy": 59,
+      "fat": 0.8,
+      "carb": 9.6,
+      "protein": 0.7
+    },
+    {
+      "description": "Guava, fresca",
+      "energy": 31,
+      "fat": 0.5,
+      "carb": 3.5,
+      "protein": 0.7
+    },
+    {
+      "description": "Kiwi, freschi",
+      "energy": 48,
+      "fat": 0.6,
+      "carb": 9.0,
+      "protein": 1.2
+    },
+    {
+      "description": "Litchi, freschi",
+      "energy": 72,
+      "fat": 0.1,
+      "carb": 17.2,
+      "protein": 1.1
+    },
+    {
+      "description": "Mango, fresco",
+      "energy": 56,
+      "fat": 0.2,
+      "carb": 12.6,
+      "protein": 1.0
+    },
+    {
+      "description": "Papaia, fresca",
+      "energy": 33,
+      "fat": 0.1,
+      "carb": 6.9,
+      "protein": 0.4
+    },
+    {
+      "description": "Passiflora, fresca",
+      "energy": 64,
+      "fat": 0.3,
+      "carb": 5.7,
+      "protein": 3.0
+    },
+    {
+      "description": "Datteri, secchi",
+      "energy": 270,
+      "fat": 0.6,
+      "carb": 63.1,
+      "protein": 2.7
+    },
+    {
+      "description": "Amarene, fresche",
+      "energy": 44,
+      "fat": 0.0,
+      "carb": 10.2,
+      "protein": 0.8
+    },
+    {
+      "description": "Ciliege, fresche",
+      "energy": 48,
+      "fat": 0.1,
+      "carb": 11.0,
+      "protein": 0.8
+    },
+    {
+      "description": "Ciliege, candite",
+      "energy": 252,
+      "fat": 0.0,
+      "carb": 66.4,
+      "protein": 0.4
+    },
+    {
+      "description": "Fragole, fresche",
+      "energy": 30,
+      "fat": 0.4,
+      "carb": 5.3,
+      "protein": 0.9
+    },
+    {
+      "description": "Lamponi, freschi",
+      "energy": 49,
+      "fat": 0.6,
+      "carb": 6.5,
+      "protein": 1.0
+    },
+    {
+      "description": "Mora di rovo",
+      "energy": 42,
+      "fat": 0.0,
+      "carb": 8.1,
+      "protein": 1.3
+    },
+    {
+      "description": "Mirtilli, freschi",
+      "energy": 49,
+      "fat": 0.2,
+      "carb": 10.1,
+      "protein": 0.9
+    },
+    {
+      "description": "Ribes, freschi",
+      "energy": 52,
+      "fat": 0.0,
+      "carb": 9.7,
+      "protein": 0.9
+    },
+    {
+      "description": "Arance, fresche",
+      "energy": 37,
+      "fat": 0.2,
+      "carb": 7.8,
+      "protein": 0.7
+    },
+    {
+      "description": "Arance bionde, fresche",
+      "energy": 45,
+      "fat": 0.2,
+      "carb": 9.9,
+      "protein": 0.7
+    },
+    {
+      "description": "Arance Valencia, fresche",
+      "energy": 39,
+      "fat": 0.3,
+      "carb": 8.0,
+      "protein": 0.7
+    },
+    {
+      "description": "Arance Washington Navel, fresche",
+      "energy": 44,
+      "fat": 0.2,
+      "carb": 9.4,
+      "protein": 1.0
+    },
+    {
+      "description": "Arance rosse, fresche",
+      "energy": 45,
+      "fat": 0.2,
+      "carb": 9.9,
+      "protein": 0.7
+    },
+    {
+      "description": "Arance Moro, fresche",
+      "energy": 42,
+      "fat": 0.2,
+      "carb": 9.0,
+      "protein": 0.7
+    },
+    {
+      "description": "Arance Sanguinello, fresche",
+      "energy": 47,
+      "fat": 0.1,
+      "carb": 10.6,
+      "protein": 0.7
+    },
+    {
+      "description": "Arance Tarocco, fresche",
+      "energy": 45,
+      "fat": 0.2,
+      "carb": 10.0,
+      "protein": 0.7
+    },
+    {
+      "description": "Arance succo, fresco",
+      "energy": 33,
+      "fat": 0.0,
+      "carb": 8.2,
+      "protein": 0.5
+    },
+    {
+      "description": "Arance bionde succo, fresco",
+      "energy": 38,
+      "fat": 0.0,
+      "carb": 9.6,
+      "protein": 0.5
+    },
+    {
+      "description": "Arance rosse succo, fresco",
+      "energy": 39,
+      "fat": 0.0,
+      "carb": 9.8,
+      "protein": 0.5
+    },
+    {
+      "description": "Clementine, fresche",
+      "energy": 40,
+      "fat": 0.1,
+      "carb": 8.7,
+      "protein": 0.9
+    },
+    {
+      "description": "Limoni, freschi",
+      "energy": 16,
+      "fat": 0.0,
+      "carb": 2.5,
+      "protein": 0.6
+    },
+    {
+      "description": "Limoni, succo",
+      "energy": 10,
+      "fat": 0.0,
+      "carb": 2.5,
+      "protein": 0.2
+    },
+    {
+      "description": "Mandaranci, freschi",
+      "energy": 57,
+      "fat": 0.2,
+      "carb": 12.8,
+      "protein": 0.8
+    },
+    {
+      "description": "Mandarini, freschi",
+      "energy": 76,
+      "fat": 0.3,
+      "carb": 17.6,
+      "protein": 0.9
+    },
+    {
+      "description": "Pompelmo, fresco",
+      "energy": 29,
+      "fat": 0.0,
+      "carb": 6.2,
+      "protein": 0.6
+    },
+    {
+      "description": "Arachidi, tostate",
+      "energy": 620,
+      "fat": 50.0,
+      "carb": 8.5,
+      "protein": 29.0
+    },
+    {
+      "description": "Carrube",
+      "energy": 253,
+      "fat": 0.7,
+      "carb": 49.9,
+      "protein": 3.3
+    },
+    {
+      "description": "Castagne",
+      "energy": 174,
+      "fat": 1.7,
+      "carb": 36.7,
+      "protein": 2.9
+    },
+    {
+      "description": "Castagne, arrostite",
+      "energy": 210,
+      "fat": 2.4,
+      "carb": 41.8,
+      "protein": 3.7
+    },
+    {
+      "description": "Castagne, bollite",
+      "energy": 130,
+      "fat": 1.3,
+      "carb": 26.1,
+      "protein": 2.5
+    },
+    {
+      "description": "Castagne, secche",
+      "energy": 315,
+      "fat": 3.4,
+      "carb": 62.0,
+      "protein": 6.0
+    },
+    {
+      "description": "Mandorle dolci, secche",
+      "energy": 628,
+      "fat": 55.3,
+      "carb": 4.6,
+      "protein": 22.0
+    },
+    {
+      "description": "Nocciole, secche",
+      "energy": 671,
+      "fat": 64.1,
+      "carb": 6.1,
+      "protein": 13.8
+    },
+    {
+      "description": "Noci",
+      "energy": 589,
+      "fat": 57.7,
+      "carb": 5.5,
+      "protein": 10.5
+    },
+    {
+      "description": "Noci, secche",
+      "energy": 702,
+      "fat": 68.1,
+      "carb": 5.1,
+      "protein": 14.3
+    },
+    {
+      "description": "Noci pecan",
+      "energy": 723,
+      "fat": 71.8,
+      "carb": 7.9,
+      "protein": 7.2
+    },
+    {
+      "description": "Pinoli",
+      "energy": 604,
+      "fat": 50.3,
+      "carb": 4.0,
+      "protein": 31.9
+    },
+    {
+      "description": "Pistacchi",
+      "energy": 629,
+      "fat": 56.1,
+      "carb": 8.1,
+      "protein": 18.1
+    },
+    {
+      "description": "Pistacchio di Bronte DOP",
+      "energy": 595,
+      "fat": 48.9,
+      "carb": 7.3,
+      "protein": 24.3
+    },
+    {
+      "description": "Anacardi",
+      "energy": 604,
+      "fat": 46.0,
+      "carb": 33.0,
+      "protein": 15.0
+    },
+    {
+      "description": "Macadamia",
+      "energy": 751,
+      "fat": 76.0,
+      "carb": 5.1,
+      "protein": 8.0
+    },
+    {
+      "description": "Olive da tavola conservate",
+      "energy": 277,
+      "fat": 27.0,
+      "carb": 5.0,
+      "protein": 1.5
+    },
+    {
+      "description": "Olive, nere",
+      "energy": 243,
+      "fat": 25.1,
+      "carb": 0.8,
+      "protein": 1.6
+    },
+    {
+      "description": "Olive, verdi",
+      "energy": 148,
+      "fat": 15.0,
+      "carb": 1.0,
+      "protein": 0.8
+    },
+    {
+      "description": "Olive, verdi, in salamoia",
+      "energy": 113,
+      "fat": 11.0,
+      "carb": 1.0,
+      "protein": 1.2
+    },
+    {
+      "description": "Oliva Nocellara del Belice",
+      "energy": 211,
+      "fat": 22.1,
+      "carb": 0.06,
+      "protein": 1.4
+    },
+    {
+      "description": "Oliva Giarraffa",
+      "energy": 192,
+      "fat": 20.0,
+      "carb": 0.19,
+      "protein": 1.4
+    },
+    {
+      "description": "Succo di frutta",
+      "energy": 56,
+      "fat": 0.1,
+      "carb": 14.5,
+      "protein": 0.3
+    },
+    {
+      "description": "Cocktail di frutta sciroppata",
+      "energy": 59,
+      "fat": 0.0,
+      "carb": 14.8,
+      "protein": 0.4
+    },
+    {
+      "description": "Burro d'arachidi",
+      "energy": 625,
+      "fat": 53.7,
+      "carb": 8.0,
+      "protein": 24.9
+    },
+    {
+      "description": "Margarina, 100% vegetale",
+      "energy": 760,
+      "fat": 84.0,
+      "carb": 0.4,
+      "protein": 0.6
+    },
+    {
+      "description": "Margarina, 2/3 di grassi animali, 1/3 di grassi vegetali",
+      "energy": 760,
+      "fat": 84.0,
+      "carb": 0.4,
+      "protein": 0.7
+    },
+    {
+      "description": "Olio di oliva",
+      "energy": 899,
+      "fat": 99.9,
+      "carb": 0.0,
+      "protein": 0.0
+    },
+    {
+      "description": "Olio di oliva extra vergine",
+      "energy": 899,
+      "fat": 99.9,
+      "carb": 0.0,
+      "protein": 0.0
+    },
+    {
+      "description": "Olio di arachide",
+      "energy": 899,
+      "fat": 99.9,
+      "carb": 0.0,
+      "protein": 0.0
+    },
+    {
+      "description": "Olio di cocco",
+      "energy": 899,
+      "fat": 99.9,
+      "carb": 0.0,
+      "protein": 0.0
+    },
+    {
+      "description": "Olio di colza",
+      "energy": 899,
+      "fat": 99.9,
+      "carb": 0.0,
+      "protein": 0.0
+    },
+    {
+      "description": "Olio di germe di grano",
+      "energy": 899,
+      "fat": 99.9,
+      "carb": 0.0,
+      "protein": 0.0
+    },
+    {
+      "description": "Olio di girasole",
+      "energy": 899,
+      "fat": 99.9,
+      "carb": 0.0,
+      "protein": 0.0
+    },
+    {
+      "description": "Olio di mais",
+      "energy": 899,
+      "fat": 99.9,
+      "carb": 0.0,
+      "protein": 0.0
+    },
+    {
+      "description": "Olio di mandorle dolci",
+      "energy": 899,
+      "fat": 99.9,
+      "carb": 0.0,
+      "protein": 0.0
+    },
+    {
+      "description": "Olio di palma",
+      "energy": 899,
+      "fat": 99.9,
+      "carb": 0.0,
+      "protein": 0.0
+    },
+    {
+      "description": "Olio di sesamo",
+      "energy": 899,
+      "fat": 99.9,
+      "carb": 0.0,
+      "protein": 0.0
+    },
+    {
+      "description": "Olio di soia",
+      "energy": 899,
+      "fat": 99.9,
+      "carb": 0.0,
+      "protein": 0.0
+    },
+    {
+      "description": "Olio di vinacciolo",
+      "energy": 899,
+      "fat": 99.9,
+      "carb": 0.0,
+      "protein": 0.0
+    },
+    {
+      "description": "Olii vegetali",
+      "energy": 899,
+      "fat": 99.9,
+      "carb": 0.0,
+      "protein": 0.0
+    },
+    {
+      "description": "Bovino adulto o vitellone, tagli anteriori, crudo",
+      "energy": 145,
+      "fat": 7.0,
+      "carb": 0.0,
+      "protein": 20.5
+    },
+    {
+      "description": "Bovino adulto o vitellone, tagli posteriori, crudo",
+      "energy": 117,
+      "fat": 3.4,
+      "carb": 0.0,
+      "protein": 21.5
+    },
+    {
+      "description": "Bovino adulto o vitellone, costata, crudo",
+      "energy": 140,
+      "fat": 6.1,
+      "carb": 0.0,
+      "protein": 21.3
+    },
+    {
+      "description": "Bovino adulto o vitellone, fesa, crudo",
+      "energy": 103,
+      "fat": 1.8,
+      "carb": 0.0,
+      "protein": 21.8
+    },
+    {
+      "description": "Bovino adulto o vitellone, filetto, crudo",
+      "energy": 127,
+      "fat": 5.0,
+      "carb": 0.0,
+      "protein": 20.5
+    },
+    {
+      "description": "Bovino adulto o vitellone, girello, crudo",
+      "energy": 110,
+      "fat": 2.8,
+      "carb": 0.0,
+      "protein": 21.3
+    },
+    {
+      "description": "Bovino adulto o vitellone, lombata, crudo",
+      "energy": 134,
+      "fat": 5.2,
+      "carb": 0.0,
+      "protein": 21.8
+    },
+    {
+      "description": "Bovino adulto o vitellone, noce, crudo",
+      "energy": 106,
+      "fat": 2.3,
+      "carb": 0.0,
+      "protein": 21.3
+    },
+    {
+      "description": "Bovino adulto o vitellone, scamone, crudo",
+      "energy": 119,
+      "fat": 3.7,
+      "carb": 0.0,
+      "protein": 21.4
+    },
+    {
+      "description": "Bovino adulto o vitellone, sottofesa, crudo",
+      "energy": 111,
+      "fat": 2.6,
+      "carb": 0.0,
+      "protein": 22.0
+    },
+    {
+      "description": "Bovino adulto o vitellone, copertina di sotto, copertina di spalla, sottospalla e collo, crudo",
+      "energy": 132,
+      "fat": 5.7,
+      "carb": 0.0,
+      "protein": 20.3
+    },
+    {
+      "description": "Bovino adulto o vitellone, geretto anteriore e posteriore, crudo",
+      "energy": 112,
+      "fat": 3.2,
+      "carb": 0.0,
+      "protein": 20.9
+    },
+    {
+      "description": "Bovino adulto o vitellone, pancia, biancostato e punta di petto, crudo",
+      "energy": 171,
+      "fat": 10.2,
+      "carb": 0.0,
+      "protein": 19.7
+    },
+    {
+      "description": "Bovino adulto o vitellone, spalla, muscolo, girello e fesone, crudo",
+      "energy": 108,
+      "fat": 2.4,
+      "carb": 0.0,
+      "protein": 21.5
+    },
+    {
+      "description": "Vitello, filetto, crudo",
+      "energy": 107,
+      "fat": 2.7,
+      "carb": 0.0,
+      "protein": 20.7
+    },
+    {
+      "description": "Vitello, filetto, cotto in padella",
+      "energy": 126,
+      "fat": 3.2,
+      "carb": 0.0,
+      "protein": 24.4
+    },
+    {
+      "description": "Bufalo, solo tessuto muscolare, crudo",
+      "energy": 98,
+      "fat": 1.1,
+      "carb": 0.0,
+      "protein": 22.0
+    },
+    {
+      "description": "Cavallo, tessuto muscolare e grasso, crudo",
+      "energy": 143,
+      "fat": 6.8,
+      "carb": 0.6,
+      "protein": 19.8
+    },
+    {
+      "description": "Cavallo, solo tessuto muscolare, crudo",
+      "energy": 106,
+      "fat": 1.0,
+      "carb": 0.7,
+      "protein": 23.5
+    },
+    {
+      "description": "Agnello, crudo",
+      "energy": 159,
+      "fat": 8.8,
+      "carb": 0.0,
+      "protein": 20.0
+    },
+    {
+      "description": "Agnello, cotto, al forno",
+      "energy": 199,
+      "fat": 11.0,
+      "carb": 0.0,
+      "protein": 25.0
+    },
+    {
+      "description": "Agnello, coscio, crudo",
+      "energy": 102,
+      "fat": 2.5,
+      "carb": 0.0,
+      "protein": 20.0
+    },
+    {
+      "description": "Agnello, coscio, cotto, al forno",
+      "energy": 118,
+      "fat": 2.9,
+      "carb": 0.0,
+      "protein": 23.0
+    },
+    {
+      "description": "Agnello, costoletta, crudo",
+      "energy": 106,
+      "fat": 2.7,
+      "carb": 0.0,
+      "protein": 20.4
+    },
+    {
+      "description": "Agnello, costoletta, cotto, al forno",
+      "energy": 118,
+      "fat": 3.0,
+      "carb": 0.0,
+      "protein": 22.7
+    },
+    {
+      "description": "Capra, solo tessuto muscolare, crudo",
+      "energy": 106,
+      "fat": 2.3,
+      "carb": 0.0,
+      "protein": 21.2
+    },
+    {
+      "description": "Capretto, crudo",
+      "energy": 113,
+      "fat": 4.0,
+      "carb": 0.0,
+      "protein": 19.2
+    },
+    {
+      "description": "Pecora, solo tessuto muscolare, crudo",
+      "energy": 121,
+      "fat": 4.1,
+      "carb": 0.0,
+      "protein": 21.0
+    },
+    {
+      "description": "Maiale, coscio, crudo",
+      "energy": 110,
+      "fat": 3.2,
+      "carb": 0.0,
+      "protein": 20.2
+    },
+    {
+      "description": "Maiale, lombo, crudo",
+      "energy": 146,
+      "fat": 7.0,
+      "carb": 0.0,
+      "protein": 20.7
+    },
+    {
+      "description": "Maiale, spalla, crudo",
+      "energy": 133,
+      "fat": 6.3,
+      "carb": 0.0,
+      "protein": 19.0
+    },
+    {
+      "description": "Maiale, bistecca, crudo",
+      "energy": 157,
+      "fat": 8.0,
+      "carb": 0.0,
+      "protein": 21.3
+    },
+    {
+      "description": "Maiale, bistecca, cotto, in padella",
+      "energy": 187,
+      "fat": 9.5,
+      "carb": 0.0,
+      "protein": 25.4
+    },
+    {
+      "description": "Maiale, pesante, coscio, crudo",
+      "energy": 127,
+      "fat": 5.1,
+      "carb": 0.0,
+      "protein": 20.4
+    },
+    {
+      "description": "Maiale, pesante, lombo, crudo",
+      "energy": 172,
+      "fat": 9.9,
+      "carb": 0.0,
+      "protein": 20.8
+    },
+    {
+      "description": "Maiale, pesante, spalla, crudo",
+      "energy": 156,
+      "fat": 8.9,
+      "carb": 0.0,
+      "protein": 19.0
+    },
+    {
+      "description": "Anatra domestica, crudo",
+      "energy": 159,
+      "fat": 8.2,
+      "carb": 0.0,
+      "protein": 21.4
+    },
+    {
+      "description": "Faraona, coscio, con pelle, crudo",
+      "energy": 133,
+      "fat": 3.8,
+      "carb": 0.3,
+      "protein": 24.3
+    },
+    {
+      "description": "Faraona, coscio, senza pelle, crudo",
+      "energy": 127,
+      "fat": 3.3,
+      "carb": 0.3,
+      "protein": 24.0
+    },
+    {
+      "description": "Faraona, coscio, senza pelle, cotto, allo spiedo",
+      "energy": 194,
+      "fat": 6.1,
+      "carb": 0.3,
+      "protein": 34.4
+    },
+    {
+      "description": "Faraona, petto, senza pelle, crudo",
+      "energy": 121,
+      "fat": 1.9,
+      "carb": 0.2,
+      "protein": 25.8
+    },
+    {
+      "description": "Faraona, petto, senza pelle, cotto, allo spiedo",
+      "energy": 146,
+      "fat": 2.5,
+      "carb": 0.2,
+      "protein": 30.7
+    },
+    {
+      "description": "Gallina, crudo",
+      "energy": 194,
+      "fat": 12.3,
+      "carb": 0.0,
+      "protein": 20.9
+    },
+    {
+      "description": "Oca, crudo",
+      "energy": 373,
+      "fat": 34.4,
+      "carb": 0.0,
+      "protein": 15.8
+    },
+    {
+      "description": "Pollo, intero, con pelle, crudo",
+      "energy": 171,
+      "fat": 10.6,
+      "carb": 0.0,
+      "protein": 19.0
+    },
+    {
+      "description": "Pollo, intero, con pelle, cotto, al forno",
+      "energy": 200,
+      "fat": 10.2,
+      "carb": 0.0,
+      "protein": 27.1
+    },
+    {
+      "description": "Pollo, intero, senza pelle, crudo",
+      "energy": 110,
+      "fat": 3.6,
+      "carb": 0.0,
+      "protein": 19.4
+    },
+    {
+      "description": "Pollo, intero, senza pelle, cotto, al forno",
+      "energy": 160,
+      "fat": 5.4,
+      "carb": 0.0,
+      "protein": 27.9
+    },
+    {
+      "description": "Pollo, intero, con pelle, cotto, arrosto",
+      "energy": 245,
+      "fat": 14.7,
+      "carb": 0.0,
+      "protein": 28.3
+    },
+    {
+      "description": "Pollo, intero, senza pelle, cotto, arrosto",
+      "energy": 206,
+      "fat": 10.0,
+      "carb": 0.0,
+      "protein": 28.9
+    },
+    {
+      "description": "Pollo, ala, con pelle, crudo",
+      "energy": 196,
+      "fat": 14.3,
+      "carb": 0.0,
+      "protein": 16.7
+    },
+    {
+      "description": "Pollo, ala, con pelle, cotta, al forno",
+      "energy": 283,
+      "fat": 17.4,
+      "carb": 0.0,
+      "protein": 31.7
+    },
+    {
+      "description": "Pollo, fuso, con pelle, crudo",
+      "energy": 125,
+      "fat": 5.7,
+      "carb": 0.0,
+      "protein": 18.4
+    },
+    {
+      "description": "Pollo, fuso, con pelle, cotto, al forno",
+      "energy": 201,
+      "fat": 8.5,
+      "carb": 0.0,
+      "protein": 31.2
+    },
+    {
+      "description": "Pollo, fuso, senza pelle, crudo",
+      "energy": 107,
+      "fat": 3.7,
+      "carb": 0.0,
+      "protein": 18.5
+    },
+    {
+      "description": "Pollo, fuso, senza pelle, cotto, al forno",
+      "energy": 175,
+      "fat": 6.2,
+      "carb": 0.0,
+      "protein": 29.9
+    },
+    {
+      "description": "Pollo, petto, crudo",
+      "energy": 100,
+      "fat": 0.8,
+      "carb": 0.0,
+      "protein": 23.3
+    },
+    {
+      "description": "Pollo, petto, cotto, in padella",
+      "energy": 129,
+      "fat": 0.9,
+      "carb": 0.0,
+      "protein": 30.2
+    },
+    {
+      "description": "Pollo, sovracoscio, con pelle, crudo",
+      "energy": 196,
+      "fat": 14.0,
+      "carb": 0.0,
+      "protein": 17.4
+    },
+    {
+      "description": "Pollo, sovracoscio, con pelle, cotto, al forno",
+      "energy": 219,
+      "fat": 12.5,
+      "carb": 0.0,
+      "protein": 26.7
+    },
+    {
+      "description": "Pollo, sovracoscio, senza pelle, crudo",
+      "energy": 132,
+      "fat": 6.3,
+      "carb": 0.0,
+      "protein": 18.7
+    },
+    {
+      "description": "Pollo, sovracoscio, senza pelle, cotto, al forno",
+      "energy": 188,
+      "fat": 8.3,
+      "carb": 0.0,
+      "protein": 28.3
+    },
+    {
+      "description": "Tacchino intero, con pelle, crudo",
+      "energy": 135,
+      "fat": 6.9,
+      "carb": 0.0,
+      "protein": 18.2
+    },
+    {
+      "description": "Tacchino intero, senza pelle, crudo",
+      "energy": 109,
+      "fat": 2.4,
+      "carb": 0.0,
+      "protein": 21.9
+    },
+    {
+      "description": "Tacchino intero, senza pelle, cotto, al forno",
+      "energy": 117,
+      "fat": 2.6,
+      "carb": 0.0,
+      "protein": 23.3
+    },
+    {
+      "description": "Tacchino, coscio, con pelle, crudo",
+      "energy": 131,
+      "fat": 6.5,
+      "carb": 0.0,
+      "protein": 18.1
+    },
+    {
+      "description": "Tacchino, fesa, crudo",
+      "energy": 107,
+      "fat": 1.2,
+      "carb": 0.0,
+      "protein": 24.0
+    },
+    {
+      "description": "Tacchino, fesa, cotta, al forno",
+      "energy": 131,
+      "fat": 1.4,
+      "carb": 0.0,
+      "protein": 29.6
+    },
+    {
+      "description": "Tacchino, fuso, con pelle, crudo",
+      "energy": 126,
+      "fat": 6.0,
+      "carb": 0.0,
+      "protein": 17.9
+    },
+    {
+      "description": "Tacchino, fuso, con pelle, cotto, al forno",
+      "energy": 191,
+      "fat": 9.3,
+      "carb": 0.0,
+      "protein": 26.7
+    },
+    {
+      "description": "Tacchino, fuso, senza pelle, crudo",
+      "energy": 113,
+      "fat": 4.6,
+      "carb": 0.0,
+      "protein": 18.0
+    },
+    {
+      "description": "Tacchino, fuso, senza pelle, cotto, al forno",
+      "energy": 190,
+      "fat": 8.7,
+      "carb": 0.0,
+      "protein": 28.0
+    },
+    {
+      "description": "Tacchino, sovracoscio, senza pelle, crudo",
+      "energy": 120,
+      "fat": 5.1,
+      "carb": 0.0,
+      "protein": 18.5
+    },
+    {
+      "description": "Tacchino, sovracoscio, senza pelle, cotto, al forno",
+      "energy": 182,
+      "fat": 6.8,
+      "carb": 0.0,
+      "protein": 30.2
+    },
+    {
+      "description": "Coniglio intero, crudo",
+      "energy": 118,
+      "fat": 4.3,
+      "carb": 0.0,
+      "protein": 19.9
+    },
+    {
+      "description": "Coniglio, intero, cotto",
+      "energy": 166,
+      "fat": 6.0,
+      "carb": 0.0,
+      "protein": 27.9
+    },
+    {
+      "description": "Coniglio, intero surgelato, crudo",
+      "energy": 116,
+      "fat": 3.9,
+      "carb": 0.0,
+      "protein": 20.3
+    },
+    {
+      "description": "Coniglio, coscio, crudo",
+      "energy": 137,
+      "fat": 5.9,
+      "carb": 0.0,
+      "protein": 21.0
+    },
+    {
+      "description": "Cervo, solo tessuto muscolare, crudo",
+      "energy": 91,
+      "fat": 0.8,
+      "carb": 0.0,
+      "protein": 21.0
+    },
+    {
+      "description": "Daino, solo tessuto muscolare, crudo",
+      "energy": 95,
+      "fat": 1.2,
+      "carb": 0.0,
+      "protein": 21.0
+    },
+    {
+      "description": "Fagiano, crudo",
+      "energy": 144,
+      "fat": 5.2,
+      "carb": 0.0,
+      "protein": 24.3
+    },
+    {
+      "description": "Piccione giovane, crudo",
+      "energy": 138,
+      "fat": 5.5,
+      "carb": 0.0,
+      "protein": 22.1
+    },
+    {
+      "description": "Quaglia, crudo",
+      "energy": 161,
+      "fat": 6.8,
+      "carb": 0.0,
+      "protein": 25.0
+    },
+    {
+      "description": "Struzzo, solo tessuto muscolare, crudo",
+      "energy": 92,
+      "fat": 0.9,
+      "carb": 0.0,
+      "protein": 20.9
+    },
+    {
+      "description": "Struzzo, solo tessuto muscolare, cotto, al forno",
+      "energy": 101,
+      "fat": 1.4,
+      "carb": 0.0,
+      "protein": 22.2
+    },
+    {
+      "description": "Lumaca, cruda",
+      "energy": 67,
+      "fat": 1.7,
+      "carb": 0.0,
+      "protein": 12.9
+    },
+    {
+      "description": "Rana, crudo",
+      "energy": 64,
+      "fat": 0.2,
+      "carb": 0.0,
+      "protein": 15.5
+    },
+    {
+      "description": "Bresaola della Valtellina IGP",
+      "energy": 152,
+      "fat": 2.0,
+      "carb": 0.4,
+      "protein": 33.1
+    },
+    {
+      "description": "Capocollo",
+      "energy": 450,
+      "fat": 40.2,
+      "carb": 1.4,
+      "protein": 20.8
+    },
+    {
+      "description": "Capocollo di Calabria",
+      "energy": 344,
+      "fat": 24.9,
+      "carb": 0.9,
+      "protein": 29.1
+    },
+    {
+      "description": "Ciccioli",
+      "energy": 636,
+      "fat": 50.6,
+      "carb": 0.0,
+      "protein": 45.2
+    },
+    {
+      "description": "Coppa",
+      "energy": 400,
+      "fat": 31.6,
+      "carb": 0.0,
+      "protein": 28.9
+    },
+    {
+      "description": "Cotechino, confezionato precotto",
+      "energy": 449,
+      "fat": 42.3,
+      "carb": 0.0,
+      "protein": 17.2
+    },
+    {
+      "description": "Cotechino Modena IGP, cotto",
+      "energy": 253,
+      "fat": 16.3,
+      "carb": 3.2,
+      "protein": 23.6
+    },
+    {
+      "description": "Mortadella Bologna IGP",
+      "energy": 288,
+      "fat": 25.0,
+      "carb": 0.0,
+      "protein": 15.7
+    },
+    {
+      "description": "Mortadella di bovini e suini",
+      "energy": 388,
+      "fat": 37.0,
+      "carb": 0.5,
+      "protein": 13.3
+    },
+    {
+      "description": "Pancetta magretta",
+      "energy": 314,
+      "fat": 25.3,
+      "carb": 0.0,
+      "protein": 21.7
+    },
+    {
+      "description": "Pancetta tesa",
+      "energy": 337,
+      "fat": 28.1,
+      "carb": 0.0,
+      "protein": 20.9
+    },
+    {
+      "description": "Pancetta arrotolata",
+      "energy": 530,
+      "fat": 52.2,
+      "carb": 0.0,
+      "protein": 15.1
+    },
+    {
+      "description": "Prosciutto cotto",
+      "energy": 138,
+      "fat": 7.6,
+      "carb": 1.7,
+      "protein": 15.7
+    },
+    {
+      "description": "Prosciutto cotto, sgrassato",
+      "energy": 107,
+      "fat": 3.5,
+      "carb": 1.9,
+      "protein": 17.0
+    },
+    {
+      "description": "Prosciutto cotto, alta qualità",
+      "energy": 182,
+      "fat": 11.9,
+      "carb": 0.8,
+      "protein": 18.0
+    },
+    {
+      "description": "Prosciutto cotto, alta qualità, sgrassato",
+      "energy": 126,
+      "fat": 5.0,
+      "carb": 0.9,
+      "protein": 19.5
+    },
+    {
+      "description": "Prosciutto cotto, scelto",
+      "energy": 155,
+      "fat": 9.2,
+      "carb": 0.6,
+      "protein": 17.5
+    },
+    {
+      "description": "Prosciutto cotto, scelto, sgrassato",
+      "energy": 115,
+      "fat": 4.0,
+      "carb": 0.5,
+      "protein": 19.4
+    },
+    {
+      "description": "Prosciutto crudo, di Modena DOP",
+      "energy": 309,
+      "fat": 22.9,
+      "carb": 0.1,
+      "protein": 25.6
+    },
+    {
+      "description": "Prosciutto crudo, di Modena DOP, sgrassato",
+      "energy": 201,
+      "fat": 8.9,
+      "carb": 0.1,
+      "protein": 30.2
+    },
+    {
+      "description": "Prosciutto crudo di montagna",
+      "energy": 303,
+      "fat": 22.0,
+      "carb": 0.0,
+      "protein": 26.2
+    },
+    {
+      "description": "Prosciutto crudo DOP, di Parma",
+      "energy": 269,
+      "fat": 18.3,
+      "carb": 0.3,
+      "protein": 25.9
+    },
+    {
+      "description": "Prosciutto crudo, di Parma DOP, sgrassato",
+      "energy": 176,
+      "fat": 6.4,
+      "carb": 0.4,
+      "protein": 29.1
+    },
+    {
+      "description": "Prosciutto crudo, di Pietraroja",
+      "energy": 358,
+      "fat": 28.1,
+      "carb": 0.0,
+      "protein": 26.2
+    },
+    {
+      "description": "Prosciutto crudo, di San Daniele DOP",
+      "energy": 271,
+      "fat": 18.6,
+      "carb": 0.2,
+      "protein": 25.7
+    },
+    {
+      "description": "Prosciutto crudo, di San Daniele DOP, sgrassato",
+      "energy": 176,
+      "fat": 6.5,
+      "carb": 0.4,
+      "protein": 29.0
+    },
+    {
+      "description": "Prosciutto crudo, disossato",
+      "energy": 224,
+      "fat": 12.9,
+      "carb": 0.0,
+      "protein": 26.9
+    },
+    {
+      "description": "Prosciutto crudo, disossato, sgrassato",
+      "energy": 159,
+      "fat": 4.6,
+      "carb": 0.0,
+      "protein": 29.3
+    },
+    {
+      "description": "Prosciutto crudo, gambuccio",
+      "energy": 306,
+      "fat": 22.4,
+      "carb": 0.0,
+      "protein": 26.2
+    },
+    {
+      "description": "Prosciutto crudo, Nazionale",
+      "energy": 235,
+      "fat": 13.7,
+      "carb": 0.1,
+      "protein": 27.8
+    },
+    {
+      "description": "Prosciutto crudo, Nazionale, sgrassato",
+      "energy": 169,
+      "fat": 5.1,
+      "carb": 0.3,
+      "protein": 30.5
+    },
+    {
+      "description": "Salame Brianza",
+      "energy": 384,
+      "fat": 30.5,
+      "carb": 1.0,
+      "protein": 26.5
+    },
+    {
+      "description": "Salami italiani alla cacciatora DOP",
+      "energy": 411,
+      "fat": 32.7,
+      "carb": 0.7,
+      "protein": 28.4
+    },
+    {
+      "description": "Salame Fabriano",
+      "energy": 420,
+      "fat": 34.3,
+      "carb": 1.5,
+      "protein": 26.5
+    },
+    {
+      "description": "Salame Felino",
+      "energy": 375,
+      "fat": 27.9,
+      "carb": 0.5,
+      "protein": 30.5
+    },
+    {
+      "description": "Salame Milano",
+      "energy": 385,
+      "fat": 31.0,
+      "carb": 1.1,
+      "protein": 25.4
+    },
+    {
+      "description": "Salame Napoli",
+      "energy": 378,
+      "fat": 29.7,
+      "carb": 0.2,
+      "protein": 27.4
+    },
+    {
+      "description": "Salame nostrano",
+      "energy": 370,
+      "fat": 28.5,
+      "carb": 1.1,
+      "protein": 27.3
+    },
+    {
+      "description": "Salame ungherese",
+      "energy": 420,
+      "fat": 35.7,
+      "carb": 1.1,
+      "protein": 23.6
+    },
+    {
+      "description": "Salsiccia di fegato",
+      "energy": 424,
+      "fat": 41.2,
+      "carb": 0.9,
+      "protein": 12.4
+    },
+    {
+      "description": "Salsiccia di suino, fresca",
+      "energy": 304,
+      "fat": 26.7,
+      "carb": 0.6,
+      "protein": 15.4
+    },
+    {
+      "description": "Salsiccia di suino, fresca, cotta, in padella",
+      "energy": 324,
+      "fat": 26.1,
+      "carb": 0.0,
+      "protein": 22.2
+    },
+    {
+      "description": "Salsiccia di suino, secca",
+      "energy": 514,
+      "fat": 47.3,
+      "carb": 0.0,
+      "protein": 22.0
+    },
+    {
+      "description": "Salsiccia di Calabria",
+      "energy": 366,
+      "fat": 25.2,
+      "carb": 1.3,
+      "protein": 33.6
+    },
+    {
+      "description": "Soppressata di Calabria",
+      "energy": 377,
+      "fat": 26.3,
+      "carb": 0.9,
+      "protein": 34.2
+    },
+    {
+      "description": "Speck dell'Alto Adige IGP",
+      "energy": 299,
+      "fat": 19.1,
+      "carb": 1.2,
+      "protein": 30.7
+    },
+    {
+      "description": "Wurstel di puro suino, crudo",
+      "energy": 250,
+      "fat": 21.1,
+      "carb": 1.9,
+      "protein": 13.2
+    },
+    {
+      "description": "Wurstel di puro suino, cotto",
+      "energy": 259,
+      "fat": 22.2,
+      "carb": 0.3,
+      "protein": 14.6
+    },
+    {
+      "description": "Zampone confezionato, precotto",
+      "energy": 361,
+      "fat": 31.6,
+      "carb": 0.0,
+      "protein": 19.1
+    },
+    {
+      "description": "Zampone Modena IGP, cotto",
+      "energy": 262,
+      "fat": 17.5,
+      "carb": 2.6,
+      "protein": 23.7
+    },
+    {
+      "description": "Carne bovina in gelatina, in scatola",
+      "energy": 67,
+      "fat": 1.8,
+      "carb": 0.0,
+      "protein": 12.6
+    },
+    {
+      "description": "Carne bovina pressata, in scatola",
+      "energy": 141,
+      "fat": 8.3,
+      "carb": 0.0,
+      "protein": 16.5
+    },
+    {
+      "description": "Patè di coniglio",
+      "energy": 346,
+      "fat": 32.2,
+      "carb": 1.1,
+      "protein": 13.0
+    },
+    {
+      "description": "Patè di fegato",
+      "energy": 341,
+      "fat": 31.7,
+      "carb": 1.3,
+      "protein": 12.7
+    },
+    {
+      "description": "Patè di pollo",
+      "energy": 289,
+      "fat": 26.2,
+      "carb": 2.3,
+      "protein": 11.1
+    },
+    {
+      "description": "Patè di prosciutto",
+      "energy": 358,
+      "fat": 34.3,
+      "carb": 1.1,
+      "protein": 11.3
+    },
+    {
+      "description": "Animelle di bovini",
+      "energy": 304,
+      "fat": 28.6,
+      "carb": 0.1,
+      "protein": 11.5
+    },
+    {
+      "description": "Animelle di bovini, cotte",
+      "energy": 434,
+      "fat": 40.9,
+      "carb": 0.2,
+      "protein": 16.4
+    },
+    {
+      "description": "Cervello di bovini",
+      "energy": 157,
+      "fat": 12.7,
+      "carb": 0.8,
+      "protein": 10.0
+    },
+    {
+      "description": "Coratella di agnello",
+      "energy": 109,
+      "fat": 4.7,
+      "carb": 1.0,
+      "protein": 15.7
+    },
+    {
+      "description": "Coratella di vitello",
+      "energy": 100,
+      "fat": 3.2,
+      "carb": 0.8,
+      "protein": 17.1
+    },
+    {
+      "description": "Cuore di bovini",
+      "energy": 123,
+      "fat": 6.0,
+      "carb": 0.5,
+      "protein": 16.8
+    },
+    {
+      "description": "Cuore di bovini, cotto",
+      "energy": 189,
+      "fat": 9.2,
+      "carb": 0.8,
+      "protein": 25.8
+    },
+    {
+      "description": "Cuore di equini",
+      "energy": 146,
+      "fat": 7.7,
+      "carb": 0.6,
+      "protein": 18.7
+    },
+    {
+      "description": "Cuore di ovini",
+      "energy": 134,
+      "fat": 7.2,
+      "carb": 0.4,
+      "protein": 16.9
+    },
+    {
+      "description": "Cuore di pollo",
+      "energy": 103,
+      "fat": 5.1,
+      "carb": 0.2,
+      "protein": 14.1
+    },
+    {
+      "description": "Cuore di pollo, cotto",
+      "energy": 147,
+      "fat": 7.3,
+      "carb": 0.3,
+      "protein": 20.1
+    },
+    {
+      "description": "Cuore di suino",
+      "energy": 159,
+      "fat": 9.4,
+      "carb": 0.4,
+      "protein": 18.3
+    },
+    {
+      "description": "Cuore di tacchino",
+      "energy": 103,
+      "fat": 5.1,
+      "carb": 0.2,
+      "protein": 14.1
+    },
+    {
+      "description": "Cuore di tacchino, cotto",
+      "energy": 147,
+      "fat": 7.3,
+      "carb": 0.3,
+      "protein": 20.1
+    },
+    {
+      "description": "Fegato di bovini",
+      "energy": 142,
+      "fat": 4.4,
+      "carb": 5.9,
+      "protein": 20.0
+    },
+    {
+      "description": "Fegato di bovini, cotto",
+      "energy": 190,
+      "fat": 5.9,
+      "carb": 7.9,
+      "protein": 26.7
+    },
+    {
+      "description": "Fegato di equini",
+      "energy": 145,
+      "fat": 4.0,
+      "carb": 5.3,
+      "protein": 22.4
+    },
+    {
+      "description": "Fegato di ovini",
+      "energy": 135,
+      "fat": 5.5,
+      "carb": 2.0,
+      "protein": 19.5
+    },
+    {
+      "description": "Fegato di pollo",
+      "energy": 154,
+      "fat": 6.3,
+      "carb": 1.5,
+      "protein": 22.8
+    },
+    {
+      "description": "Fegato di pollo, cotto",
+      "energy": 192,
+      "fat": 7.4,
+      "carb": 2.0,
+      "protein": 29.4
+    },
+    {
+      "description": "Fegato di suini",
+      "energy": 140,
+      "fat": 4.8,
+      "carb": 1.5,
+      "protein": 22.8
+    },
+    {
+      "description": "Fegato di suini, cotto",
+      "energy": 183,
+      "fat": 6.4,
+      "carb": 2.0,
+      "protein": 29.4
+    },
+    {
+      "description": "Fegato di tacchino",
+      "energy": 127,
+      "fat": 6.0,
+      "carb": 0.5,
+      "protein": 17.8
+    },
+    {
+      "description": "Fegato di tacchino, cotto",
+      "energy": 195,
+      "fat": 9.2,
+      "carb": 0.8,
+      "protein": 27.4
+    },
+    {
+      "description": "Lingua di bovini",
+      "energy": 232,
+      "fat": 18.0,
+      "carb": 0.4,
+      "protein": 17.1
+    },
+    {
+      "description": "Lingua di bovini, cotta, fritta",
+      "energy": 309,
+      "fat": 24.0,
+      "carb": 0.5,
+      "protein": 22.8
+    },
+    {
+      "description": "Milza di bovini",
+      "energy": 107,
+      "fat": 3.7,
+      "carb": 0.0,
+      "protein": 18.5
+    },
+    {
+      "description": "Polmone di bovini",
+      "energy": 75,
+      "fat": 2.1,
+      "carb": 0.0,
+      "protein": 14.0
+    },
+    {
+      "description": "Rene di bovini",
+      "energy": 118,
+      "fat": 4.6,
+      "carb": 0.8,
+      "protein": 18.4
+    },
+    {
+      "description": "Trippa di bovini",
+      "energy": 108,
+      "fat": 5.0,
+      "carb": 0.0,
+      "protein": 15.8
+    },
+    {
+      "description": "Cheese burger, fast food",
+      "energy": 300,
+      "fat": 13.1,
+      "carb": 30.2,
+      "protein": 16.3
+    },
+    {
+      "description": "Hamburger, fast food",
+      "energy": 251,
+      "fat": 9.1,
+      "carb": 30.1,
+      "protein": 13.1
+    },
+    {
+      "description": "Chicken Nuggets, fast food",
+      "energy": 242,
+      "fat": 12.4,
+      "carb": 15.4,
+      "protein": 17.7
+    },
+    {
+      "description": "Hamburger piccolo, solo carne, fast food",
+      "energy": 264,
+      "fat": 18.4,
+      "carb": 0.0,
+      "protein": 24.5
+    },
+    {
+      "description": "Panino, fast food",
+      "energy": 248,
+      "fat": 3.0,
+      "carb": 47.0,
+      "protein": 10.1
+    },
+    {
+      "description": "Panino con hamburger piccolo, fast food",
+      "energy": 254,
+      "fat": 8.9,
+      "carb": 29.0,
+      "protein": 15.6
+    },
+    {
+      "description": "Patatine, fritte, fast food",
+      "energy": 283,
+      "fat": 13.7,
+      "carb": 37.6,
+      "protein": 3.3
+    },
+    {
+      "description": "Acciuga o alice",
+      "energy": 96,
+      "fat": 2.6,
+      "carb": 1.5,
+      "protein": 16.8
+    },
+    {
+      "description": "Acciuga o alice, sott'olio",
+      "energy": 206,
+      "fat": 11.3,
+      "carb": 0.2,
+      "protein": 25.9
+    },
+    {
+      "description": "Acciuga o alice, sotto sale",
+      "energy": 137,
+      "fat": 3.1,
+      "carb": 2.3,
+      "protein": 25.0
+    },
+    {
+      "description": "Anguilla, affumicata",
+      "energy": 231,
+      "fat": 17.8,
+      "carb": 0.2,
+      "protein": 17.5
+    },
+    {
+      "description": "Anguilla, marinata",
+      "energy": 259,
+      "fat": 21.9,
+      "carb": 0.6,
+      "protein": 14.8
+    },
+    {
+      "description": "Anguilla di fiume",
+      "energy": 261,
+      "fat": 23.7,
+      "carb": 0.1,
+      "protein": 11.8
+    },
+    {
+      "description": "Anguilla di mare",
+      "energy": 237,
+      "fat": 19.6,
+      "carb": 0.7,
+      "protein": 14.6
+    },
+    {
+      "description": "Anguilla d'allevamento, filetti",
+      "energy": 237,
+      "fat": 18.9,
+      "carb": 0.5,
+      "protein": 16.2
+    },
+    {
+      "description": "Capitone",
+      "energy": 247,
+      "fat": 21.5,
+      "carb": 0.5,
+      "protein": 13.0
+    },
+    {
+      "description": "Aringa",
+      "energy": 216,
+      "fat": 16.7,
+      "carb": 0.0,
+      "protein": 16.5
+    },
+    {
+      "description": "Aringa, affumicata",
+      "energy": 194,
+      "fat": 12.7,
+      "carb": 0.0,
+      "protein": 19.9
+    },
+    {
+      "description": "Aringa, marinata",
+      "energy": 199,
+      "fat": 14.0,
+      "carb": 0.0,
+      "protein": 18.3
+    },
+    {
+      "description": "Aringa, sotto sale",
+      "energy": 218,
+      "fat": 15.4,
+      "carb": 0.0,
+      "protein": 19.8
+    },
+    {
+      "description": "Boga",
+      "energy": 87,
+      "fat": 1.2,
+      "carb": 0.8,
+      "protein": 18.3
+    },
+    {
+      "description": "Carpa",
+      "energy": 139,
+      "fat": 7.1,
+      "carb": 0.0,
+      "protein": 18.9
+    },
+    {
+      "description": "Cefalo muggine",
+      "energy": 127,
+      "fat": 6.8,
+      "carb": 0.7,
+      "protein": 15.8
+    },
+    {
+      "description": "Bottarga, cefalo muggine",
+      "energy": 405,
+      "fat": 25.7,
+      "carb": 0.0,
+      "protein": 43.5
+    },
+    {
+      "description": "Cernia surgelata",
+      "energy": 88,
+      "fat": 2.0,
+      "carb": 0.5,
+      "protein": 17.0
+    },
+    {
+      "description": "Coregone",
+      "energy": 135,
+      "fat": 6.5,
+      "carb": 0.1,
+      "protein": 19.0
+    },
+    {
+      "description": "Corvina",
+      "energy": 88,
+      "fat": 0.8,
+      "carb": 0.2,
+      "protein": 20.0
+    },
+    {
+      "description": "Dentice",
+      "energy": 101,
+      "fat": 3.5,
+      "carb": 0.7,
+      "protein": 16.7
+    },
+    {
+      "description": "Dentice, surgelato",
+      "energy": 103,
+      "fat": 3.5,
+      "carb": 0.7,
+      "protein": 17.2
+    },
+    {
+      "description": "Halibut",
+      "energy": 114,
+      "fat": 3.5,
+      "carb": 0.0,
+      "protein": 20.6
+    },
+    {
+      "description": "Lattarini",
+      "energy": 145,
+      "fat": 9.6,
+      "carb": 0.0,
+      "protein": 14.6
+    },
+    {
+      "description": "Luccio",
+      "energy": 81,
+      "fat": 0.6,
+      "carb": 0.1,
+      "protein": 18.7
+    },
+    {
+      "description": "Melù o pesce molo",
+      "energy": 72,
+      "fat": 0.3,
+      "carb": 0.0,
+      "protein": 17.4
+    },
+    {
+      "description": "Melù o pesce molo, stoccafisso, secco",
+      "energy": 356,
+      "fat": 3.5,
+      "carb": 1.1,
+      "protein": 80.1
+    },
+    {
+      "description": "Melù o pesce molo, stoccafisso, ammollato",
+      "energy": 92,
+      "fat": 0.9,
+      "carb": 0.3,
+      "protein": 20.7
+    },
+    {
+      "description": "Merluzzo o nasello",
+      "energy": 71,
+      "fat": 0.3,
+      "carb": 0.0,
+      "protein": 17.0
+    },
+    {
+      "description": "Merluzzo o nasello, surgelato",
+      "energy": 75,
+      "fat": 0.6,
+      "carb": 0.0,
+      "protein": 17.3
+    },
+    {
+      "description": "Merluzzo o nasello, surgelato, cotto, in forno",
+      "energy": 78,
+      "fat": 0.9,
+      "carb": 0.0,
+      "protein": 17.5
+    },
+    {
+      "description": "Merluzzo o nasello, surgelato, cotto, al microonde",
+      "energy": 107,
+      "fat": 0.9,
+      "carb": 0.0,
+      "protein": 24.8
+    },
+    {
+      "description": "Merluzzo o nasello, surgelato, filetti",
+      "energy": 68,
+      "fat": 0.6,
+      "carb": 0.0,
+      "protein": 15.6
+    },
+    {
+      "description": "Merluzzo o nasello, baccalà, secco",
+      "energy": 131,
+      "fat": 1.7,
+      "carb": 0.0,
+      "protein": 29.0
+    },
+    {
+      "description": "Merluzzo o nasello, baccalà, ammollato",
+      "energy": 95,
+      "fat": 1.0,
+      "carb": 0.0,
+      "protein": 21.6
+    },
+    {
+      "description": "Merluzzo o nasello, bastoncini di pesce, surgelati",
+      "energy": 191,
+      "fat": 10.1,
+      "carb": 15.0,
+      "protein": 11.0
+    },
+    {
+      "description": "Mormora",
+      "energy": 97,
+      "fat": 1.9,
+      "carb": 2.0,
+      "protein": 18.0
+    },
+    {
+      "description": "Occhiata",
+      "energy": 117,
+      "fat": 3.7,
+      "carb": 2.0,
+      "protein": 19.0
+    },
+    {
+      "description": "Orata, surgelata",
+      "energy": 94,
+      "fat": 1.2,
+      "carb": 1.0,
+      "protein": 19.8
+    },
+    {
+      "description": "Orata fresca, filetti",
+      "energy": 121,
+      "fat": 3.8,
+      "carb": 1.0,
+      "protein": 20.7
+    },
+    {
+      "description": "Orata fresca d'allevamento, filetti",
+      "energy": 159,
+      "fat": 8.4,
+      "carb": 1.2,
+      "protein": 19.7
+    },
+    {
+      "description": "Pagello",
+      "energy": 101,
+      "fat": 1.9,
+      "carb": 0.0,
+      "protein": 21.0
+    },
+    {
+      "description": "Pagello bocca d'oro",
+      "energy": 118,
+      "fat": 3.0,
+      "carb": 3.0,
+      "protein": 20.0
+    },
+    {
+      "description": "Palombo",
+      "energy": 80,
+      "fat": 1.2,
+      "carb": 1.3,
+      "protein": 16.0
+    },
+    {
+      "description": "Pesce gatto",
+      "energy": 92,
+      "fat": 3.3,
+      "carb": 0.2,
+      "protein": 15.5
+    },
+    {
+      "description": "Razza",
+      "energy": 68,
+      "fat": 0.9,
+      "carb": 0.7,
+      "protein": 14.2
+    },
+    {
+      "description": "Rombo",
+      "energy": 81,
+      "fat": 1.3,
+      "carb": 1.2,
+      "protein": 16.3
+    },
+    {
+      "description": "Salmone, fresco",
+      "energy": 185,
+      "fat": 12.0,
+      "carb": 1.0,
+      "protein": 18.4
+    },
+    {
+      "description": "Salmone, affumicato",
+      "energy": 147,
+      "fat": 4.5,
+      "carb": 1.2,
+      "protein": 25.4
+    },
+    {
+      "description": "Salmone, in salamoia",
+      "energy": 192,
+      "fat": 11.5,
+      "carb": 1.0,
+      "protein": 21.1
+    },
+    {
+      "description": "Salpa",
+      "energy": 104,
+      "fat": 2.7,
+      "carb": 2.0,
+      "protein": 18.0
+    },
+    {
+      "description": "Sarago",
+      "energy": 97,
+      "fat": 1.2,
+      "carb": 1.0,
+      "protein": 20.7
+    },
+    {
+      "description": "Sarda",
+      "energy": 129,
+      "fat": 4.5,
+      "carb": 1.5,
+      "protein": 20.8
+    },
+    {
+      "description": "Sardine",
+      "energy": 225,
+      "fat": 15.4,
+      "carb": 1.5,
+      "protein": 20.3
+    },
+    {
+      "description": "Sardine, fritte",
+      "energy": 324,
+      "fat": 21.2,
+      "carb": 1.0,
+      "protein": 32.3
+    },
+    {
+      "description": "Scorfano",
+      "energy": 82,
+      "fat": 0.4,
+      "carb": 0.6,
+      "protein": 19.0
+    },
+    {
+      "description": "Sgombro o maccarello",
+      "energy": 170,
+      "fat": 11.1,
+      "carb": 0.5,
+      "protein": 17.0
+    },
+    {
+      "description": "Sgombro o maccarello, in salamoia",
+      "energy": 177,
+      "fat": 11.1,
+      "carb": 0.0,
+      "protein": 19.3
+    },
+    {
+      "description": "Sogliola",
+      "energy": 83,
+      "fat": 1.4,
+      "carb": 0.8,
+      "protein": 16.9
+    },
+    {
+      "description": "Sogliola, surgelata",
+      "energy": 81,
+      "fat": 1.3,
+      "carb": 0.1,
+      "protein": 17.3
+    },
+    {
+      "description": "Spigola",
+      "energy": 82,
+      "fat": 1.5,
+      "carb": 0.6,
+      "protein": 16.5
+    },
+    {
+      "description": "Spigola d'allevamento, filetti",
+      "energy": 149,
+      "fat": 6.8,
+      "carb": 0.8,
+      "protein": 21.3
+    },
+    {
+      "description": "Storione",
+      "energy": 145,
+      "fat": 7.6,
+      "carb": 0.0,
+      "protein": 19.2
+    },
+    {
+      "description": "Caviale, storione",
+      "energy": 255,
+      "fat": 15.0,
+      "carb": 3.3,
+      "protein": 26.9
+    },
+    {
+      "description": "Tinca",
+      "energy": 79,
+      "fat": 0.5,
+      "carb": 0.9,
+      "protein": 17.9
+    },
+    {
+      "description": "Tonno",
+      "energy": 159,
+      "fat": 8.1,
+      "carb": 0.1,
+      "protein": 21.5
+    },
+    {
+      "description": "Tonno in salamoia, sgocciolato",
+      "energy": 103,
+      "fat": 0.3,
+      "carb": 0.0,
+      "protein": 25.1
+    },
+    {
+      "description": "Tonno sott'olio, sgocciolato",
+      "energy": 192,
+      "fat": 10.1,
+      "carb": 0.0,
+      "protein": 25.2
+    },
+    {
+      "description": "Triglia",
+      "energy": 123,
+      "fat": 6.2,
+      "carb": 1.1,
+      "protein": 15.8
+    },
+    {
+      "description": "Trota",
+      "energy": 86,
+      "fat": 3.0,
+      "carb": 0.0,
+      "protein": 14.7
+    },
+    {
+      "description": "Trota surgelata",
+      "energy": 92,
+      "fat": 2.3,
+      "carb": 0.0,
+      "protein": 17.8
+    },
+    {
+      "description": "Trota surgelata, cotta, al microonde",
+      "energy": 105,
+      "fat": 2.6,
+      "carb": 0.0,
+      "protein": 20.4
+    },
+    {
+      "description": "Trota surgelata, cotta, in forno",
+      "energy": 136,
+      "fat": 3.2,
+      "carb": 0.0,
+      "protein": 26.7
+    },
+    {
+      "description": "Trota iridea d'allevamento, filetti",
+      "energy": 118,
+      "fat": 4.1,
+      "carb": 0.0,
+      "protein": 20.3
+    },
+    {
+      "description": "Suro o sugarello",
+      "energy": 104,
+      "fat": 3.0,
+      "carb": 1.0,
+      "protein": 18.3
+    },
+    {
+      "description": "Calamaro",
+      "energy": 68,
+      "fat": 1.7,
+      "carb": 0.6,
+      "protein": 12.6
+    },
+    {
+      "description": "Calamaro surgelato",
+      "energy": 68,
+      "fat": 1.5,
+      "carb": 0.6,
+      "protein": 13.1
+    },
+    {
+      "description": "Cozza o mitilo",
+      "energy": 84,
+      "fat": 2.7,
+      "carb": 3.4,
+      "protein": 11.7
+    },
+    {
+      "description": "Ostrica",
+      "energy": 69,
+      "fat": 0.9,
+      "carb": 5.4,
+      "protein": 10.2
+    },
+    {
+      "description": "Polpo",
+      "energy": 57,
+      "fat": 1.0,
+      "carb": 1.4,
+      "protein": 10.6
+    },
+    {
+      "description": "Seppia",
+      "energy": 72,
+      "fat": 1.5,
+      "carb": 0.7,
+      "protein": 14.0
+    },
+    {
+      "description": "Vongola",
+      "energy": 65,
+      "fat": 1.2,
+      "carb": 3.9,
+      "protein": 9.8
+    },
+    {
+      "description": "Aragosta",
+      "energy": 85,
+      "fat": 1.9,
+      "carb": 1.0,
+      "protein": 16.0
+    },
+    {
+      "description": "Aragosta, bollita",
+      "energy": 86,
+      "fat": 1.9,
+      "carb": 1.0,
+      "protein": 16.2
+    },
+    {
+      "description": "Gamberi",
+      "energy": 71,
+      "fat": 0.6,
+      "carb": 2.9,
+      "protein": 13.6
+    },
+    {
+      "description": "Gamberi sgusciati, surgelati",
+      "energy": 85,
+      "fat": 0.9,
+      "carb": 2.9,
+      "protein": 16.5
+    },
+    {
+      "description": "Granchio, in scatola",
+      "energy": 81,
+      "fat": 0.9,
+      "carb": 0.0,
+      "protein": 18.1
+    },
+    {
+      "description": "Latte di capra",
+      "energy": 76,
+      "fat": 4.8,
+      "carb": 4.7,
+      "protein": 3.9
+    },
+    {
+      "description": "Latte di pecora",
+      "energy": 103,
+      "fat": 6.9,
+      "carb": 5.2,
+      "protein": 5.3
+    },
+    {
+      "description": "Latte di bufala",
+      "energy": 114,
+      "fat": 8.5,
+      "carb": 5.1,
+      "protein": 4.5
+    },
+    {
+      "description": "Latte di vacca, pastorizzato, intero",
+      "energy": 64,
+      "fat": 3.6,
+      "carb": 4.9,
+      "protein": 3.3
+    },
+    {
+      "description": "Latte di vacca, pastorizzato, parzialmente scremato",
+      "energy": 46,
+      "fat": 1.5,
+      "carb": 5.0,
+      "protein": 3.5
+    },
+    {
+      "description": "Latte di vacca, pastorizzato, scremato",
+      "energy": 36,
+      "fat": 0.2,
+      "carb": 5.3,
+      "protein": 3.6
+    },
+    {
+      "description": "Latte di vacca, condensato, zuccherato",
+      "energy": 328,
+      "fat": 9.0,
+      "carb": 56.5,
+      "protein": 8.7
+    },
+    {
+      "description": "Latte di vacca, evaporato, non zuccherato",
+      "energy": 134,
+      "fat": 8.2,
+      "carb": 8.6,
+      "protein": 7.0
+    },
+    {
+      "description": "Latte di vacca, in polvere, intero",
+      "energy": 484,
+      "fat": 24.9,
+      "carb": 42.0,
+      "protein": 25.7
+    },
+    {
+      "description": "Latte di vacca, in polvere, parzialmente scremato",
+      "energy": 418,
+      "fat": 12.7,
+      "carb": 50.2,
+      "protein": 28.8
+    },
+    {
+      "description": "Latte di vacca, in polvere, scremato",
+      "energy": 351,
+      "fat": 0.9,
+      "carb": 56.2,
+      "protein": 33.1
+    },
+    {
+      "description": "Latte di vacca, UHT, intero",
+      "energy": 63,
+      "fat": 3.6,
+      "carb": 4.7,
+      "protein": 3.3
+    },
+    {
+      "description": "Latte di vacca, UHT, parzialmente scremato",
+      "energy": 46,
+      "fat": 1.6,
+      "carb": 5.1,
+      "protein": 3.2
+    },
+    {
+      "description": "Crema di latte, 12% di lipidi",
+      "energy": 140,
+      "fat": 12.5,
+      "carb": 4.4,
+      "protein": 2.8
+    },
+    {
+      "description": "Panna da montare, 35% di lipidi",
+      "energy": 337,
+      "fat": 35.0,
+      "carb": 3.4,
+      "protein": 2.3
+    },
+    {
+      "description": "Panna da cucina, sterilizzata, 23% di lipidi",
+      "energy": 233,
+      "fat": 23.0,
+      "carb": 4.0,
+      "protein": 2.7
+    },
+    {
+      "description": "Yogurt, da latte intero",
+      "energy": 66,
+      "fat": 3.9,
+      "carb": 4.3,
+      "protein": 3.8
+    },
+    {
+      "description": "Yogurt, 0% lipidi",
+      "energy": 42,
+      "fat": 0.1,
+      "carb": 6.0,
+      "protein": 4.7
+    },
+    {
+      "description": "Yogurt greco, da latte intero",
+      "energy": 115,
+      "fat": 9.1,
+      "carb": 2.0,
+      "protein": 6.4
+    },
+    {
+      "description": "Yogurt greco, da latte magro, alla frutta",
+      "energy": 74,
+      "fat": 0.9,
+      "carb": 11.0,
+      "protein": 6.0
+    },
+    {
+      "description": "Yogurt greco, 0% lipidi",
+      "energy": 51,
+      "fat": 0.0,
+      "carb": 4.0,
+      "protein": 9.0
+    },
+    {
+      "description": "Yogurt greco, 0% lipidi, aromatizzato",
+      "energy": 86,
+      "fat": 0.0,
+      "carb": 15.0,
+      "protein": 7.5
+    },
+    {
+      "description": "Yogurt da latte intero, alla frutta",
+      "energy": 80,
+      "fat": 2.8,
+      "carb": 10.5,
+      "protein": 3.4
+    },
+    {
+      "description": "Yogurt da latte, parzialmente scremato",
+      "energy": 43,
+      "fat": 1.7,
+      "carb": 3.8,
+      "protein": 3.4
+    },
+    {
+      "description": "Yogurt da latte, scremato",
+      "energy": 36,
+      "fat": 0.9,
+      "carb": 4.0,
+      "protein": 3.3
+    },
+    {
+      "description": "Yogurt caprino",
+      "energy": 60,
+      "fat": 2.9,
+      "carb": 5.1,
+      "protein": 3.6
+    },
+    {
+      "description": "Formaggio molle da tavola",
+      "energy": 377,
+      "fat": 30.2,
+      "carb": 1.0,
+      "protein": 25.4
+    },
+    {
+      "description": "Brie",
+      "energy": 320,
+      "fat": 26.9,
+      "carb": 0.2,
+      "protein": 19.3
+    },
+    {
+      "description": "Burrini",
+      "energy": 527,
+      "fat": 47.0,
+      "carb": 4.1,
+      "protein": 22.1
+    },
+    {
+      "description": "Butirro calabro",
+      "energy": 449,
+      "fat": 38.8,
+      "carb": 0.3,
+      "protein": 24.7
+    },
+    {
+      "description": "Caciocavallo",
+      "energy": 431,
+      "fat": 31.1,
+      "carb": 2.3,
+      "protein": 35.7
+    },
+    {
+      "description": "Cacioricotta di capra",
+      "energy": 182,
+      "fat": 14.3,
+      "carb": 1.5,
+      "protein": 11.9
+    },
+    {
+      "description": "Caciotta mista",
+      "energy": 384,
+      "fat": 31.0,
+      "carb": 1.8,
+      "protein": 24.5
+    },
+    {
+      "description": "Caciotta romana di pecora",
+      "energy": 364,
+      "fat": 27.3,
+      "carb": 2.1,
+      "protein": 27.7
+    },
+    {
+      "description": "Caciotta toscana",
+      "energy": 368,
+      "fat": 29.6,
+      "carb": 0.8,
+      "protein": 24.6
+    },
+    {
+      "description": "Caciottina vaccina",
+      "energy": 324,
+      "fat": 25.4,
+      "carb": 3.0,
+      "protein": 21.1
+    },
+    {
+      "description": "Caciottina fresca",
+      "energy": 263,
+      "fat": 21.3,
+      "carb": 0.5,
+      "protein": 17.3
+    },
+    {
+      "description": "Camembert",
+      "energy": 307,
+      "fat": 24.7,
+      "carb": 0.2,
+      "protein": 20.9
+    },
+    {
+      "description": "Cheddar",
+      "energy": 388,
+      "fat": 31.0,
+      "carb": 0.5,
+      "protein": 26.7
+    },
+    {
+      "description": "Crescenza",
+      "energy": 281,
+      "fat": 23.3,
+      "carb": 1.9,
+      "protein": 16.1
+    },
+    {
+      "description": "Dolce verde",
+      "energy": 276,
+      "fat": 21.1,
+      "carb": 2.5,
+      "protein": 19.1
+    },
+    {
+      "description": "Edam",
+      "energy": 326,
+      "fat": 24.3,
+      "carb": 1.4,
+      "protein": 25.5
+    },
+    {
+      "description": "Emmenthal",
+      "energy": 403,
+      "fat": 30.6,
+      "carb": 3.6,
+      "protein": 28.5
+    },
+    {
+      "description": "Feta",
+      "energy": 250,
+      "fat": 20.2,
+      "carb": 1.5,
+      "protein": 15.6
+    },
+    {
+      "description": "Fior di latte",
+      "energy": 268,
+      "fat": 20.3,
+      "carb": 0.7,
+      "protein": 20.6
+    },
+    {
+      "description": "Fontina",
+      "energy": 361,
+      "fat": 28.9,
+      "carb": 0.8,
+      "protein": 24.5
+    },
+    {
+      "description": "Formaggino",
+      "energy": 309,
+      "fat": 26.9,
+      "carb": 6.0,
+      "protein": 11.2
+    },
+    {
+      "description": "Formaggino con ridotto contenuto di grasso",
+      "energy": 239,
+      "fat": 17.3,
+      "carb": 6.5,
+      "protein": 14.7
+    },
+    {
+      "description": "Formaggio cremoso spalmabile",
+      "energy": 313,
+      "fat": 31.0,
+      "carb": 0.0,
+      "protein": 8.6
+    },
+    {
+      "description": "Gorgonzola",
+      "energy": 324,
+      "fat": 27.1,
+      "carb": 1.0,
+      "protein": 19.1
+    },
+    {
+      "description": "Grana Padano, DOP",
+      "energy": 392,
+      "fat": 28.5,
+      "carb": 0.0,
+      "protein": 33.9
+    },
+    {
+      "description": "Groviera",
+      "energy": 417,
+      "fat": 32.1,
+      "carb": 1.5,
+      "protein": 30.6
+    },
+    {
+      "description": "Italico",
+      "energy": 316,
+      "fat": 25.2,
+      "carb": 1.2,
+      "protein": 21.2
+    },
+    {
+      "description": "Latteria",
+      "energy": 456,
+      "fat": 36.4,
+      "carb": 1.4,
+      "protein": 30.7
+    },
+    {
+      "description": "Mascarpone",
+      "energy": 455,
+      "fat": 47.0,
+      "carb": 0.3,
+      "protein": 7.6
+    },
+    {
+      "description": "Mozzarella di bufala",
+      "energy": 288,
+      "fat": 24.4,
+      "carb": 0.4,
+      "protein": 16.7
+    },
+    {
+      "description": "Mozzarella di bufala campana DOP",
+      "energy": 257,
+      "fat": 21.7,
+      "carb": 1.4,
+      "protein": 14.1
+    },
+    {
+      "description": "Mozzarella di vacca",
+      "energy": 253,
+      "fat": 19.5,
+      "carb": 0.7,
+      "protein": 18.7
+    },
+    {
+      "description": "Parmigiano Reggiano DOP",
+      "energy": 397,
+      "fat": 29.7,
+      "carb": 0.0,
+      "protein": 32.4
+    },
+    {
+      "description": "Caciottina mista",
+      "energy": 370,
+      "fat": 28.5,
+      "carb": 1.5,
+      "protein": 26.9
+    },
+    {
+      "description": "Pecorino",
+      "energy": 404,
+      "fat": 32.0,
+      "carb": 0.2,
+      "protein": 28.8
+    },
+    {
+      "description": "Pecorino romano",
+      "energy": 409,
+      "fat": 33.1,
+      "carb": 1.8,
+      "protein": 26.0
+    },
+    {
+      "description": "Pecorino siciliano",
+      "energy": 427,
+      "fat": 33.6,
+      "carb": 2.4,
+      "protein": 28.9
+    },
+    {
+      "description": "Provolone",
+      "energy": 374,
+      "fat": 28.2,
+      "carb": 2.0,
+      "protein": 28.1
+    },
+    {
+      "description": "Ricotta di bufala",
+      "energy": 212,
+      "fat": 17.3,
+      "carb": 3.7,
+      "protein": 10.5
+    },
+    {
+      "description": "Ricotta di pecora",
+      "energy": 157,
+      "fat": 11.5,
+      "carb": 4.2,
+      "protein": 9.5
+    },
+    {
+      "description": "Ricotta di vacca",
+      "energy": 146,
+      "fat": 10.9,
+      "carb": 3.5,
+      "protein": 8.8
+    },
+    {
+      "description": "Robiola",
+      "energy": 338,
+      "fat": 27.7,
+      "carb": 2.3,
+      "protein": 20.0
+    },
+    {
+      "description": "Scamorza",
+      "energy": 334,
+      "fat": 25.6,
+      "carb": 1.0,
+      "protein": 25.0
+    },
+    {
+      "description": "Stracchino",
+      "energy": 300,
+      "fat": 25.1,
+      "carb": 0.0,
+      "protein": 18.5
+    },
+    {
+      "description": "Taleggio",
+      "energy": 315,
+      "fat": 26.2,
+      "carb": 0.9,
+      "protein": 19.0
+    },
+    {
+      "description": "Fiocchi di formaggio magro",
+      "energy": 115,
+      "fat": 7.1,
+      "carb": 3.2,
+      "protein": 9.7
+    },
+    {
+      "description": "Formaggio cremoso spalmabile, light",
+      "energy": 179,
+      "fat": 14.5,
+      "carb": 3.1,
+      "protein": 9.2
+    },
+    {
+      "description": "Uova di anatra, intero",
+      "energy": 190,
+      "fat": 15.4,
+      "carb": 0.7,
+      "protein": 12.2
+    },
+    {
+      "description": "Uova di gallina, intero",
+      "energy": 128,
+      "fat": 8.7,
+      "carb": 0.0,
+      "protein": 12.4
+    },
+    {
+      "description": "Uova di gallina, intero , cotto, alla coque o sodo",
+      "energy": 128,
+      "fat": 8.7,
+      "carb": 0.0,
+      "protein": 12.4
+    },
+    {
+      "description": "Uova di gallina, intero , cotto, a frittata o strapazzato",
+      "energy": 150,
+      "fat": 10.2,
+      "carb": 0.0,
+      "protein": 14.6
+    },
+    {
+      "description": "Uova di gallina, intero, congelato",
+      "energy": 128,
+      "fat": 8.7,
+      "carb": 0.0,
+      "protein": 12.4
+    },
+    {
+      "description": "Uova di gallina, intero, in polvere",
+      "energy": 537,
+      "fat": 36.4,
+      "carb": 0.4,
+      "protein": 51.9
+    },
+    {
+      "description": "Uova di gallina, albume",
+      "energy": 43,
+      "fat": 0.0,
+      "carb": 0.0,
+      "protein": 10.7
+    },
+    {
+      "description": "Uova di gallina, tuorlo",
+      "energy": 325,
+      "fat": 29.1,
+      "carb": 0.0,
+      "protein": 15.8
+    },
+    {
+      "description": "Uova di gallina, tuorlo , cotto, in camicia",
+      "energy": 325,
+      "fat": 29.1,
+      "carb": 0.0,
+      "protein": 15.8
+    },
+    {
+      "description": "Uova di gallina, tuorlo, congelato",
+      "energy": 325,
+      "fat": 29.1,
+      "carb": 0.0,
+      "protein": 15.8
+    },
+    {
+      "description": "Uova di gallina, tuorlo, in polvere",
+      "energy": 642,
+      "fat": 57.5,
+      "carb": 0.02,
+      "protein": 31.2
+    },
+    {
+      "description": "Uova di oca, intero",
+      "energy": 189,
+      "fat": 14.4,
+      "carb": 1.0,
+      "protein": 13.8
+    },
+    {
+      "description": "Uova di tacchina, intero",
+      "energy": 147,
+      "fat": 10.2,
+      "carb": 1.0,
+      "protein": 12.8
+    },
+    {
+      "description": "Burro",
+      "energy": 758,
+      "fat": 83.4,
+      "carb": 1.1,
+      "protein": 0.8
+    },
+    {
+      "description": "Lardo",
+      "energy": 891,
+      "fat": 99.0,
+      "carb": 0.0,
+      "protein": 0.0
+    },
+    {
+      "description": "Sego di bue",
+      "energy": 872,
+      "fat": 96.5,
+      "carb": 0.0,
+      "protein": 0.8
+    },
+    {
+      "description": "Strutto o sugna",
+      "energy": 892,
+      "fat": 99.0,
+      "carb": 0.0,
+      "protein": 0.3
+    },
+    {
+      "description": "Olio di fegato di merluzzo",
+      "energy": 899,
+      "fat": 99.9,
+      "carb": 0.0,
+      "protein": 0.0
+    },
+    {
+      "description": "Zucchero, saccarosio",
+      "energy": 392,
+      "fat": 0.0,
+      "carb": 104.5,
+      "protein": 0.0
+    },
+    {
+      "description": "Caramelle dure",
+      "energy": 344,
+      "fat": 0.0,
+      "carb": 91.6,
+      "protein": 0.0
+    },
+    {
+      "description": "Caramelle tipo \"mou\"",
+      "energy": 430,
+      "fat": 17.2,
+      "carb": 71.1,
+      "protein": 2.1
+    },
+    {
+      "description": "Lenti colorate ripiene di cioccolato",
+      "energy": 456,
+      "fat": 17.5,
+      "carb": 73.9,
+      "protein": 5.4
+    },
+    {
+      "description": "Gomme da masticare, lastrine e confetti",
+      "energy": 262,
+      "fat": 0.0,
+      "carb": 70.0,
+      "protein": 0.0
+    },
+    {
+      "description": "Torrone alla mandorla",
+      "energy": 483,
+      "fat": 26.8,
+      "carb": 52.0,
+      "protein": 10.8
+    },
+    {
+      "description": "Cioccolato, al latte",
+      "energy": 552,
+      "fat": 36.3,
+      "carb": 50.5,
+      "protein": 7.3
+    },
+    {
+      "description": "Cioccolato, fondente",
+      "energy": 531,
+      "fat": 33.6,
+      "carb": 49.7,
+      "protein": 6.6
+    },
+    {
+      "description": "Cioccolato, al latte con nocciole",
+      "energy": 553,
+      "fat": 36.9,
+      "carb": 48.6,
+      "protein": 7.2
+    },
+    {
+      "description": "Crema di nocciole e cacao",
+      "energy": 537,
+      "fat": 32.4,
+      "carb": 58.1,
+      "protein": 6.9
+    },
+    {
+      "description": "Canditi",
+      "energy": 292,
+      "fat": 0.0,
+      "carb": 75.0,
+      "protein": 0.5
+    },
+    {
+      "description": "Marmellata",
+      "energy": 227,
+      "fat": 0.0,
+      "carb": 58.7,
+      "protein": 0.5
+    },
+    {
+      "description": "Gelato confezionato, cacao, in vaschetta",
+      "energy": 173,
+      "fat": 7.1,
+      "carb": 25.3,
+      "protein": 3.6
+    },
+    {
+      "description": "Gelato confezionato, caffè, in vaschetta",
+      "energy": 245,
+      "fat": 15.0,
+      "carb": 23.9,
+      "protein": 5.1
+    },
+    {
+      "description": "Gelato confezionato, fior di latte, in vaschetta",
+      "energy": 218,
+      "fat": 13.7,
+      "carb": 20.7,
+      "protein": 4.2
+    },
+    {
+      "description": "Gelato confezionato, fior di latte, ricoperto di sorbetto alla fragola",
+      "energy": 101,
+      "fat": 1.7,
+      "carb": 21.3,
+      "protein": 1.4
+    },
+    {
+      "description": "Gelato confezionato, nocciola, in vaschetta",
+      "energy": 183,
+      "fat": 8.4,
+      "carb": 25.2,
+      "protein": 3.3
+    },
+    {
+      "description": "Gelato confezionato, panna, in vaschetta",
+      "energy": 189,
+      "fat": 8.2,
+      "carb": 27.2,
+      "protein": 3.2
+    },
+    {
+      "description": "Gelato confezionato, panna ricoperta di cioccolato fondente",
+      "energy": 316,
+      "fat": 21.4,
+      "carb": 28.2,
+      "protein": 4.5
+    },
+    {
+      "description": "Gelato confezionato, stracciatella, in vaschetta",
+      "energy": 193,
+      "fat": 7.0,
+      "carb": 31.5,
+      "protein": 2.9
+    },
+    {
+      "description": "Gelato confezionato, vaniglia, in vaschetta",
+      "energy": 167,
+      "fat": 6.7,
+      "carb": 25.7,
+      "protein": 2.7
+    },
+    {
+      "description": "Gelato confezionato, biscotto con crema, zabaione e cioccolato",
+      "energy": 271,
+      "fat": 7.3,
+      "carb": 49.1,
+      "protein": 5.3
+    },
+    {
+      "description": "Gelato confezionato, cono con panna e cioccolato",
+      "energy": 291,
+      "fat": 15.5,
+      "carb": 34.9,
+      "protein": 5.1
+    },
+    {
+      "description": "Gelato confezionato, cono con panna, scaglie di cioccolato e noccioline",
+      "energy": 326,
+      "fat": 20.5,
+      "carb": 33.3,
+      "protein": 4.2
+    },
+    {
+      "description": "Gelato confezionato, ghiacciolo all'arancio",
+      "energy": 137,
+      "fat": 0.0,
+      "carb": 36.5,
+      "protein": 0.0
+    },
+    {
+      "description": "Gelato confezionato, sorbetto al limone, in vaschetta",
+      "energy": 132,
+      "fat": 0.0,
+      "carb": 34.2,
+      "protein": 0.9
+    },
+    {
+      "description": "Baba' al rhum",
+      "energy": 288,
+      "fat": 5.7,
+      "carb": 41.2,
+      "protein": 5.9
+    },
+    {
+      "description": "Cannoli alla crema, industriale",
+      "energy": 368,
+      "fat": 20.7,
+      "carb": 41.9,
+      "protein": 6.2
+    },
+    {
+      "description": "Crostata, con crema al cacao, industriale",
+      "energy": 492,
+      "fat": 24.7,
+      "carb": 67.0,
+      "protein": 4.6
+    },
+    {
+      "description": "Crostata, con marmellata, industriale",
+      "energy": 339,
+      "fat": 8.2,
+      "carb": 65.5,
+      "protein": 4.9
+    },
+    {
+      "description": "Crostata, con marmellata di albicocche, industriale",
+      "energy": 421,
+      "fat": 16.5,
+      "carb": 71.7,
+      "protein": 0.9
+    },
+    {
+      "description": "Torta margherita",
+      "energy": 370,
+      "fat": 10.4,
+      "carb": 63.4,
+      "protein": 8.9
+    },
+    {
+      "description": "Miele",
+      "energy": 304,
+      "fat": 0.0,
+      "carb": 80.3,
+      "protein": 0.6
+    },
+    {
+      "description": "Merendine, con marmellata, industriale",
+      "energy": 364,
+      "fat": 9.5,
+      "carb": 67.9,
+      "protein": 5.5
+    },
+    {
+      "description": "Merendine, farcite con cacao, industriale",
+      "energy": 410,
+      "fat": 15.1,
+      "carb": 65.5,
+      "protein": 6.2
+    },
+    {
+      "description": "Merendine, tipo pan di Spagna, industriale",
+      "energy": 386,
+      "fat": 13.1,
+      "carb": 62.7,
+      "protein": 7.4
+    },
+    {
+      "description": "Merendine, tipo briosche, industriale",
+      "energy": 440,
+      "fat": 17.6,
+      "carb": 65.7,
+      "protein": 8.2
+    },
+    {
+      "description": "Merendine, tipo pasta frolla, industriale",
+      "energy": 447,
+      "fat": 17.1,
+      "carb": 71.7,
+      "protein": 5.3
+    },
+    {
+      "description": "Barretta al cocco ricoperta di cioccolato",
+      "energy": 472,
+      "fat": 26.1,
+      "carb": 58.2,
+      "protein": 4.8
+    },
+    {
+      "description": "Wafer ricoperto di cioccolato",
+      "energy": 498,
+      "fat": 26.6,
+      "carb": 60.3,
+      "protein": 8.2
+    },
+    {
+      "description": "Savoiardi, industriali",
+      "energy": 395,
+      "fat": 9.2,
+      "carb": 69.6,
+      "protein": 11.9
+    },
+    {
+      "description": "Panettone",
+      "energy": 337,
+      "fat": 10.7,
+      "carb": 56.2,
+      "protein": 6.4
+    },
+    {
+      "description": "Pasta di mandorle",
+      "energy": 455,
+      "fat": 23.4,
+      "carb": 54.6,
+      "protein": 9.9
+    },
+    {
+      "description": "Aranciata",
+      "energy": 38,
+      "fat": 0.0,
+      "carb": 10.0,
+      "protein": 0.1
+    },
+    {
+      "description": "Bevanda tipo cola",
+      "energy": 39,
+      "fat": 0.0,
+      "carb": 10.5,
+      "protein": 0.0
+    },
+    {
+      "description": "Bevanda alcolica, Aperitivo a base di vino",
+      "energy": 186,
+      "fat": 0.0,
+      "carb": 17.0,
+      "protein": 0.0
+    },
+    {
+      "description": "Bevanda alcolica, Birra chiara",
+      "energy": 34,
+      "fat": 0.0,
+      "carb": 3.5,
+      "protein": 0.2
+    },
+    {
+      "description": "Bevanda alcolica, Vino da pasto bianco",
+      "energy": 70,
+      "fat": 0.0,
+      "carb": 0.0,
+      "protein": 0.0
+    },
+    {
+      "description": "Bevanda alcolica, Vino da pasto rosso",
+      "energy": 75,
+      "fat": 0.0,
+      "carb": 0.0,
+      "protein": 0.0
+    },
+    {
+      "description": "Bevanda alcolica, Marsala tipico",
+      "energy": 203,
+      "fat": 0.0,
+      "carb": 28.0,
+      "protein": 0.0
+    },
+    {
+      "description": "Bevanda alcolica, Vermouth dolce",
+      "energy": 139,
+      "fat": 0.0,
+      "carb": 13.9,
+      "protein": 0.0
+    },
+    {
+      "description": "Bevanda alcolica, Vermouth secco",
+      "energy": 121,
+      "fat": 0.0,
+      "carb": 4.0,
+      "protein": 0.0
+    },
+    {
+      "description": "Bevanda alcolica, Liquori da dessert",
+      "energy": 314,
+      "fat": 0.0,
+      "carb": 31.1,
+      "protein": 0.0
+    },
+    {
+      "description": "Bevanda alcolica, Marsala all'uovo",
+      "energy": 150,
+      "fat": 0.0,
+      "carb": 12.4,
+      "protein": 0.0
+    },
+    {
+      "description": "Bevanda alcolica, Brandy",
+      "energy": 230,
+      "fat": 0.0,
+      "carb": 0.0,
+      "protein": 0.0
+    },
+    {
+      "description": "Bevanda alcolica, Grappa",
+      "energy": 242,
+      "fat": 0.0,
+      "carb": 0.0,
+      "protein": 0.0
+    },
+    {
+      "description": "Bevanda alcolica, Whisky",
+      "energy": 245,
+      "fat": 0.0,
+      "carb": 0.0,
+      "protein": 0.0
+    },
+    {
+      "description": "Bevanda alcolica, Spumante",
+      "energy": 87,
+      "fat": 0.0,
+      "carb": 0.6,
+      "protein": 0.0
+    },
+    {
+      "description": "Pop corn",
+      "energy": 408,
+      "fat": 4.2,
+      "carb": 77.9,
+      "protein": 12.0
+    },
+    {
+      "description": "Ketchup, salsa",
+      "energy": 100,
+      "fat": 0.0,
+      "carb": 24.0,
+      "protein": 2.1
+    },
+    {
+      "description": "Maionese, industriale",
+      "energy": 655,
+      "fat": 70.0,
+      "carb": 2.1,
+      "protein": 4.3
+    },
+    {
+      "description": "Dadi da brodo",
+      "energy": 250,
+      "fat": 18.7,
+      "carb": 5.0,
+      "protein": 15.7
+    },
+    {
+      "description": "Lievito di birra, compresso",
+      "energy": 70,
+      "fat": 0.4,
+      "carb": 1.1,
+      "protein": 12.1
+    },
+    {
+      "description": "Farina di castagne",
+      "energy": 318,
+      "fat": 3.7,
+      "carb": 62.0,
+      "protein": 6.1
+    },
+    {
+      "description": "Fecola di patate",
+      "energy": 346,
+      "fat": 0.0,
+      "carb": 90.7,
+      "protein": 1.4
+    },
+    {
+      "description": "Pappa reale",
+      "energy": 146,
+      "fat": 6.0,
+      "carb": 14.0,
+      "protein": 10.0
+    },
+    {
+      "description": "Cacao amaro, in polvere",
+      "energy": 355,
+      "fat": 25.6,
+      "carb": 11.5,
+      "protein": 20.4
+    },
+    {
+      "description": "Tè, foglie",
+      "energy": 108,
+      "fat": 2.0,
+      "carb": 3.0,
+      "protein": 19.6
+    },
+    {
+      "description": "Caffe' tostato",
+      "energy": 287,
+      "fat": 15.4,
+      "carb": 28.5,
+      "protein": 10.4
+    },
+    {
+      "description": "Soia, bevanda",
+      "energy": 32,
+      "fat": 1.9,
+      "carb": 0.8,
+      "protein": 2.9
+    },
+    {
+      "description": "Soia, salsa",
+      "energy": 66,
+      "fat": 0.0,
+      "carb": 8.3,
+      "protein": 8.7
+    },
+    {
+      "description": "Soia, yogurt",
+      "energy": 72,
+      "fat": 4.2,
+      "carb": 3.9,
+      "protein": 5.0
+    },
+    {
+      "description": "Minestre in scatola, crema di asparagi",
+      "energy": 26,
+      "fat": 0.7,
+      "carb": 4.2,
+      "protein": 1.0
+    },
+    {
+      "description": "Minestre in scatola, crema di cipolle",
+      "energy": 26,
+      "fat": 1.0,
+      "carb": 2.2,
+      "protein": 2.2
+    },
+    {
+      "description": "Minestre in scatola, crema di funghi",
+      "energy": 56,
+      "fat": 4.0,
+      "carb": 4.2,
+      "protein": 1.0
+    },
+    {
+      "description": "Minestre in scatola, crema di pollo",
+      "energy": 58,
+      "fat": 3.8,
+      "carb": 4.5,
+      "protein": 1.7
+    },
+    {
+      "description": "Minestre in scatola, crema di pomodori",
+      "energy": 36,
+      "fat": 1.0,
+      "carb": 6.4,
+      "protein": 0.8
+    },
+    {
+      "description": "Minestrone, cotto",
+      "energy": 45,
+      "fat": 0.4,
+      "carb": 7.8,
+      "protein": 2.0
+    },
+    {
+      "description": "Minestrone liofilizzato",
+      "energy": 298,
+      "fat": 8.8,
+      "carb": 47.6,
+      "protein": 10.1
+    },
+    {
+      "description": "Pizza Napoletana Margherita STG",
+      "energy": 235,
+      "fat": 9.3,
+      "carb": 27.4,
+      "protein": 10.7
+    },
+    {
+      "description": "Cannoli siciliani",
+      "energy": 325,
+      "fat": 14.6,
+      "carb": 42.7,
+      "protein": 7.2
+    },
+    {
+      "description": "Brasato al Barolo",
+      "energy": 108,
+      "fat": 5.6,
+      "carb": 0.3,
+      "protein": 13.8
+    },
+    {
+      "description": "Baccalà alla vicentina",
+      "energy": 520,
+      "fat": 47.9,
+      "carb": 0.3,
+      "protein": 21.5
+    },
+    {
+      "description": "Castagnaccio",
+      "energy": 234,
+      "fat": 6.8,
+      "carb": 39.3,
+      "protein": 3.4
+    },
+    {
+      "description": "Sugo di pomodoro",
+      "energy": 74,
+      "fat": 5.7,
+      "carb": 3.6,
+      "protein": 1.3
+    },
+    {
+      "description": "Ragù alla bolognese",
+      "energy": 196,
+      "fat": 15.4,
+      "carb": 1.9,
+      "protein": 12.0
+    },
+    {
+      "description": "Pesto alla genovese",
+      "energy": 250,
+      "fat": 21.8,
+      "carb": 1.8,
+      "protein": 11.0
+    },
+    {
+      "description": "Risotto alla parmigiana",
+      "energy": 181,
+      "fat": 7.5,
+      "carb": 25.4,
+      "protein": 4.1
+    },
+    {
+      "description": "Pasta e fagioli",
+      "energy": 116,
+      "fat": 5.1,
+      "carb": 12.2,
+      "protein": 4.9
+    },
+    {
+      "description": "Frittata",
+      "energy": 185,
+      "fat": 13.4,
+      "carb": 0.0,
+      "protein": 16.1
+    },
+    {
+      "description": "Spezzatino di vitellone al vino rosso",
+      "energy": 161,
+      "fat": 8.6,
+      "carb": 3.0,
+      "protein": 18.1
+    },
+    {
+      "description": "Scaloppina di tacchino al limone",
+      "energy": 170,
+      "fat": 4.9,
+      "carb": 11.5,
+      "protein": 20.5
+    },
+    {
+      "description": "Trota al forno",
+      "energy": 186,
+      "fat": 8.9,
+      "carb": 5.8,
+      "protein": 20.8
+    },
+    {
+      "description": "Merluzzo in umido",
+      "energy": 86,
+      "fat": 4.3,
+      "carb": 1.7,
+      "protein": 9.7
+    },
+    {
+      "description": "Pasta al sugo di pomodoro",
+      "energy": 113,
+      "fat": 2.6,
+      "carb": 19.5,
+      "protein": 3.3
+    },
+    {
+      "description": "Pasta al ragù alla bolognese",
+      "energy": 168,
+      "fat": 8.0,
+      "carb": 16.0,
+      "protein": 8.4
+    },
+    {
+      "description": "Pasta al pesto alla genovese",
+      "energy": 175,
+      "fat": 7.2,
+      "carb": 21.4,
+      "protein": 6.7
+    },
+    {
+      "description": "Riso al sugo di pomodoro",
+      "energy": 90,
+      "fat": 2.2,
+      "carb": 16.5,
+      "protein": 1.7
+    },
+    {
+      "description": "Riso al ragù alla bolognese",
+      "energy": 145,
+      "fat": 7.4,
+      "carb": 13.6,
+      "protein": 6.7
+    },
+    {
+      "description": "Riso burro e Parmigiano reggiano",
+      "energy": 144,
+      "fat": 5.2,
+      "carb": 22.1,
+      "protein": 3.4
+    },
+    {
+      "description": "Gnocchi al sugo di pomodoro",
+      "energy": 112,
+      "fat": 2.8,
+      "carb": 19.4,
+      "protein": 2.5
+    },
+    {
+      "description": "Gnocchi al ragù alla bolognese",
+      "energy": 175,
+      "fat": 9.0,
+      "carb": 15.4,
+      "protein": 8.4
+    },
+    {
+      "description": "Gnocchi al pesto alla genovese",
+      "energy": 186,
+      "fat": 8.4,
+      "carb": 21.7,
+      "protein": 6.4
+    },
+    {
+      "description": "Ravioli al burro e salvia",
+      "energy": 238,
+      "fat": 12.9,
+      "carb": 24.7,
+      "protein": 6.5
+    },
+    {
+      "description": "Ravioli al sugo di pomodoro",
+      "energy": 135,
+      "fat": 5.1,
+      "carb": 17.6,
+      "protein": 4.8
+    },
+    {
+      "description": "Polenta al sugo di pomodoro",
+      "energy": 73,
+      "fat": 1.5,
+      "carb": 14.2,
+      "protein": 1.0
+    },
+    {
+      "description": "Polenta al ragù alla bolognese",
+      "energy": 114,
+      "fat": 5.3,
+      "carb": 12.4,
+      "protein": 4.6
+    },
+    {
+      "description": "Alici al forno",
+      "energy": 172,
+      "fat": 8.0,
+      "carb": 7.1,
+      "protein": 18.2
+    },
+    {
+      "description": "Spigola al cartoccio",
+      "energy": 126,
+      "fat": 6.4,
+      "carb": 0.9,
+      "protein": 16.2
+    },
+    {
+      "description": "Sogliola al vino bianco",
+      "energy": 188,
+      "fat": 10.1,
+      "carb": 5.6,
+      "protein": 19.0
+    },
+    {
+      "description": "Frittata prosciutto e formaggio",
+      "energy": 205,
+      "fat": 15.4,
+      "carb": 0.3,
+      "protein": 16.2
+    },
+    {
+      "description": "Pasta cacio e pepe",
+      "energy": 167,
+      "fat": 3.8,
+      "carb": 27.4,
+      "protein": 6.9
+    },
+    {
+      "description": "Pasta burro e parmigiano",
+      "energy": 184,
+      "fat": 6.1,
+      "carb": 27.3,
+      "protein": 6.0
+    },
+    {
+      "description": "Pasta aglio, olio e peperoncino",
+      "energy": 190,
+      "fat": 7.9,
+      "carb": 26.5,
+      "protein": 4.2
+    },
+    {
+      "description": "Alici marinate",
+      "energy": 120,
+      "fat": 6.4,
+      "carb": 1.4,
+      "protein": 14.2
+    },
+    {
+      "description": "Pasta alla carbonara",
+      "energy": 245,
+      "fat": 10.3,
+      "carb": 28.4,
+      "protein": 10.8
+    },
+    {
+      "description": "Pasta alle vongole",
+      "energy": 157,
+      "fat": 2.4,
+      "carb": 28.3,
+      "protein": 6.7
+    },
+    {
+      "description": "Pasta alla amatriciana",
+      "energy": 241,
+      "fat": 11.0,
+      "carb": 28.7,
+      "protein": 7.5
+    },
+    {
+      "description": "Carciofi alla romana",
+      "energy": 85,
+      "fat": 5.9,
+      "carb": 1.8,
+      "protein": 2.2
+    },
+    {
+      "description": "Pomodori al riso",
+      "energy": 93,
+      "fat": 2.8,
+      "carb": 14.5,
+      "protein": 2.0
+    },
+    {
+      "description": "Parmigiana di melanzane",
+      "energy": 242,
+      "fat": 21.0,
+      "carb": 4.0,
+      "protein": 7.0
+    },
+    {
+      "description": "Gateau",
+      "energy": 156,
+      "fat": 7.7,
+      "carb": 11.6,
+      "protein": 9.1
+    },
+    {
+      "description": "Besciamella",
+      "energy": 139,
+      "fat": 9.5,
+      "carb": 9.5,
+      "protein": 3.9
+    },
+    {
+      "description": "Pan di Spagna",
+      "energy": 275,
+      "fat": 5.1,
+      "carb": 49.7,
+      "protein": 10.1
+    },
+    {
+      "description": "Pastiera",
+      "energy": 295,
+      "fat": 11.0,
+      "carb": 43.6,
+      "protein": 7.2
+    },
+    {
+      "description": "Torta di mele",
+      "energy": 300,
+      "fat": 11.5,
+      "carb": 46.3,
+      "protein": 5.0
+    },
+    {
+      "description": "Lasagna",
+      "energy": 196,
+      "fat": 10.8,
+      "carb": 13.4,
+      "protein": 11.7
+    },
+    {
+      "description": "Maionese, artigianale",
+      "energy": 660,
+      "fat": 71.9,
+      "carb": 0.1,
+      "protein": 3.2
+    },
+    {
+      "description": "Pasta integrale al sugo di pomodoro",
+      "energy": 132,
+      "fat": 3.2,
+      "carb": 21.3,
+      "protein": 4.6
+    },
+    {
+      "description": "Zucchine grigliate",
+      "energy": 75,
+      "fat": 3.8,
+      "carb": 5.5,
+      "protein": 4.3
+    },
+    {
+      "description": "Riso Cantonese",
+      "energy": 207,
+      "fat": 7.8,
+      "carb": 29.8,
+      "protein": 5.5
+    },
+    {
+      "description": "Nachos",
+      "energy": 512,
+      "fat": 26.1,
+      "carb": 63.8,
+      "protein": 6.5
+    },
+    {
+      "description": "Kebab solo carne",
+      "energy": 269,
+      "fat": 16.7,
+      "carb": 0.0,
+      "protein": 29.7
+    },
+    {
+      "description": "Falafel",
+      "energy": 198,
+      "fat": 9.5,
+      "carb": 19.8,
+      "protein": 7.1
+    },
+    {
+      "description": "Sarmale",
+      "energy": 103,
+      "fat": 5.2,
+      "carb": 7.9,
+      "protein": 5.7
+    },
+    {
+      "description": "Involtini Primavera",
+      "energy": 238,
+      "fat": 15.4,
+      "carb": 21.6,
+      "protein": 3.5
+    },
+    {
+      "description": "Nuvole di gamberi",
+      "energy": 559,
+      "fat": 38.0,
+      "carb": 57.0,
+      "protein": 0.8
+    },
+    {
+      "description": "Ravioli al vapore",
+      "energy": 270,
+      "fat": 17.5,
+      "carb": 21.4,
+      "protein": 7.2
+    },
+    {
+      "description": "Spaghetti fritti",
+      "energy": 165,
+      "fat": 10.4,
+      "carb": 13.6,
+      "protein": 4.6
+    },
+    {
+      "description": "Pollo all'ananas",
+      "energy": 126,
+      "fat": 6.6,
+      "carb": 5.5,
+      "protein": 11.5
+    },
+    {
+      "description": "Pollo alle mandorle",
+      "energy": 182,
+      "fat": 11.9,
+      "carb": 2.4,
+      "protein": 16.5
+    },
+    {
+      "description": "Maiale in agrodolce",
+      "energy": 233,
+      "fat": 14.6,
+      "carb": 17.7,
+      "protein": 8.7
+    },
+    {
+      "description": "Gamberetti con funghi e bambù",
+      "energy": 110,
+      "fat": 7.3,
+      "carb": 1.9,
+      "protein": 8.6
+    },
+    {
+      "description": "Frutta mista caramellata",
+      "energy": 217,
+      "fat": 8.0,
+      "carb": 36.0,
+      "protein": 1.9
+    },
+    {
+      "description": "Gelato misto fritto",
+      "energy": 252,
+      "fat": 11.7,
+      "carb": 34.7,
+      "protein": 4.2
+    },
+    {
+      "description": "Hummus",
+      "energy": 168,
+      "fat": 11.0,
+      "carb": 9.4,
+      "protein": 6.2
+    },
+    {
+      "description": "Tabulè",
+      "energy": 95,
+      "fat": 2.4,
+      "carb": 14.0,
+      "protein": 3.0
+    }
+  ]
+}

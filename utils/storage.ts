@@ -1,6 +1,7 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { FoodEntry, WeightEntry, UserProfile, TDEEEstimate, AppSettings, FastingDay, Recipe } from '@/types';
 import { parseDate } from './dateHelpers';
+import { DEFAULT_OFF_REGION, upgradeOffRegion } from '@/utils/offRegion';
 
 const FOOD_ENTRIES_KEY = '@food_entries';
 const WEIGHT_ENTRIES_KEY = '@weight_entries';
@@ -574,11 +575,13 @@ export const getAppSettings = async (): Promise<AppSettings> => {
   try {
     // Read from local AsyncStorage (fast - no network call)
     const data = await AsyncStorage.getItem(APP_SETTINGS_KEY);
-    const defaults: AppSettings = { units: 'imperial', foodDatabase: 'US', offSearchRegion: 'US' };
-    return data ? { ...defaults, ...JSON.parse(data) } : defaults;
+    const defaults: AppSettings = { units: 'imperial', foodDatabase: 'US', offSearchRegion: DEFAULT_OFF_REGION };
+    if (!data) return defaults;
+    const settings: AppSettings = { ...defaults, ...JSON.parse(data) };
+    return { ...settings, offSearchRegion: upgradeOffRegion(settings.offSearchRegion) };
   } catch (error) {
     console.error('Error getting app settings:', error);
-    return { units: 'imperial', foodDatabase: 'US', offSearchRegion: 'US' };
+    return { units: 'imperial', foodDatabase: 'US', offSearchRegion: DEFAULT_OFF_REGION };
   }
 };
 

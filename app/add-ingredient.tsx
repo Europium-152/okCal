@@ -17,6 +17,7 @@ import { Ionicons } from '@expo/vector-icons';
 import { getFoodEntries, getRecipes, getAppSettings } from '@/utils/storage';
 import { sortByRelevance } from '@/utils/fuzzySearch';
 import { FoodEntry, Recipe, UnifiedFoodItem, FoodDatabase, OFFSearchRegion } from '@/types';
+import { DEFAULT_OFF_REGION } from '@/utils/offRegion';
 import { lookupProductByBarcode, searchOFFFoods } from '@/services/foodLookup';
 import { OfflineFoodItem } from '@/services/offlineFoodSearch';
 import OfflineFoodSearch from '@/components/add-food/OfflineFoodSearch';
@@ -34,7 +35,7 @@ export default function AddIngredient({ navigation, route }: RootStackScreenProp
   const recipeId = params.recipeId as string | undefined;
   const [inputMethod, setInputMethod] = useState<InputMethod>('select');
   const [foodDatabase, setFoodDatabase] = useState<FoodDatabase>('US');
-  const [offSearchRegion, setOffSearchRegion] = useState<OFFSearchRegion>('US');
+  const [offSearchRegion, setOffSearchRegion] = useState<OFFSearchRegion>(DEFAULT_OFF_REGION);
 
   const [name, setName] = useState('');
   const [quantity, setQuantity] = useState('100');
@@ -77,7 +78,7 @@ export default function AddIngredient({ navigation, route }: RootStackScreenProp
       try {
         const settings = await getAppSettings();
         setFoodDatabase(settings.foodDatabase || 'US');
-        setOffSearchRegion(settings.offSearchRegion || 'US');
+        setOffSearchRegion(settings.offSearchRegion || DEFAULT_OFF_REGION);
       } catch (error) {
         console.error('Error loading food database setting:', error);
       }

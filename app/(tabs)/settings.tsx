@@ -33,12 +33,15 @@ import { DONATION_URL } from '@/constants/links';
 import { parseDate, getTodayString } from '@/utils/dateHelpers';
 import { parseDecimal } from '@/utils/parseDecimal';
 import KeyboardAwareScrollView from '@/components/KeyboardAwareScrollView';
+import CountryPickerModal from '@/components/settings/CountryPickerModal';
+import { DEFAULT_OFF_REGION, offRegionName } from '@/utils/offRegion';
 
 export default function SettingsScreen() {
   const navigation = useNavigation();
   const [units, setUnits] = useState<Units>('imperial');
   const [foodDatabase, setFoodDatabase] = useState<FoodDatabase>('US');
-  const [offSearchRegion, setOffSearchRegion] = useState<OFFSearchRegion>('US');
+  const [offSearchRegion, setOffSearchRegion] = useState<OFFSearchRegion>(DEFAULT_OFF_REGION);
+  const [showCountryPicker, setShowCountryPicker] = useState(false);
   const [loading, setLoading] = useState(true);
   const [weightEntries, setWeightEntries] = useState<WeightEntry[]>([]);
   const [showEditModal, setShowEditModal] = useState(false);
@@ -65,7 +68,7 @@ export default function SettingsScreen() {
       const settings = await getAppSettings();
       setUnits(settings.units);
       setFoodDatabase(settings.foodDatabase || 'US');
-      setOffSearchRegion(settings.offSearchRegion || 'US');
+      setOffSearchRegion(settings.offSearchRegion || DEFAULT_OFF_REGION);
       setOpenAIKey((await getOpenAIApiKey()) || '');
     } catch (error) {
       console.error('Error loading settings:', error);
@@ -106,10 +109,10 @@ export default function SettingsScreen() {
   };
 
   const handleOFFSearchRegionChange = async (newRegion: OFFSearchRegion) => {
+    setShowCountryPicker(false);
     try {
       setOffSearchRegion(newRegion);
       await saveAppSettings({ units, foodDatabase, offSearchRegion: newRegion });
-      Alert.alert('Success', 'Online search region updated!');
     } catch (error) {
       console.error('Error saving OFF search region setting:', error);
       Alert.alert('Error', 'Failed to save setting. Please try again.');
@@ -395,6 +398,30 @@ export default function SettingsScreen() {
                 </View>
               </View>
             </TouchableOpacity>
+
+            <TouchableOpacity
+              style={[
+                styles.optionButton,
+                foodDatabase === 'IT' && styles.optionButtonActive,
+              ]}
+              onPress={() => handleFoodDatabaseChange('IT')}
+            >
+              <View style={styles.optionContent}>
+                <View>
+                  <Text
+                    style={[
+                      styles.optionTitle,
+                      foodDatabase === 'IT' && styles.optionTitleActive,
+                    ]}
+                  >
+                    Italy (IT)
+                  </Text>
+                  <Text style={styles.optionSubtext}>
+                    Italian food database with regional foods
+                  </Text>
+                </View>
+              </View>
+            </TouchableOpacity>
           </View>
         </View>
 
@@ -405,83 +432,19 @@ export default function SettingsScreen() {
             <Text style={styles.sectionTitle}>Online Database</Text>
           </View>
           <Text style={styles.sectionDescription}>
-            Open Food Facts is a worldwide, crowdsourced database. Narrow results to
-            a region to make searches more relevant.
+            Open Food Facts is a worldwide, crowdsourced database. Choose a country
+            to only show products sold there, or search worldwide.
           </Text>
 
-          <View style={styles.optionGroup}>
-            <TouchableOpacity
-              style={[
-                styles.optionButton,
-                offSearchRegion === 'US' && styles.optionButtonActive,
-              ]}
-              onPress={() => handleOFFSearchRegionChange('US')}
-            >
-              <View style={styles.optionContent}>
-                <View>
-                  <Text
-                    style={[
-                      styles.optionTitle,
-                      offSearchRegion === 'US' && styles.optionTitleActive,
-                    ]}
-                  >
-                    United States (US)
-                  </Text>
-                  <Text style={styles.optionSubtext}>
-                    Only show products sold in the US
-                  </Text>
-                </View>
-              </View>
-            </TouchableOpacity>
-
-            <TouchableOpacity
-              style={[
-                styles.optionButton,
-                offSearchRegion === 'PT' && styles.optionButtonActive,
-              ]}
-              onPress={() => handleOFFSearchRegionChange('PT')}
-            >
-              <View style={styles.optionContent}>
-                <View>
-                  <Text
-                    style={[
-                      styles.optionTitle,
-                      offSearchRegion === 'PT' && styles.optionTitleActive,
-                    ]}
-                  >
-                    Portugal (PT)
-                  </Text>
-                  <Text style={styles.optionSubtext}>
-                    Only show products sold in Portugal
-                  </Text>
-                </View>
-              </View>
-            </TouchableOpacity>
-
-            <TouchableOpacity
-              style={[
-                styles.optionButton,
-                offSearchRegion === 'WORLD' && styles.optionButtonActive,
-              ]}
-              onPress={() => handleOFFSearchRegionChange('WORLD')}
-            >
-              <View style={styles.optionContent}>
-                <View>
-                  <Text
-                    style={[
-                      styles.optionTitle,
-                      offSearchRegion === 'WORLD' && styles.optionTitleActive,
-                    ]}
-                  >
-                    Worldwide
-                  </Text>
-                  <Text style={styles.optionSubtext}>
-                    Search all products with no region filter
-                  </Text>
-                </View>
-              </View>
-            </TouchableOpacity>
-          </View>
+          <TouchableOpacity
+            style={styles.recipesButton}
+            onPress={() => setShowCountryPicker(true)}
+            accessibilityRole="button"
+            accessibilityLabel={`Search region: ${offRegionName(offSearchRegion)}`}
+          >
+            <Text style={styles.recipesButtonText}>{offRegionName(offSearchRegion)}</Text>
+            <Ionicons name="chevron-down" size={20} color={Colors.primary} />
+          </TouchableOpacity>
         </View>
 
         {/* AI Logging Section */}
@@ -665,6 +628,13 @@ export default function SettingsScreen() {
           </TouchableOpacity>
         </View>
       </View>
+
+      <CountryPickerModal
+        visible={showCountryPicker}
+        selected={offSearchRegion}
+        onSelect={handleOFFSearchRegionChange}
+        onClose={() => setShowCountryPicker(false)}
+      />
 
       {/* Edit/Add Modal */}
       <Modal

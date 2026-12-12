@@ -11,7 +11,7 @@ A free calorie and weight tracker. No account, no ads, no subscription, no track
 
 ## Food data
 
-- Bundled offline databases (US and PT)
+- Bundled offline databases (US, PT and IT)
 - Open Food Facts for barcodes and search (no key needed)
 - Optional OpenAI for photo / text estimates
 

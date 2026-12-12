@@ -1,3 +1,6 @@
+import { UnifiedFoodItem, OFFSearchRegion } from '@/types';
+import { DEFAULT_OFF_REGION, WORLDWIDE_REGION } from '@/utils/offRegion';
+
 export interface ProductInfo {
   name: string;
   calories: number;
@@ -19,8 +22,6 @@ export interface USDAFoodItem {
   fat?: number;
 }
 
-import { UnifiedFoodItem, OFFSearchRegion } from '@/types';
-
 /**
  * User-Agent sent on every Open Food Facts request, per their API guidelines:
  * https://openfoodfacts.github.io/documentation/docs/Product-Opener/api/
@@ -30,19 +31,11 @@ import { UnifiedFoodItem, OFFSearchRegion } from '@/types';
 const OFF_USER_AGENT = 'okCal/1.0.0 (info@okcal.app)';
 
 /**
- * Maps an OFF search region setting to the Open Food Facts country tag used
- * to filter search results, or null to search worldwide with no filter.
+ * The search endpoint parses `q` as Lucene syntax, so punctuation in a food name
+ * can be rejected with a 400 (e.g. "oat milk: barista" reads as a field filter).
  */
-export const offCountryTagForRegion = (region: OFFSearchRegion): string | null => {
-  switch (region) {
-    case 'US':
-      return 'en:united-states';
-    case 'PT':
-      return 'en:portugal';
-    case 'WORLD':
-      return null;
-  }
-};
+const stripQuerySyntax = (query: string): string =>
+  query.replace(/[:\\"()[\]{}^~]/g, ' ').replace(/\s+/g, ' ').trim();
 
 /**
  * Simple per-endpoint-class rate limiter, used to stay under Open Food Facts'
@@ -154,16 +147,16 @@ export const lookupProductByBarcode = async (
  * ranks by relevance and lets us restrict by language and country.
  *
  * @param query The search query
- * @param region OFF search region setting; determines the country filter applied.
- *   Defaults to 'US' if not provided. Use offCountryTagForRegion to see the mapping.
+ * @param region OFF country tag to restrict results to, or 'WORLD' for no filter.
+ *   Defaults to the United States.
  * @returns Array of unified food items from OFF
  */
 export const searchOFFFoods = async (
   query: string,
-  region: OFFSearchRegion = 'US'
+  region: OFFSearchRegion = DEFAULT_OFF_REGION
 ): Promise<UnifiedFoodItem[]> => {
-  const countryTag = offCountryTagForRegion(region);
-  if (!query || query.trim().length < 2) {
+  const terms = stripQuerySyntax(query || '');
+  if (terms.length < 2) {
     return [];
   }
 
@@ -171,14 +164,13 @@ export const searchOFFFoods = async (
     // Respect rate limits
     await offSearchRateLimiter.waitIfNeeded();
 
-    const q = countryTag
-      ? `${query.trim()} AND countries_tags:"${countryTag}"`
-      : query.trim();
+    const q =
+      region === WORLDWIDE_REGION ? terms : `${terms} AND countries:"${region}"`;
 
     const response = await fetch(
       `https://search.openfoodfacts.org/search?` +
       `q=${encodeURIComponent(q)}&langs=en&page_size=40&` +
-      `fields=code,product_name,brands,nutriments,serving_size,image_url,nutriscore_grade,ecoscore_grade,allergens_tags`,
+      `fields=code,product_name,brands,nutriments,serving_size,image_url,nutriscore_grade,environmental_score_grade,allergens`,
       {
         headers: {
           'User-Agent': OFF_USER_AGENT,
@@ -205,10 +197,12 @@ export const searchOFFFoods = async (
       const name = product.product_name?.trim();
       if (!name) continue;
 
-      // search-a-licious returns brands as an array
-      const brand = Array.isArray(product.brands)
+      // search-a-licious returns brands as an array of language-prefixed
+      // taxonomy entries, e.g. ["xx:Ferrero"]
+      const rawBrand = Array.isArray(product.brands)
         ? product.brands[0]
-        : product.brands || undefined;
+        : product.brands;
+      const brand = rawBrand?.replace(/^[a-z]{2}:/, '') || undefined;
 
       const caloriesPer100g =
         nutriments['energy-kcal_100g'] ||
@@ -237,9 +231,9 @@ export const searchOFFFoods = async (
         servingSize: product.serving_size || undefined,
         imageUrl: product.image_url || undefined,
         nutriScore: product.nutriscore_grade?.toLowerCase() || undefined,
-        ecoScore: product.ecoscore_grade?.toLowerCase() || undefined,
-        allergens: Array.isArray(product.allergens_tags)
-          ? product.allergens_tags.map((t: string) => t.replace(/^en:/, '')).join(', ')
+        ecoScore: product.environmental_score_grade?.toLowerCase() || undefined,
+        allergens: Array.isArray(product.allergens)
+          ? product.allergens.map((t: string) => t.replace(/^en:/, '')).join(', ')
           : undefined,
       });
     }

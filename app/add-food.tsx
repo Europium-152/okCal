@@ -9,6 +9,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { RootStackScreenProps } from '@/navigation/types';
 import { saveFoodEntry, getFoodEntries, getRecipes, getAppSettings } from '@/utils/storage';
 import { FoodEntry, Recipe, UnifiedFoodItem, FoodDatabase, OFFSearchRegion } from '@/types';
+import { DEFAULT_OFF_REGION } from '@/utils/offRegion';
 import BarcodeScanner from '@/components/BarcodeScanner';
 import { lookupProductByBarcode, ProductInfo, searchOFFFoods } from '@/services/foodLookup';
 import { OfflineFoodItem } from '@/services/offlineFoodSearch';
@@ -61,7 +62,7 @@ function AddFoodContent({
     onFullBleedChange(inputMethod === 'barcode');
   }, [inputMethod, onFullBleedChange]);
   const [foodDatabase, setFoodDatabase] = useState<FoodDatabase>('US');
-  const [offSearchRegion, setOffSearchRegion] = useState<OFFSearchRegion>('US');
+  const [offSearchRegion, setOffSearchRegion] = useState<OFFSearchRegion>(DEFAULT_OFF_REGION);
 
   const [loading, setLoading] = useState(false);
   const [scannedProduct, setScannedProduct] = useState<ProductInfo | null>(null);
@@ -94,7 +95,7 @@ function AddFoodContent({
       try {
         const settings = await getAppSettings();
         setFoodDatabase(settings.foodDatabase || 'US');
-        setOffSearchRegion(settings.offSearchRegion || 'US');
+        setOffSearchRegion(settings.offSearchRegion || DEFAULT_OFF_REGION);
       } catch (error) {
         console.error('Error loading food database setting:', error);
       }

@@ -4,11 +4,11 @@ export type Goal = 'lose' | 'maintain' | 'gain';
 
 export type Units = 'metric' | 'imperial';
 
-export type FoodDatabase = 'US' | 'PT';
+export type FoodDatabase = 'US' | 'PT' | 'IT';
 
-// Region used to narrow Open Food Facts online search results.
-// 'WORLD' applies no country filter and searches the whole OFF database.
-export type OFFSearchRegion = 'US' | 'PT' | 'WORLD';
+// Region used to narrow Open Food Facts online search results: an OFF country
+// tag such as 'en:portugal', or 'WORLD' to search the whole database.
+export type OFFSearchRegion = string;
 
 export interface AppSettings {
   units: Units;

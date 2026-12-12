@@ -20,6 +20,7 @@ import { lbsFromKg, cmFromInches, MAX_RATE_LBS_PER_WEEK, MAX_RATE_KG_PER_WEEK } 
 import { getTodayString, formatDate, parseDate } from '@/utils/dateHelpers';
 import { parseDecimal } from '@/utils/parseDecimal';
 import KeyboardAwareScrollView from '@/components/KeyboardAwareScrollView';
+import { DEFAULT_OFF_REGION } from '@/utils/offRegion';
 
 const getDateYearsAgo = (years: number): Date => {
   const date = new Date();
@@ -180,7 +181,7 @@ export default function OnboardingSetup({ navigation }: RootStackScreenProps<'On
     setIsSaving(true);
     try {
       // Save app settings (OFF search region defaults to US; adjustable later in Settings)
-      await saveAppSettings({ units, foodDatabase, offSearchRegion: 'US' });
+      await saveAppSettings({ units, foodDatabase, offSearchRegion: DEFAULT_OFF_REGION });
 
       // Calculate height in cm
       let heightInCm: number;
@@ -330,6 +331,22 @@ export default function OnboardingSetup({ navigation }: RootStackScreenProps<'On
               </Text>
               <Text style={styles.optionSubtext}>
                 Portuguese food database with regional foods
+              </Text>
+            </View>
+          </View>
+        </TouchableOpacity>
+
+        <TouchableOpacity
+          style={[styles.optionCard, foodDatabase === 'IT' && styles.optionCardActive]}
+          onPress={() => setFoodDatabase('IT')}
+        >
+          <View style={styles.optionContent}>
+            <View>
+              <Text style={[styles.optionTitle, foodDatabase === 'IT' && styles.optionTitleActive]}>
+                Italy (IT)
+              </Text>
+              <Text style={styles.optionSubtext}>
+                Italian food database with regional foods
               </Text>
             </View>
           </View>

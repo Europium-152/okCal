@@ -9,6 +9,8 @@
  * outrank a loose subsequence match, regardless of recency.
  */
 
+import { foldText } from '@/utils/foldText';
+
 // Tier boundaries - a match in a higher tier always outranks any match in a
 // lower tier, no matter how the within-tier score comes out.
 const SCORE_EXACT = 1000;
@@ -18,11 +20,12 @@ const SCORE_SUBSTRING_MAX = 700;
 const SCORE_SUBSEQUENCE_MAX = 300;
 
 /**
- * Score how well `query` matches `text`. Higher is better; null means no match.
+ * Score how well `query` matches `text`, ignoring case and accents. Higher is
+ * better; null means no match.
  */
 export function fuzzyMatchScore(text: string, query: string): number | null {
-  const textLower = text.toLowerCase();
-  const queryLower = query.trim().toLowerCase();
+  const textLower = foldText(text);
+  const queryLower = foldText(query.trim());
 
   if (!queryLower) return 0;
 
