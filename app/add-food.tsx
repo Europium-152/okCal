@@ -13,8 +13,9 @@ import { DEFAULT_OFF_REGION } from '@/utils/offRegion';
 import BarcodeScanner from '@/components/BarcodeScanner';
 import { lookupProductByBarcode, ProductInfo, searchOFFFoods } from '@/services/foodLookup';
 import { OfflineFoodItem } from '@/services/offlineFoodSearch';
-import { detectUnit, formatCalories, formatMacro } from '@/utils/nutritionCalculator';
+import { formatCalories, formatMacro } from '@/utils/nutritionCalculator';
 import { parseDate } from '@/utils/dateHelpers';
+import { getHistoryItems } from '@/utils/historyItems';
 import * as ImagePicker from 'expo-image-picker';
 import { processFoodImage, processFoodDescription, EstimatedFood } from '@/services/aiService';
 import { useNutritionForm } from '@/hooks/useNutritionForm';
@@ -122,10 +123,8 @@ function AddFoodContent({
 
       if (product) {
         setScannedProduct(product);
-        const detectedUnit = detectUnit(product.servingSize);
         nutritionForm.setNutritionData({
           name: product.brand ? `${product.brand} - ${product.name}` : product.name,
-          unit: detectedUnit,
           quantity: '100',
           caloriesPer100: product.calories.toString(),
           proteinPer100: product.protein?.toString() || '',
@@ -296,7 +295,6 @@ function AddFoodContent({
       date: dateTime.entryDate,
       name: estimatedFood.name,
       quantity: servingSize,
-      unit: estimatedFood.servingUnit,
       caloriesPer100: per100.calories,
       proteinPer100: per100.protein,
       carbsPer100: per100.carbs,
@@ -361,7 +359,7 @@ function AddFoodContent({
     }
 
     if (!nutritionForm.caloriesPer100.trim() || isNaN(parseDecimal(nutritionForm.caloriesPer100)) || parseDecimal(nutritionForm.caloriesPer100) < 0) {
-      Alert.alert('Error', 'Please enter valid calories per 100' + nutritionForm.unit);
+      Alert.alert('Error', 'Please enter valid calories per 100g');
       return;
     }
 
@@ -386,7 +384,6 @@ function AddFoodContent({
       date: dateTime.entryDate,
       name: nutritionForm.name.trim(),
       quantity: parseDecimal(nutritionForm.quantity),
-      unit: nutritionForm.unit,
       caloriesPer100: per100.calories,
       proteinPer100: nutritionForm.proteinPer100 ? per100.protein : undefined,
       carbsPer100: nutritionForm.carbsPer100 ? per100.carbs : undefined,
@@ -442,7 +439,6 @@ function AddFoodContent({
 
     nutritionForm.setNutritionData({
       name: displayName,
-      unit: 'g',
       quantity: '100',
       caloriesPer100: food.calories.toString(),
       proteinPer100: food.protein?.toString() || '',
@@ -457,7 +453,6 @@ function AddFoodContent({
   const handleSelectOfflineFood = (food: OfflineFoodItem) => {
     nutritionForm.setNutritionData({
       name: food.description,
-      unit: 'g',
       quantity: '100',
       caloriesPer100: (food.energy != null ? Math.round(food.energy) : 0).toString(),
       proteinPer100: (food.protein != null ? food.protein : 0).toString(),
@@ -478,18 +473,7 @@ function AddFoodContent({
     try {
       const allEntries = await getFoodEntries();
 
-      // Get unique food entries (by name and nutritional values)
-      const uniqueMap = new Map<string, FoodEntry>();
-      allEntries.forEach(entry => {
-        const key = `${entry.name}-${entry.caloriesPer100}-${entry.proteinPer100}-${entry.carbsPer100}-${entry.fatPer100}`;
-        if (!uniqueMap.has(key)) {
-          uniqueMap.set(key, entry);
-        }
-      });
-
-      // Sort by most recent
-      const uniqueEntries = Array.from(uniqueMap.values()).sort((a, b) => b.timestamp - a.timestamp);
-      setHistoryEntries(uniqueEntries);
+      setHistoryEntries(getHistoryItems(allEntries));
     } catch (error) {
       console.error('Error loading history:', error);
     }
@@ -501,7 +485,6 @@ function AddFoodContent({
       {
         name: entry.name,
         quantity: entry.quantity.toString(),
-        unit: entry.unit,
         caloriesPer100: formatCalories(entry.caloriesPer100),
         proteinPer100: entry.proteinPer100 != null ? formatMacro(entry.proteinPer100) : '',
         carbsPer100: entry.carbsPer100 != null ? formatMacro(entry.carbsPer100) : '',
@@ -529,7 +512,6 @@ function AddFoodContent({
       {
         name: recipe.name,
         quantity: '100',
-        unit: 'g',
         caloriesPer100: formatCalories(recipe.caloriesPer100),
         proteinPer100: formatMacro(recipe.proteinPer100),
         carbsPer100: formatMacro(recipe.carbsPer100),
@@ -666,8 +648,6 @@ function AddFoodContent({
       setName={nutritionForm.setName}
       quantity={nutritionForm.quantity}
       setQuantity={nutritionForm.setQuantity}
-      unit={nutritionForm.unit}
-      setUnit={nutritionForm.setUnit}
       caloriesPer100={nutritionForm.caloriesPer100}
       setCaloriesPer100={nutritionForm.setCaloriesPer100}
       proteinPer100={nutritionForm.proteinPer100}

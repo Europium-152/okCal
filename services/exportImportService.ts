@@ -27,6 +27,31 @@ export interface ImportResult {
   error?: string;
 }
 
+// Extra food CSV columns holding the unrounded per-100g values, in the order
+// calories, protein, carbs, fat
+const PER_100_COLUMNS = [
+  'Calories per 100g (kcal)',
+  'Protein per 100g (g)',
+  'Carbs per 100g (g)',
+  'Fat per 100g (g)',
+];
+
+/**
+ * Per-100g value for an imported food row. Totals are rounded to `step`, so
+ * deriving from them drifts with the portion size. The exported value is used
+ * while it still agrees with the total, and dropped if the total or weight has
+ * been edited since (or the file has no such column).
+ */
+function importPer100(field: string | undefined, total: number, quantity: number, step: number): number {
+  if (isNaN(total)) return 0;
+  const exported = parseFloat(field ?? '');
+  // The total is off by up to half a step, and in entries logged before full
+  // precision was kept the per-100g value was rounded to the same step
+  const tolerance = (step / 2) * (1 + quantity / 100) + 1e-9;
+  if (Math.abs((exported * quantity) / 100 - total) <= tolerance) return exported;
+  return (total / quantity) * 100;
+}
+
 /**
  * Convert weight from lbs to user's preferred units
  */
@@ -273,7 +298,10 @@ export async function exportLoggedFood(): Promise<ExportResult> {
     const sorted = [...entries].sort((a, b) => a.timestamp - b.timestamp);
 
     // Create CSV
-    const header = 'Date,Timestamp,Food Name,Total Weight (g),Calories (kcal),Protein (g),Carbs (g),Fat (g)';
+    const header = [
+      'Date,Timestamp,Food Name,Total Weight (g),Calories (kcal),Protein (g),Carbs (g),Fat (g)',
+      ...PER_100_COLUMNS,
+    ].join(',');
     const rows = sorted.map(entry => {
       const timestamp = new Date(entry.timestamp).toISOString();
       const calories = Math.round(entry.calories);
@@ -281,7 +309,11 @@ export async function exportLoggedFood(): Promise<ExportResult> {
       const carbs = Math.round((entry.carbs || 0) * 10) / 10;
       const fat = Math.round((entry.fat || 0) * 10) / 10;
 
-      return `${entry.date},${timestamp},${escapeCSV(entry.name)},${entry.quantity},${calories},${protein},${carbs},${fat}`;
+      const per100 = [entry.caloriesPer100, entry.proteinPer100, entry.carbsPer100, entry.fatPer100]
+        .map(value => value ?? '')
+        .join(',');
+
+      return `${entry.date},${timestamp},${escapeCSV(entry.name)},${entry.quantity},${calories},${protein},${carbs},${fat},${per100}`;
     });
 
     const csvContent = [header, ...rows].join('\n');
@@ -423,6 +455,11 @@ export async function importLoggedFood(csvContent: string, overwrite: boolean = 
       };
     }
 
+    // Only files exported by this app have the per-100g columns, so find them by name
+    const headers = parseCSVLine(lines[0]).map(column => column.trim());
+    const [caloriesColumn, proteinColumn, carbsColumn, fatColumn] =
+      PER_100_COLUMNS.map(column => headers.indexOf(column));
+
     // Parse data rows (skip header)
     const newEntries: FoodEntry[] = [];
     for (let i = 1; i < lines.length; i++) {
@@ -440,11 +477,10 @@ export async function importLoggedFood(csvContent: string, overwrite: boolean = 
 
       if (!date || !name || isNaN(quantity) || isNaN(calories)) continue;
 
-      // Calculate per-100g values
-      const caloriesPer100 = (calories / quantity) * 100;
-      const proteinPer100 = isNaN(protein) ? 0 : (protein / quantity) * 100;
-      const carbsPer100 = isNaN(carbs) ? 0 : (carbs / quantity) * 100;
-      const fatPer100 = isNaN(fat) ? 0 : (fat / quantity) * 100;
+      const caloriesPer100 = importPer100(fields[caloriesColumn], calories, quantity, 1);
+      const proteinPer100 = importPer100(fields[proteinColumn], protein, quantity, 0.1);
+      const carbsPer100 = importPer100(fields[carbsColumn], carbs, quantity, 0.1);
+      const fatPer100 = importPer100(fields[fatColumn], fat, quantity, 0.1);
 
       newEntries.push({
         id: `${Date.now()}-${Math.random().toString(36).substring(2, 9)}`,
@@ -455,7 +491,6 @@ export async function importLoggedFood(csvContent: string, overwrite: boolean = 
         carbs: isNaN(carbs) ? 0 : Math.round(carbs * 10) / 10,
         fat: isNaN(fat) ? 0 : Math.round(fat * 10) / 10,
         quantity,
-        unit: 'g',
         caloriesPer100,
         proteinPer100,
         carbsPer100,

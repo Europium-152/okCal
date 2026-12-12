@@ -85,7 +85,7 @@ export default function HistoryFoodInput({
           contentContainerStyle={styles.searchResults}
           {...keyboardScrollProps}
           renderItem={({ item }) => {
-            const displayWeight = `${item.quantity || 0}${item.unit || 'g'}`;
+            const displayWeight = `${item.quantity || 0}g`;
             const lastUsed = new Date(item.timestamp).toLocaleDateString('en-US', {
               month: 'short',
               day: 'numeric',

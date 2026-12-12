@@ -51,7 +51,7 @@ export default function EntryListItem({
             disabled={selectionMode}
           >
             <Text style={styles.quantityText}>
-              {entry.quantity}{entry.unit}
+              {entry.quantity}g
             </Text>
             <Ionicons name="pencil" size={12} color={Colors.primary} />
           </TouchableOpacity>

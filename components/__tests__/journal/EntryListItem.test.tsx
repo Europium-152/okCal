@@ -8,7 +8,6 @@ describe('EntryListItem', () => {
     id: '1',
     name: 'Chicken Breast',
     quantity: 100,
-    unit: 'g',
     calories: 165,
     caloriesPer100: 165,
     protein: 31,
@@ -68,7 +67,7 @@ describe('EntryListItem', () => {
       expect(getByText('3.6g F')).toBeTruthy();
     });
 
-    it('should render quantity and unit', () => {
+    it('should render quantity in grams', () => {
       const { getByText } = render(<EntryListItem {...defaultProps} />);
 
       expect(getByText('100g')).toBeTruthy();
@@ -81,13 +80,13 @@ describe('EntryListItem', () => {
       expect(getByText(/\d{1,2}:\d{2}/)).toBeTruthy();
     });
 
-    it('should render with ml unit', () => {
-      const entry = { ...mockEntry, unit: 'ml' as const };
+    it('should show grams for an entry stored with ml', () => {
+      const entry = { ...mockEntry, unit: 'ml' };
       const { getByText } = render(
         <EntryListItem {...defaultProps} entry={entry} />
       );
 
-      expect(getByText('100ml')).toBeTruthy();
+      expect(getByText('100g')).toBeTruthy();
     });
 
     it('should handle entries with undefined macros', () => {

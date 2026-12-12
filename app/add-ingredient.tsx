@@ -16,6 +16,7 @@ import { RootStackScreenProps } from '@/navigation/types';
 import { Ionicons } from '@expo/vector-icons';
 import { getFoodEntries, getRecipes, getAppSettings } from '@/utils/storage';
 import { sortByRelevance } from '@/utils/fuzzySearch';
+import { getHistoryItems } from '@/utils/historyItems';
 import { FoodEntry, Recipe, UnifiedFoodItem, FoodDatabase, OFFSearchRegion } from '@/types';
 import { DEFAULT_OFF_REGION } from '@/utils/offRegion';
 import { lookupProductByBarcode, searchOFFFoods } from '@/services/foodLookup';
@@ -39,7 +40,6 @@ export default function AddIngredient({ navigation, route }: RootStackScreenProp
 
   const [name, setName] = useState('');
   const [quantity, setQuantity] = useState('100');
-  const [unit, setUnit] = useState<'g' | 'ml'>('g');
   const [caloriesPer100, setCaloriesPer100Raw] = useState('');
   const [proteinPer100, setProteinPer100Raw] = useState('');
   const [carbsPer100, setCarbsPer100Raw] = useState('');
@@ -105,7 +105,6 @@ export default function AddIngredient({ navigation, route }: RootStackScreenProp
     const ingredientData = {
       name: name.trim(),
       quantity: qty,
-      unit,
       caloriesPer100: cal,
       proteinPer100: per100.protein || 0,
       carbsPer100: per100.carbs || 0,
@@ -135,7 +134,6 @@ export default function AddIngredient({ navigation, route }: RootStackScreenProp
         setProteinPer100(product.protein?.toString() || '');
         setCarbsPer100(product.carbs?.toString() || '');
         setFatPer100(product.fat?.toString() || '');
-        setUnit('g');
         setInputMethod('manual');
       } else {
         Alert.alert('Not Found', 'Product not found in database');
@@ -169,7 +167,6 @@ export default function AddIngredient({ navigation, route }: RootStackScreenProp
     setProteinPer100(item.protein?.toString() || '');
     setCarbsPer100(item.carbs?.toString() || '');
     setFatPer100(item.fat?.toString() || '');
-    setUnit('g');
     setInputMethod('manual');
     setSearchQuery('');
   };
@@ -180,7 +177,6 @@ export default function AddIngredient({ navigation, route }: RootStackScreenProp
     setProteinPer100((food.protein != null ? food.protein : 0).toString());
     setCarbsPer100((food.carb != null ? food.carb : 0).toString());
     setFatPer100((food.fat != null ? food.fat : 0).toString());
-    setUnit('g');
     setInputMethod('manual');
   };
 
@@ -202,7 +198,6 @@ export default function AddIngredient({ navigation, route }: RootStackScreenProp
       const ingredientToAdd = {
         name: estimatedFood.name,
         quantity: servingSize,
-        unit: estimatedFood.servingUnit,
         caloriesPer100: per100.calories,
         proteinPer100: per100.protein,
         carbsPer100: per100.carbs,
@@ -258,7 +253,6 @@ export default function AddIngredient({ navigation, route }: RootStackScreenProp
       const ingredientToAdd = {
         name: estimatedFood.name,
         quantity: servingSize,
-        unit: estimatedFood.servingUnit,
         caloriesPer100: per100.calories,
         proteinPer100: per100.protein,
         carbsPer100: per100.carbs,
@@ -325,21 +319,12 @@ export default function AddIngredient({ navigation, route }: RootStackScreenProp
 
   const loadHistoryEntries = async () => {
     const allEntries = await getFoodEntries();
-    const uniqueMap = new Map<string, FoodEntry>();
-    allEntries.forEach(entry => {
-      const key = `${entry.name}-${entry.caloriesPer100}-${entry.proteinPer100}-${entry.carbsPer100}-${entry.fatPer100}`;
-      if (!uniqueMap.has(key)) {
-        uniqueMap.set(key, entry);
-      }
-    });
-    const uniqueEntries = Array.from(uniqueMap.values()).sort((a, b) => b.timestamp - a.timestamp);
-    setHistoryEntries(uniqueEntries);
+    setHistoryEntries(getHistoryItems(allEntries));
   };
 
   const handleSelectHistoryEntry = (entry: FoodEntry) => {
     setName(entry.name);
     setQuantity(entry.quantity.toString());
-    setUnit(entry.unit);
     setCaloriesPer100Raw(formatCalories(entry.caloriesPer100));
     setProteinPer100Raw(entry.proteinPer100 != null ? formatMacro(entry.proteinPer100) : '');
     setCarbsPer100Raw(entry.carbsPer100 != null ? formatMacro(entry.carbsPer100) : '');
@@ -362,7 +347,6 @@ export default function AddIngredient({ navigation, route }: RootStackScreenProp
   const handleSelectRecipe = (recipe: Recipe) => {
     setName(recipe.name);
     setQuantity('100');
-    setUnit('g');
     setCaloriesPer100Raw(formatCalories(recipe.caloriesPer100));
     setProteinPer100Raw(formatMacro(recipe.proteinPer100));
     setCarbsPer100Raw(formatMacro(recipe.carbsPer100));
@@ -434,7 +418,7 @@ export default function AddIngredient({ navigation, route }: RootStackScreenProp
           </View>
 
           <View style={styles.section}>
-            <Text style={styles.label}>Quantity</Text>
+            <Text style={styles.label}>Quantity (g)</Text>
             <View style={styles.row}>
               <TextInput
                 style={[styles.input, styles.flex1]}
@@ -443,25 +427,11 @@ export default function AddIngredient({ navigation, route }: RootStackScreenProp
                 keyboardType="numeric"
                 placeholder="100"
               />
-              <View style={styles.unitButtons}>
-                <TouchableOpacity
-                  style={[styles.unitButton, unit === 'g' && styles.unitButtonActive]}
-                  onPress={() => setUnit('g')}
-                >
-                  <Text style={[styles.unitButtonText, unit === 'g' && styles.unitButtonTextActive]}>g</Text>
-                </TouchableOpacity>
-                <TouchableOpacity
-                  style={[styles.unitButton, unit === 'ml' && styles.unitButtonActive]}
-                  onPress={() => setUnit('ml')}
-                >
-                  <Text style={[styles.unitButtonText, unit === 'ml' && styles.unitButtonTextActive]}>ml</Text>
-                </TouchableOpacity>
-              </View>
             </View>
           </View>
 
           <View style={styles.section}>
-            <Text style={styles.label}>Per 100{unit}</Text>
+            <Text style={styles.label}>Per 100g</Text>
             <View style={styles.row}>
               <View style={styles.flex1}>
                 <Text style={styles.smallLabel}>Calories</Text>
@@ -511,7 +481,7 @@ export default function AddIngredient({ navigation, route }: RootStackScreenProp
 
           {totalCalories > 0 && (
             <View style={styles.totalsPreview}>
-              <Text style={styles.previewLabel}>Total for {quantity}{unit}:</Text>
+              <Text style={styles.previewLabel}>Total for {quantity}g:</Text>
               <View style={styles.previewRow}>
                 <Text style={styles.previewValue}>{totalCalories} cal</Text>
                 <Text style={styles.previewValue}>{totalProtein}g P</Text>
@@ -636,7 +606,7 @@ export default function AddIngredient({ navigation, route }: RootStackScreenProp
             >
               <Text style={styles.resultName}>{item.name}</Text>
               <Text style={styles.resultMacros}>
-                {formatCalories(item.caloriesPer100)} cal per 100{item.unit}
+                {formatCalories(item.caloriesPer100)} cal per 100g
               </Text>
             </TouchableOpacity>
           )}
@@ -1033,32 +1003,6 @@ const styles = StyleSheet.create({
   },
   flex1: {
     flex: 1,
-  },
-  unitButtons: {
-    flexDirection: 'row',
-    gap: 4,
-    width: 100,
-  },
-  unitButton: {
-    flex: 1,
-    borderWidth: 1,
-    borderColor: '#dee2e6',
-    borderRadius: 8,
-    paddingVertical: 12,
-    alignItems: 'center',
-    backgroundColor: '#fff',
-  },
-  unitButtonActive: {
-    backgroundColor: Colors.primary,
-    borderColor: Colors.primary,
-  },
-  unitButtonText: {
-    fontSize: 14,
-    fontWeight: '500',
-    color: '#495057',
-  },
-  unitButtonTextActive: {
-    color: '#fff',
   },
   totalsPreview: {
     backgroundColor: '#f8f9fa',

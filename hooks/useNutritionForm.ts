@@ -7,8 +7,7 @@ import { parseDecimal } from '@/utils/parseDecimal';
  *
  * Handles:
  * - Food name and quantity
- * - Unit of measurement (g/ml)
- * - Per 100g/100ml nutrition values
+ * - Per 100g nutrition values
  * - Auto-calculated total nutrition values
  *
  * @returns Nutrition form state and setters
@@ -17,9 +16,8 @@ export function useNutritionForm() {
   // Basic food info
   const [name, setName] = useState('');
   const [quantity, setQuantity] = useState('100');
-  const [unit, setUnit] = useState<'g' | 'ml'>('g');
 
-  // Per 100g/100ml values
+  // Per 100g values
   const [caloriesPer100, setCaloriesPer100Raw] = useState('');
   const [proteinPer100, setProteinPer100Raw] = useState('');
   const [carbsPer100, setCarbsPer100Raw] = useState('');
@@ -85,7 +83,6 @@ export function useNutritionForm() {
   const resetForm = () => {
     setName('');
     setQuantity('100');
-    setUnit('g');
     setCaloriesPer100Raw('');
     setProteinPer100Raw('');
     setCarbsPer100Raw('');
@@ -105,7 +102,6 @@ export function useNutritionForm() {
   const setNutritionData = (data: {
     name?: string;
     quantity?: string;
-    unit?: 'g' | 'ml';
     caloriesPer100?: string;
     proteinPer100?: string;
     carbsPer100?: string;
@@ -119,7 +115,6 @@ export function useNutritionForm() {
     };
     if (data.name !== undefined) setName(data.name);
     if (data.quantity !== undefined) setQuantity(data.quantity);
-    if (data.unit !== undefined) setUnit(data.unit);
     if (data.caloriesPer100 !== undefined) setCaloriesPer100Raw(data.caloriesPer100);
     if (data.proteinPer100 !== undefined) setProteinPer100Raw(data.proteinPer100);
     if (data.carbsPer100 !== undefined) setCarbsPer100Raw(data.carbsPer100);
@@ -132,10 +127,8 @@ export function useNutritionForm() {
     setName,
     quantity,
     setQuantity,
-    unit,
-    setUnit,
 
-    // Per 100g/ml values
+    // Per 100g values
     caloriesPer100,
     setCaloriesPer100,
     proteinPer100,

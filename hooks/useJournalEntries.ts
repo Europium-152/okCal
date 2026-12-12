@@ -31,7 +31,6 @@ export function useJournalEntries(selectedDate: string) {
         return {
           ...entry,
           quantity: 100,
-          unit: 'g' as const,
           caloriesPer100: entry.calories,
           proteinPer100: entry.protein,
           carbsPer100: entry.carbs,

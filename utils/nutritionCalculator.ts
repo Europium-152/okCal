@@ -10,8 +10,8 @@ export interface NutritionalValues {
 
 /**
  * Calculate nutritional values based on quantity
- * @param per100 Values per 100g/100ml
- * @param quantity Quantity in grams or ml
+ * @param per100 Values per 100g
+ * @param quantity Quantity in grams
  * @returns Calculated nutritional values
  */
 export const calculateNutrition = (
@@ -75,20 +75,4 @@ export const recalculateFoodEntry = (
     carbs: nutrition.carbs,
     fat: nutrition.fat,
   };
-};
-
-/**
- * Detect unit type from serving size string
- * @param servingSize Serving size string (e.g., "100g", "250ml")
- * @returns Unit type
- */
-export const detectUnit = (servingSize?: string): 'g' | 'ml' => {
-  if (!servingSize) return 'g';
-
-  const lower = servingSize.toLowerCase();
-  if (lower.includes('ml') || lower.includes('fluid') || lower.includes('liquid')) {
-    return 'ml';
-  }
-
-  return 'g';
 };

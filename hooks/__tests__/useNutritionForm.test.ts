@@ -7,7 +7,6 @@ describe('useNutritionForm', () => {
 
     expect(result.current.name).toBe('');
     expect(result.current.quantity).toBe('100');
-    expect(result.current.unit).toBe('g');
     expect(result.current.caloriesPer100).toBe('');
     expect(result.current.proteinPer100).toBe('');
     expect(result.current.carbsPer100).toBe('');
@@ -36,16 +35,6 @@ describe('useNutritionForm', () => {
     });
 
     expect(result.current.quantity).toBe('150');
-  });
-
-  it('should update unit when setUnit is called', () => {
-    const { result } = renderHook(() => useNutritionForm());
-
-    act(() => {
-      result.current.setUnit('ml');
-    });
-
-    expect(result.current.unit).toBe('ml');
   });
 
   it('should auto-calculate total calories when caloriesPer100 and quantity are set', () => {
@@ -156,7 +145,6 @@ describe('useNutritionForm', () => {
     act(() => {
       result.current.setName('Test Food');
       result.current.setQuantity('150');
-      result.current.setUnit('ml');
       result.current.setCaloriesPer100('200');
       result.current.setProteinPer100('10');
     });
@@ -169,7 +157,6 @@ describe('useNutritionForm', () => {
 
     expect(result.current.name).toBe('');
     expect(result.current.quantity).toBe('100');
-    expect(result.current.unit).toBe('g');
     expect(result.current.caloriesPer100).toBe('');
     expect(result.current.proteinPer100).toBe('');
     expect(result.current.totalCalories).toBe('');
@@ -183,7 +170,6 @@ describe('useNutritionForm', () => {
       result.current.setNutritionData({
         name: 'Apple',
         quantity: '150',
-        unit: 'g',
         caloriesPer100: '52',
         proteinPer100: '0.3',
         carbsPer100: '14',
@@ -193,7 +179,6 @@ describe('useNutritionForm', () => {
 
     expect(result.current.name).toBe('Apple');
     expect(result.current.quantity).toBe('150');
-    expect(result.current.unit).toBe('g');
     expect(result.current.caloriesPer100).toBe('52');
     expect(result.current.proteinPer100).toBe('0.3');
     expect(result.current.carbsPer100).toBe('14');

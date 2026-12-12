@@ -11,8 +11,6 @@ interface ManualFoodInputProps {
   setName: (value: string) => void;
   quantity: string;
   setQuantity: (value: string) => void;
-  unit: 'g' | 'ml';
-  setUnit: (value: 'g' | 'ml') => void;
   caloriesPer100: string;
   setCaloriesPer100: (value: string) => void;
   proteinPer100: string;
@@ -41,8 +39,6 @@ export default function ManualFoodInput({
   setName,
   quantity,
   setQuantity,
-  unit,
-  setUnit,
   caloriesPer100,
   setCaloriesPer100,
   proteinPer100,
@@ -100,44 +96,20 @@ export default function ManualFoodInput({
         </View>
 
         {/* Quantity Input */}
-        <View style={styles.row}>
-          <View style={[styles.inputGroup, styles.flex2]}>
-            <Text style={styles.label}>
-              Quantity <Text style={styles.required}>*</Text>
-            </Text>
-            <TextInput
-              style={styles.input}
-              placeholder="100"
-              value={quantity}
-              onChangeText={setQuantity}
-              keyboardType="decimal-pad"
-            />
-          </View>
-
-          <View style={[styles.inputGroup, styles.flex1]}>
-            <Text style={styles.label}>Unit</Text>
-            <View style={styles.unitSelector}>
-              <TouchableOpacity
-                style={[styles.unitButton, unit === 'g' && styles.unitButtonActive]}
-                onPress={() => setUnit('g')}
-              >
-                <Text style={[styles.unitButtonText, unit === 'g' && styles.unitButtonTextActive]}>
-                  g
-                </Text>
-              </TouchableOpacity>
-              <TouchableOpacity
-                style={[styles.unitButton, unit === 'ml' && styles.unitButtonActive]}
-                onPress={() => setUnit('ml')}
-              >
-                <Text style={[styles.unitButtonText, unit === 'ml' && styles.unitButtonTextActive]}>
-                  ml
-                </Text>
-              </TouchableOpacity>
-            </View>
-          </View>
+        <View style={styles.inputGroup}>
+          <Text style={styles.label}>
+            Quantity (g) <Text style={styles.required}>*</Text>
+          </Text>
+          <TextInput
+            style={styles.input}
+            placeholder="100"
+            value={quantity}
+            onChangeText={setQuantity}
+            keyboardType="decimal-pad"
+          />
         </View>
 
-        <Text style={styles.sectionTitle}>Nutritional Values (per 100{unit})</Text>
+        <Text style={styles.sectionTitle}>Nutritional Values (per 100g)</Text>
 
         <View style={styles.inputGroup}>
           <Text style={styles.label}>
@@ -276,34 +248,6 @@ const styles = StyleSheet.create({
   },
   flex1: {
     flex: 1,
-  },
-  flex2: {
-    flex: 2,
-  },
-  unitSelector: {
-    flexDirection: 'row',
-    gap: 8,
-  },
-  unitButton: {
-    flex: 1,
-    backgroundColor: 'white',
-    borderWidth: 1,
-    borderColor: '#e0e0e0',
-    borderRadius: 8,
-    padding: 12,
-    alignItems: 'center',
-  },
-  unitButtonActive: {
-    backgroundColor: Colors.primary,
-    borderColor: Colors.primary,
-  },
-  unitButtonText: {
-    fontSize: 16,
-    fontWeight: '600',
-    color: '#666',
-  },
-  unitButtonTextActive: {
-    color: 'white',
   },
   sectionTitle: {
     fontSize: 16,

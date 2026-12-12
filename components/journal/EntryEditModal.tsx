@@ -120,13 +120,13 @@ export default function EntryEditModal({
                 keyboardType="decimal-pad"
                 placeholder="0"
               />
-              <Text style={styles.editUnit}>{entry?.unit}</Text>
+              <Text style={styles.editUnit}>g</Text>
             </View>
 
             {/* Preview of Total Values */}
             <View style={styles.totalPreview}>
               <Text style={styles.totalPreviewLabel}>
-                Total for {editQuantity || '0'}{entry?.unit}:
+                Total for {editQuantity || '0'}g:
               </Text>
               <View style={styles.totalPreviewRow}>
                 <View style={styles.macroItem}>
@@ -148,7 +148,7 @@ export default function EntryEditModal({
             </View>
 
             {/* Per 100g Values Section */}
-            <Text style={styles.editSectionTitle}>Nutritional Values (per 100{entry?.unit})</Text>
+            <Text style={styles.editSectionTitle}>Nutritional Values (per 100g)</Text>
 
             {/* Calories per 100g */}
             <Text style={styles.editLabel}>Calories</Text>

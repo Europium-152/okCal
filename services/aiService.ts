@@ -10,8 +10,7 @@ export interface EstimatedFood {
   protein: number; // grams
   carbs: number; // grams
   fat: number; // grams
-  servingSize: number; // grams or ml
-  servingUnit: 'g' | 'ml';
+  servingSize: number; // grams
 }
 
 /**
@@ -80,14 +79,13 @@ const JSON_SUMMARY_SPEC = `5. JSON nutrition summary formatted as single json ob
   "protein": total_protein_grams_as_number,
   "carbs": total_carbs_grams_as_number,
   "fat": total_fat_grams_as_number,
-  "servingSize": total_weight_or_volume_as_number,
-  "servingUnit": "g" or "ml"
+  "servingSize": total_weight_in_grams_as_number
 }`;
 
 function buildImagePrompt(userContext?: string): string {
   let prompt = `Analyze this food image and provide a detailed calorie estimation. Be specific and detailed in your analysis. Include:
 1. Food items identified with specificity
-2. Estimated portion sizes in grams
+2. Estimated portion sizes in grams (weigh drinks and liquids in grams too)
 3. Calorie and macro nutrient breakdown by ingredient
 4. Total estimated calories and total estimated macro nutrients
 ${JSON_SUMMARY_SPEC}`;
@@ -98,7 +96,7 @@ ${JSON_SUMMARY_SPEC}`;
 function buildTextPrompt(description: string, userContext?: string): string {
   let prompt = `Analyze this meal description and provide a detailed calorie estimation. Be specific and detailed in your analysis. Include:
 1. Food items identified from the description with specificity
-2. Estimated portion sizes in grams based on typical serving sizes
+2. Estimated portion sizes in grams based on typical serving sizes (weigh drinks and liquids in grams too)
 3. Calorie and macro nutrient breakdown by ingredient
 4. Total estimated calories and total estimated macro nutrients
 ${JSON_SUMMARY_SPEC}
@@ -138,7 +136,6 @@ function parseNutrition(text: string): Partial<EstimatedFood> {
     carbs: num('carbs'),
     fat: num('fat'),
     servingSize: num('servingSize'),
-    servingUnit: (text.match(/"servingUnit"\s*:\s*"([^"]+)"/)?.[1] as 'g' | 'ml') || 'g',
   };
 }
 
@@ -183,7 +180,6 @@ async function requestEstimate(
     carbs: Number(parsed.carbs) || 0,
     fat: Number(parsed.fat) || 0,
     servingSize: Number(parsed.servingSize) || 0,
-    servingUnit: parsed.servingUnit === 'ml' ? 'ml' : 'g',
   };
 
   if (estimatedFood.name === 'Unknown' && !estimatedFood.calories) {

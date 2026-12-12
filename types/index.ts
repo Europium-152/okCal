@@ -38,9 +38,8 @@ export interface FoodEntry {
   protein?: number; // Total protein for the quantity
   carbs?: number; // Total carbs for the quantity
   fat?: number; // Total fat for the quantity
-  quantity: number; // Amount consumed
-  unit: 'g' | 'ml'; // Unit of measurement
-  // Per 100g/100ml values (for recalculation)
+  quantity: number; // Grams consumed
+  // Per 100g values (for recalculation)
   caloriesPer100: number;
   proteinPer100?: number;
   carbsPer100?: number;
@@ -91,8 +90,7 @@ export interface NutritionTarget {
 export interface RecipeIngredient {
   id: string;
   name: string;
-  quantity: number;
-  unit: 'g' | 'ml';
+  quantity: number; // Grams
   calories: number;
   protein?: number;
   carbs?: number;

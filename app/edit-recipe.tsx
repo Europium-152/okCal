@@ -67,7 +67,6 @@ export default function EditRecipe({ navigation, route }: RootStackScreenProps<'
             id: `${Date.now()}-${index}-${Math.random().toString(36).substring(2, 9)}`,
             name: data.name,
             quantity: qty,
-            unit: data.unit,
             calories: totals.calories,
             protein: totals.protein,
             carbs: totals.carbs,
@@ -100,7 +99,6 @@ export default function EditRecipe({ navigation, route }: RootStackScreenProps<'
           id: `${Date.now()}-${Math.random().toString(36).substring(2, 9)}`,
           name: data.name,
           quantity: qty,
-          unit: data.unit,
           calories: totals.calories,
           protein: totals.protein,
           carbs: totals.carbs,
@@ -228,8 +226,7 @@ export default function EditRecipe({ navigation, route }: RootStackScreenProps<'
         </View>
         <View style={styles.ingredientDetails}>
           <Text style={styles.ingredientWeight}>
-            {item.quantity}
-            {item.unit}
+            {item.quantity}g
           </Text>
           <Text style={styles.ingredientMacro}>{formatCalories(item.calories)} cal</Text>
           <Text style={styles.ingredientMacro}>{formatMacro(item.protein || 0)}g P</Text>
@@ -439,34 +436,6 @@ const styles = StyleSheet.create({
     fontWeight: '500',
     color: '#6c757d',
     marginBottom: 4,
-  },
-  unitSelector: {
-    width: 100,
-  },
-  unitButtons: {
-    flexDirection: 'row',
-    gap: 4,
-  },
-  unitButton: {
-    flex: 1,
-    borderWidth: 1,
-    borderColor: '#dee2e6',
-    borderRadius: 8,
-    paddingVertical: 12,
-    alignItems: 'center',
-    backgroundColor: '#fff',
-  },
-  unitButtonActive: {
-    backgroundColor: Colors.primary,
-    borderColor: Colors.primary,
-  },
-  unitButtonText: {
-    fontSize: 14,
-    fontWeight: '500',
-    color: '#495057',
-  },
-  unitButtonTextActive: {
-    color: '#fff',
   },
   formButtons: {
     flexDirection: 'row',

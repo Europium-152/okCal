@@ -9,8 +9,6 @@ describe('ManualFoodInput', () => {
     setName: jest.fn(),
     quantity: '100',
     setQuantity: jest.fn(),
-    unit: 'g' as const,
-    setUnit: jest.fn(),
     caloriesPer100: '',
     setCaloriesPer100: jest.fn(),
     proteinPer100: '',
@@ -40,8 +38,7 @@ describe('ManualFoodInput', () => {
 
       expect(getByPlaceholderText('e.g., Chicken Breast, Oatmeal')).toBeTruthy();
       expect(getByPlaceholderText('100')).toBeTruthy();
-      expect(getByText('g')).toBeTruthy();
-      expect(getByText('ml')).toBeTruthy();
+      expect(getByText(/Quantity \(g\)/)).toBeTruthy();
     });
 
     it('should render nutrition input fields', () => {
@@ -174,52 +171,12 @@ describe('ManualFoodInput', () => {
     });
   });
 
-  describe('unit selector', () => {
-    it('should display active state for grams by default', () => {
-      const { UNSAFE_root } = render(<ManualFoodInput {...defaultProps} />);
-
-      // Check that unit is g by default
-      expect(defaultProps.unit).toBe('g');
-    });
-
-    it('should call setUnit when g button is pressed', () => {
-      const props = { ...defaultProps, unit: 'ml' as const };
-      const { getByText } = render(<ManualFoodInput {...props} />);
-
-      const gButton = getByText('g').parent;
-      fireEvent.press(gButton);
-
-      expect(defaultProps.setUnit).toHaveBeenCalledWith('g');
-    });
-
-    it('should call setUnit when ml button is pressed', () => {
-      const { getByText } = render(<ManualFoodInput {...defaultProps} />);
-
-      const mlButton = getByText('ml').parent;
-      fireEvent.press(mlButton);
-
-      expect(defaultProps.setUnit).toHaveBeenCalledWith('ml');
-    });
-
-    it('should display active state for ml when selected', () => {
-      const props = { ...defaultProps, unit: 'ml' as const };
-      const { UNSAFE_root } = render(<ManualFoodInput {...props} />);
-
-      // Check that unit is ml
-      expect(props.unit).toBe('ml');
-    });
-
-    it('should update unit label in section title', () => {
-      const { getByText, rerender } = render(
-        <ManualFoodInput {...defaultProps} />
-      );
+  describe('units', () => {
+    it('should measure in grams only', () => {
+      const { getByText, queryByText } = render(<ManualFoodInput {...defaultProps} />);
 
       expect(getByText('Nutritional Values (per 100g)')).toBeTruthy();
-
-      const mlProps = { ...defaultProps, unit: 'ml' as const };
-      rerender(<ManualFoodInput {...mlProps} />);
-
-      expect(getByText('Nutritional Values (per 100ml)')).toBeTruthy();
+      expect(queryByText('ml')).toBeNull();
     });
   });
 

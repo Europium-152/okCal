@@ -1,7 +1,6 @@
 import {
   calculateNutrition,
   recalculateFoodEntry,
-  detectUnit,
   formatCalories,
   formatMacro,
   resolvePrecise,
@@ -171,7 +170,6 @@ describe('nutritionCalculator', () => {
       id: '1',
       name: 'Test Food',
       quantity: 100,
-      unit: 'g',
       calories: 200,
       protein: 10,
       carbs: 30,
@@ -208,7 +206,6 @@ describe('nutritionCalculator', () => {
 
       expect(result.id).toBe('1');
       expect(result.name).toBe('Test Food');
-      expect(result.unit).toBe('g');
       expect(result.timestamp).toBe(mockEntry.timestamp);
       expect(result.date).toBe('2024-03-15');
     });
@@ -248,60 +245,6 @@ describe('nutritionCalculator', () => {
       expect(result.quantity).toBe(33.5);
       expect(result.calories).toBe(67); // 200 * 0.335 = 67
       expect(result.protein).toBe(3.4); // 10 * 0.335 = 3.35, rounded to 3.4
-    });
-  });
-
-  describe('detectUnit', () => {
-    it('should return "ml" for servingSize with "ml"', () => {
-      expect(detectUnit('250ml')).toBe('ml');
-      expect(detectUnit('100 ml')).toBe('ml');
-      expect(detectUnit('ML')).toBe('ml');
-    });
-
-    it('should return "ml" for servingSize with "fluid"', () => {
-      expect(detectUnit('8 fluid oz')).toBe('ml');
-      expect(detectUnit('Fluid')).toBe('ml');
-    });
-
-    it('should return "ml" for servingSize with "liquid"', () => {
-      expect(detectUnit('liquid')).toBe('ml');
-      expect(detectUnit('250 Liquid')).toBe('ml');
-    });
-
-    it('should return "g" for servingSize with "g"', () => {
-      expect(detectUnit('100g')).toBe('g');
-      expect(detectUnit('250 g')).toBe('g');
-      expect(detectUnit('G')).toBe('g');
-    });
-
-    it('should return "g" for other units', () => {
-      expect(detectUnit('1 cup')).toBe('g');
-      expect(detectUnit('2 tablespoons')).toBe('g');
-      expect(detectUnit('1 serving')).toBe('g');
-    });
-
-    it('should return "g" for undefined', () => {
-      expect(detectUnit(undefined)).toBe('g');
-    });
-
-    it('should return "g" for empty string', () => {
-      expect(detectUnit('')).toBe('g');
-    });
-
-    it('should be case insensitive', () => {
-      expect(detectUnit('250ML')).toBe('ml');
-      expect(detectUnit('FLUID')).toBe('ml');
-      expect(detectUnit('LIQUID')).toBe('ml');
-    });
-
-    it('should handle mixed case', () => {
-      expect(detectUnit('250mL')).toBe('ml');
-      expect(detectUnit('FluID OZ')).toBe('ml');
-    });
-
-    it('should detect ml even when combined with other text', () => {
-      expect(detectUnit('250ml bottle')).toBe('ml');
-      expect(detectUnit('contains 100ml of liquid')).toBe('ml');
     });
   });
 });
