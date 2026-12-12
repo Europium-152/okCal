@@ -55,3 +55,8 @@ error_message_*.txt
 
 # Needed so EAS Build installs with legacy peer deps
 !.npmrc
+
+# AI model benchmark: dataset, paid API responses and API key stay local
+benchmark/data/
+benchmark/results/
+benchmark/.env

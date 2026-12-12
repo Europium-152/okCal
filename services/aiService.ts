@@ -71,7 +71,11 @@ async function imageToBase64(uri: string): Promise<string> {
 
 
 const OPENAI_URL = 'https://api.openai.com/v1/chat/completions';
-const OPENAI_MODEL = 'gpt-4.1-mini';
+// Chosen with benchmark/ for accuracy per dollar; re-run it before changing these.
+const OPENAI_MODEL = 'gpt-6-luna';
+const OPENAI_REASONING_EFFORT = 'low';
+// Covers the model's hidden reasoning as well as the reply.
+const OPENAI_MAX_COMPLETION_TOKENS = 8000;
 
 const JSON_SUMMARY_SPEC = `5. JSON nutrition summary formatted as single json object at the end of your answer, json_summary = {
   "name": "Descriptive name of the complete meal/food",
@@ -156,7 +160,8 @@ async function requestEstimate(
     body: JSON.stringify({
       model: OPENAI_MODEL,
       messages: [{ role: 'user', content: userContent }],
-      max_tokens: 2000,
+      reasoning_effort: OPENAI_REASONING_EFFORT,
+      max_completion_tokens: OPENAI_MAX_COMPLETION_TOKENS,
     }),
   });
 

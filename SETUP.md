@@ -31,7 +31,7 @@ A React Native app built with Expo for tracking daily food intake and weight pro
   - **AI Photo Analysis**: Take a photo and let AI identify and log your foods automatically
 - Barcode scanning uses the Open Food Facts API for product data
 - Food search uses the USDA FoodData Central API
-- AI photo analysis uses OpenAI GPT-4 Vision to identify foods and quantities
+- AI photo analysis uses OpenAI GPT-6 Luna to identify foods and quantities
 - Scanned and searched values can be edited before saving
 - Nutritional values shown per 100g for scanned/searched products
 - Entries are automatically timestamped and dated
@@ -59,7 +59,7 @@ A React Native app built with Expo for tracking daily food intake and weight pro
 - **expo-camera / expo-barcode-scanner** - Barcode scanning functionality
 - **expo-image-picker** - Camera and photo library access
 - **Open Food Facts API** - Product nutritional information lookup
-- **OpenAI GPT-4 Vision API** - AI-powered food identification from photos
+- **OpenAI API (GPT-6 Luna)** - AI-powered food identification from photos
 - **TypeScript** - Type safety
 
 ## Project Structure
